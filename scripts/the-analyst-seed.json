@@ -2,10 +2,49 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-11-28",
+  "fecha_extraccion": "2026-11-29",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
+    {
+      "articulo_id": "270467",
+      "titulo": "Arsenal vs Manchester City Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/arsenal-vs-manchester-city-prediction-premier-league-preview-11-2026",
+      "fecha_publicacion": "2026-11-29T08:29:40.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Arsenal",
+      "equipo_visitante": "Manchester City",
+      "resumen": "This weekend’s Premier League action is headline by a huge clash between the two most likely title contenders. Here, we look ahead to the game with our Arsenal vs Manchester City prediction and preview.",
+      "insight": {
+        "match_slug": "2026-11-29_arsenal_vs_manchester-city",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Arsenal",
+        "equipo_visitante": "Manchester City",
+        "probabilidades": {
+          "home": 0.544,
+          "draw": 0.234,
+          "away": 0.222,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": 2,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "Having lost six consecutive home league games against Man City between 2018 and 2023, Arsenal are unbeaten in their last three against them at the Emirates Stadium (W2 D1).",
+          "racha_visitante": "Having lost six consecutive home league games against Man City between 2018 and 2023, Arsenal are unbeaten in their last three against them at the Emirates Stadium (W2 D1).",
+          "h2h_resumen": "Erling Haaland could become only the fourth player to score in five straight Premier League meetings with Arsenal, after Jimmy Floyd Hasselbaink, Harry Kane and Charlie Austin. Arsenal versus Manchester City has emerged as arguably the stan"
+        },
+        "resumen": "This weekend’s Premier League action is headline by a huge clash between the two most likely title contenders. Here, we look ahead to the game with our Arsenal vs Manchester City prediction and preview.",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-11-29T11:30:33.068Z",
+      "notas": null
+    },
     {
       "articulo_id": "270488",
       "titulo": "Everton vs Liverpool Prediction: Premier League Preview",
@@ -42,7 +81,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-29T01:53:32.419Z",
+      "capturado_en": "2026-11-29T11:30:33.069Z",
       "notas": null
     },
     {
@@ -81,46 +120,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-11-29T01:53:32.420Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "270467",
-      "titulo": "Arsenal vs Manchester City Prediction: Premier League Preview",
-      "url": "https://theanalyst.com/articles/arsenal-vs-manchester-city-prediction-premier-league-preview-11-2026",
-      "fecha_publicacion": "2026-11-27T10:05:09.000Z",
-      "tipo": "match_preview",
-      "liga": "Premier League",
-      "equipo_local": "Arsenal",
-      "equipo_visitante": "Manchester City",
-      "resumen": "This weekend’s Premier League action is headline by a huge clash between the two most likely title contenders. Here, we look ahead to the game with our Arsenal vs Manchester City prediction and preview.",
-      "insight": {
-        "match_slug": "2026-11-27_arsenal_vs_manchester-city",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Premier League",
-        "equipo_local": "Arsenal",
-        "equipo_visitante": "Manchester City",
-        "probabilidades": {
-          "home": 0.544,
-          "draw": 0.234,
-          "away": 0.222,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": 2,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": "Having lost six consecutive home league games against Man City between 2018 and 2023, Arsenal are unbeaten in their last three against them at the Emirates Stadium (W2 D1).",
-          "racha_visitante": "Having lost six consecutive home league games against Man City between 2018 and 2023, Arsenal are unbeaten in their last three against them at the Emirates Stadium (W2 D1).",
-          "h2h_resumen": "Erling Haaland could become only the fourth player to score in five straight Premier League meetings with Arsenal, after Jimmy Floyd Hasselbaink, Harry Kane and Charlie Austin. Arsenal versus Manchester City has emerged as arguably the stan"
-        },
-        "resumen": "This weekend’s Premier League action is headline by a huge clash between the two most likely title contenders. Here, we look ahead to the game with our Arsenal vs Manchester City prediction and preview.",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-11-29T01:53:32.421Z",
+      "capturado_en": "2026-11-29T11:30:33.069Z",
       "notas": null
     },
     {
@@ -159,7 +159,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-29T01:53:32.421Z",
+      "capturado_en": "2026-11-29T11:30:33.070Z",
       "notas": null
     },
     {
@@ -173,7 +173,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 11 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-11-29T01:53:32.421Z",
+      "capturado_en": "2026-11-29T11:30:33.070Z",
       "notas": null
     },
     {
@@ -212,7 +212,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-29T01:53:32.422Z",
+      "capturado_en": "2026-11-29T11:30:33.070Z",
       "notas": null
     },
     {
@@ -226,7 +226,7 @@
       "equipo_visitante": null,
       "resumen": "Arsenal, Barcelona, Bayern Munich, PSG and Real Madrid are the favourites for Champions League glory according to the Opta supercomputer.",
       "insight": null,
-      "capturado_en": "2026-11-29T01:53:32.422Z",
+      "capturado_en": "2026-11-29T11:30:33.070Z",
       "notas": null
     },
     {
@@ -240,7 +240,7 @@
       "equipo_visitante": null,
       "resumen": "The engine is all revved as FCS football heads up the on-ramp to the second season. Here are predictions of first-round playoff games in No. 1 seed Montana State’s half of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-11-29T01:53:32.422Z",
+      "capturado_en": "2026-11-29T11:30:33.070Z",
       "notas": null
     },
     {
@@ -254,7 +254,7 @@
       "equipo_visitante": null,
       "resumen": "The engine is all revved as FCS football heads up the on-ramp to the second season. Here are predictions of first-round playoff games on No. 2 seed Tarleton State’s half of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-11-29T01:53:32.422Z",
+      "capturado_en": "2026-11-29T11:30:33.071Z",
       "notas": null
     },
     {
@@ -293,7 +293,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-11-29T01:53:32.423Z",
+      "capturado_en": "2026-11-29T11:30:33.071Z",
       "notas": null
     },
     {
@@ -332,7 +332,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-11-29T01:53:32.423Z",
+      "capturado_en": "2026-11-29T11:30:33.071Z",
       "notas": null
     },
     {
@@ -371,7 +371,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-29T01:53:32.423Z",
+      "capturado_en": "2026-11-29T11:30:33.072Z",
       "notas": null
     },
     {
@@ -410,7 +410,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-29T01:53:32.424Z",
+      "capturado_en": "2026-11-29T11:30:33.072Z",
       "notas": null
     },
     {
@@ -424,7 +424,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the AI-powered Opta supercomputer, we provide our UEFA Champions League match predictions for every game across the 2026-27 competition.",
       "insight": null,
-      "capturado_en": "2026-11-29T01:53:32.424Z",
+      "capturado_en": "2026-11-29T11:30:33.072Z",
       "notas": null
     },
     {
@@ -438,7 +438,7 @@
       "equipo_visitante": null,
       "resumen": "We look back on the weekend’s Premier League action by jumping to five conclusions based on just a single round of action.",
       "insight": null,
-      "capturado_en": "2026-11-29T01:53:32.424Z",
+      "capturado_en": "2026-11-29T11:30:33.073Z",
       "notas": null
     },
     {
@@ -452,7 +452,7 @@
       "equipo_visitante": null,
       "resumen": "Eleven teams are qualified for the 2026 FCS playoffs. With 13 more teams about to get the call on Selection Sunday, our bracketology predicts how the field may turn out.",
       "insight": null,
-      "capturado_en": "2026-11-29T01:53:32.424Z",
+      "capturado_en": "2026-11-29T11:30:33.073Z",
       "notas": null
     },
     {
@@ -491,7 +491,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-29T01:53:32.425Z",
+      "capturado_en": "2026-11-29T11:30:33.073Z",
       "notas": null
     },
     {
@@ -530,7 +530,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-29T01:53:32.425Z",
+      "capturado_en": "2026-11-29T11:30:33.073Z",
       "notas": null
     },
     {
@@ -544,7 +544,7 @@
       "equipo_visitante": null,
       "resumen": "Who will win the 2026 MLS Cup? Here, we detail how the Opta supercomputer sees the 2026 Major League Soccer play-offs bracket playing out.",
       "insight": null,
-      "capturado_en": "2026-11-29T01:53:32.425Z",
+      "capturado_en": "2026-11-29T11:30:33.073Z",
       "notas": null
     },
     {
@@ -583,7 +583,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-11-29T01:53:32.425Z",
+      "capturado_en": "2026-11-29T11:30:33.074Z",
       "notas": null
     }
   ],
