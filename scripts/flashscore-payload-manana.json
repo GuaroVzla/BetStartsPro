@@ -6,7 +6,7 @@
   "fecha_local": "2026-11-30",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-11-29T07:30:24-04:00",
+  "capturado_en": "2026-11-29T15:56:43-04:00",
   "total_partidos": 193,
   "partidos": [
     {
@@ -19,9 +19,9 @@
       "equipo_local": "Espanyol",
       "equipo_visitante": "Getafe",
       "cuotas_1x2": {
-        "local_1": 2,
-        "empate_x": 3.25,
-        "visitante_2": 4
+        "local_1": 1.95,
+        "empate_x": 3.3,
+        "visitante_2": 4.2
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -355,9 +355,9 @@
       "equipo_local": "Biskra",
       "equipo_visitante": "Rouisset",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 2.12,
+        "empate_x": 2.69,
+        "visitante_2": 3.81
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -379,9 +379,9 @@
       "equipo_local": "El Biar",
       "equipo_visitante": "Chlef",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.85,
+        "empate_x": 2.91,
+        "visitante_2": 4.53
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -403,9 +403,9 @@
       "equipo_local": "Khenchela",
       "equipo_visitante": "Setif",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 2.29,
+        "empate_x": 2.91,
+        "visitante_2": 3.07
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -427,9 +427,9 @@
       "equipo_local": "Sardarapat",
       "equipo_visitante": "Ararat-Armenia",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 8.25,
+        "empate_x": 4.33,
+        "visitante_2": 1.32
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -451,9 +451,9 @@
       "equipo_local": "FC Gandzasar",
       "equipo_visitante": "Alashkert",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 12,
+        "empate_x": 5.3,
+        "visitante_2": 1.2
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1147,9 +1147,9 @@
       "equipo_local": "Nea Salamis",
       "equipo_visitante": "Omonia",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 6.38,
+        "empate_x": 4.2,
+        "visitante_2": 1.46
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1195,9 +1195,9 @@
       "equipo_local": "Mushuc Runa",
       "equipo_visitante": "Técnico U.",
       "cuotas_1x2": {
-        "local_1": 2.2,
-        "empate_x": 3.2,
-        "visitante_2": 3.1
+        "local_1": 2.6,
+        "empate_x": 3.1,
+        "visitante_2": 2.6
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1291,9 +1291,9 @@
       "equipo_local": "Gales Sub-19 F",
       "equipo_visitante": "Israel Sub-19 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.57,
+        "empate_x": 3.94,
+        "visitante_2": 4.6
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1315,9 +1315,9 @@
       "equipo_local": "Grecia Sub-19 F",
       "equipo_visitante": "Kosovo Sub-19 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.04,
+        "empate_x": 17,
+        "visitante_2": 34
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1339,9 +1339,9 @@
       "equipo_local": "Polonia Sub-19 F",
       "equipo_visitante": "Eslovaquia Sub-19 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.45,
+        "empate_x": 4.45,
+        "visitante_2": 5.16
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1363,9 +1363,9 @@
       "equipo_local": "España Sub-19 F",
       "equipo_visitante": "Italia Sub-19 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.28,
+        "empate_x": 4.95,
+        "visitante_2": 7.9
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1387,9 +1387,9 @@
       "equipo_local": "Letonia Sub-19 F",
       "equipo_visitante": "Chipre Sub-19 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.51,
+        "empate_x": 4.45,
+        "visitante_2": 4.51
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1411,9 +1411,9 @@
       "equipo_local": "Albania Sub-19 F",
       "equipo_visitante": "Moldavia Sub-19 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.04,
+        "empate_x": 12.2,
+        "visitante_2": 24
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1435,9 +1435,9 @@
       "equipo_local": "Andorra Sub-19 F",
       "equipo_visitante": "Lituania Sub-19 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 8.3,
+        "empate_x": 5.05,
+        "visitante_2": 1.26
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1459,9 +1459,9 @@
       "equipo_local": "Islas Feroe Sub-19 F",
       "equipo_visitante": "Ucrania Sub-19 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 4.8,
+        "empate_x": 4.05,
+        "visitante_2": 1.53
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1699,9 +1699,9 @@
       "equipo_local": "Athens Kallithea",
       "equipo_visitante": "Zakynthos",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.01,
+        "empate_x": 15,
+        "visitante_2": 24
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1723,9 +1723,9 @@
       "equipo_local": "Eastern District Sub-22",
       "equipo_visitante": "Hong Kong FC Sub-22",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 3.88,
+        "empate_x": 4.3,
+        "visitante_2": 1.61
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1747,9 +1747,9 @@
       "equipo_local": "Kecskemeti",
       "equipo_visitante": "Soroksar",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.51,
+        "empate_x": 4.05,
+        "visitante_2": 5.01
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1771,9 +1771,9 @@
       "equipo_local": "North East Utd",
       "equipo_visitante": "Punjab",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.85,
+        "empate_x": 3.4,
+        "visitante_2": 3.4
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1795,9 +1795,9 @@
       "equipo_local": "Sreenidi Deccan",
       "equipo_visitante": "Gokulam",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 2.01,
+        "empate_x": 3.4,
+        "visitante_2": 3.16
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1819,9 +1819,9 @@
       "equipo_local": "Nagaland United",
       "equipo_visitante": "Dempo",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 2.4,
+        "empate_x": 3.28,
+        "visitante_2": 2.5
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2467,9 +2467,9 @@
       "equipo_local": "Gol Gohar",
       "equipo_visitante": "Fajr Sepasi",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 2.33,
+        "empate_x": 2.92,
+        "visitante_2": 2.96
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2707,9 +2707,9 @@
       "equipo_local": "Latina",
       "equipo_visitante": "Grosseto",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.79,
+        "empate_x": 3.36,
+        "visitante_2": 3.96
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2731,9 +2731,9 @@
       "equipo_local": "Reggiana",
       "equipo_visitante": "Ostiamare",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.55,
+        "empate_x": 3.82,
+        "visitante_2": 4.96
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2803,9 +2803,9 @@
       "equipo_local": "Waterhouse",
       "equipo_visitante": "Molynes",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.24,
+        "empate_x": 5.3,
+        "visitante_2": 8.75
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3091,9 +3091,9 @@
       "equipo_local": "IR Tanger",
       "equipo_visitante": "Agadir",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 2.15,
+        "empate_x": 3,
+        "visitante_2": 3.1
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3163,9 +3163,9 @@
       "equipo_local": "Bokelj",
       "equipo_visitante": "Jezero",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 2.14,
+        "empate_x": 2.85,
+        "visitante_2": 3.66
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3187,9 +3187,9 @@
       "equipo_local": "Chipre F",
       "equipo_visitante": "Luxemburgo F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 2.69,
+        "empate_x": 3.64,
+        "visitante_2": 2.16
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3211,9 +3211,9 @@
       "equipo_local": "Italia Sub-23 F",
       "equipo_visitante": "Portugal Sub-23 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.76,
+        "empate_x": 3.66,
+        "visitante_2": 3.73
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3259,9 +3259,9 @@
       "equipo_local": "Palestina Sub-20 F",
       "equipo_visitante": "Arabia Saudí Sub-20 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 4.33,
+        "empate_x": 4,
+        "visitante_2": 1.64
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3283,9 +3283,9 @@
       "equipo_local": "Argelia F",
       "equipo_visitante": "Nigeria F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 4.88,
+        "empate_x": 3.44,
+        "visitante_2": 1.63
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3331,9 +3331,9 @@
       "equipo_local": "Túnez F",
       "equipo_visitante": "Rusia F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 21,
+        "empate_x": 6.6,
+        "visitante_2": 1.11
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3355,9 +3355,9 @@
       "equipo_local": "Alemania Sub-23 F",
       "equipo_visitante": "EE. UU. Sub-23 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 2.35,
+        "empate_x": 3.44,
+        "visitante_2": 2.46
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3379,9 +3379,9 @@
       "equipo_local": "Países Bajos Sub-23 F",
       "equipo_visitante": "Suecia Sub-23 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.58,
+        "empate_x": 3.82,
+        "visitante_2": 4.66
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3427,9 +3427,9 @@
       "equipo_local": "Escocia Sub-23 F",
       "equipo_visitante": "Francia Sub-23 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 7.9,
+        "empate_x": 4.55,
+        "visitante_2": 1.31
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3451,9 +3451,9 @@
       "equipo_local": "Inglaterra Sub-23 F",
       "equipo_visitante": "Bélgica Sub-23 F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.28,
+        "empate_x": 4.85,
+        "visitante_2": 8.25
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3475,9 +3475,9 @@
       "equipo_local": "Bolivia F",
       "equipo_visitante": "Uruguay F",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 90,
+        "empate_x": 25,
+        "visitante_2": 1.02
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3619,9 +3619,9 @@
       "equipo_local": "Benfica",
       "equipo_visitante": "Famalicao",
       "cuotas_1x2": {
-        "local_1": 1.12,
-        "empate_x": 7.5,
-        "visitante_2": 15
+        "local_1": 1.15,
+        "empate_x": 7,
+        "visitante_2": 13
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3859,9 +3859,9 @@
       "equipo_local": "F. Voronezh",
       "equipo_visitante": "Spartak Moscú",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 6.46,
+        "empate_x": 4.31,
+        "visitante_2": 1.59
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3883,9 +3883,9 @@
       "equipo_local": "Ural",
       "equipo_visitante": "Yaroslavl",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.46,
+        "empate_x": 4.51,
+        "visitante_2": 7.05
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3907,9 +3907,9 @@
       "equipo_local": "Tekstilshtik",
       "equipo_visitante": "Yenisey",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 2.72,
+        "empate_x": 3.24,
+        "visitante_2": 2.7
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3931,9 +3931,9 @@
       "equipo_local": "Arsenal Tula",
       "equipo_visitante": "Sochi",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 3.32,
+        "empate_x": 3.49,
+        "visitante_2": 2.18
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3955,9 +3955,9 @@
       "equipo_local": "Zemun",
       "equipo_visitante": "Radnicki 1923",
       "cuotas_1x2": {
-        "local_1": 4.1,
+        "local_1": 3.9,
         "empate_x": 3.1,
-        "visitante_2": 1.83
+        "visitante_2": 1.85
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4363,9 +4363,9 @@
       "equipo_local": "Beşiktaş",
       "equipo_visitante": "Galatasaray",
       "cuotas_1x2": {
-        "local_1": 2,
+        "local_1": 2.05,
         "empate_x": 4,
-        "visitante_2": 2.8
+        "visitante_2": 2.75
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4435,9 +4435,9 @@
       "equipo_local": "Kudrivka",
       "equipo_visitante": "FC Kharkiv",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 9.3,
+        "empate_x": 5.33,
+        "visitante_2": 1.33
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4459,9 +4459,9 @@
       "equipo_local": "Shakhtar",
       "equipo_visitante": "Bukovyna",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 1.42,
+        "empate_x": 4.76,
+        "visitante_2": 7.4
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4603,9 +4603,9 @@
       "equipo_local": "Danubio",
       "equipo_visitante": "Juventud",
       "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
+        "local_1": 3.32,
+        "empate_x": 3.32,
+        "visitante_2": 1.99
       },
       "estadisticas_complementarias": {
         "posicion_local": null,

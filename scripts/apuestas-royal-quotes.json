@@ -7,38 +7,38 @@
   "total_cotizaciones": 15,
   "cotizaciones": [
     {
-      "match_slug": "2026-11-29_goteborg_vs_sirius",
+      "match_slug": "2026-12-01_hapoel-jerusalem_vs_hapoel-haifa",
       "deporte": "Fútbol",
-      "liga": "SUECIA: Allsvenskan",
-      "fecha_local": "2026-11-29",
-      "hora_local": "10:00",
-      "equipo_local": "Göteborg",
-      "equipo_visitante": "Sirius",
+      "liga": "Liga Premier",
+      "fecha_local": "2026-12-01",
+      "hora_local": "13:45",
+      "equipo_local": "Hapoel Jerusalem FC",
+      "equipo_visitante": "Hapoel Haifa FC",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 3.7,
-        "empate_x": 4.1,
-        "visitante_2": 1.81
+        "local_1": 2.74,
+        "empate_x": 3.35,
+        "visitante_2": 2.34
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
     {
-      "match_slug": "2026-11-29_ue-sant-andreu_vs_ca-osasuna",
+      "match_slug": "2026-12-01_ironi-tiberias_vs_hapoel-ramat-gan-givatayim",
       "deporte": "Fútbol",
-      "liga": "Division de Honor Juvenil",
-      "fecha_local": "2026-11-29",
-      "hora_local": "13:00",
-      "equipo_local": "UE Sant Andreu",
-      "equipo_visitante": "CA Osasuna",
+      "liga": "Liga Premier",
+      "fecha_local": "2026-12-01",
+      "hora_local": "13:30",
+      "equipo_local": "Ironi Tiberias",
+      "equipo_visitante": "Hapoel Ramat Gan Givatayim FC",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 2.56,
+        "local_1": 2.52,
         "empate_x": 3.5,
-        "visitante_2": 2.38
+        "visitante_2": 2.48
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -52,11 +52,11 @@
       "equipo_visitante": "Everton FC",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 2.02,
+        "local_1": 2,
         "empate_x": 3.75,
-        "visitante_2": 3.7
+        "visitante_2": 3.75
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -70,29 +70,11 @@
       "equipo_visitante": "PSV Eindhoven",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 3,
-        "empate_x": 4.1,
-        "visitante_2": 2.04
+        "local_1": 2.92,
+        "empate_x": 3.95,
+        "visitante_2": 2.12
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
-      "url": "https://app.apuestasroyal.com/",
-      "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
-    },
-    {
-      "match_slug": "2026-11-29_chesterfield_vs_northampton-lfc",
-      "deporte": "Fútbol",
-      "liga": "National League, Women",
-      "fecha_local": "2026-11-29",
-      "hora_local": "11:00",
-      "equipo_local": "Chesterfield FC",
-      "equipo_visitante": "Northampton Town Lfc",
-      "mercado": "1X2",
-      "cuotas_1x2": {
-        "local_1": 1.84,
-        "empate_x": 3.35,
-        "visitante_2": 3.9
-      },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -106,29 +88,29 @@
       "equipo_visitante": "Doncaster Rovers",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 1.57,
-        "empate_x": 4.1,
-        "visitante_2": 4.6
+        "local_1": 1.52,
+        "empate_x": 4.2,
+        "visitante_2": 4.9
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
     {
-      "match_slug": "2026-11-29_lks-lodz_vs_lechia",
+      "match_slug": "2026-12-05_verl_vs_ingolstadt-04",
       "deporte": "Fútbol",
-      "liga": "POLONIA: Division 1",
-      "fecha_local": "2026-11-29",
-      "hora_local": "09:30",
-      "equipo_local": "LKS Lodz",
-      "equipo_visitante": "Lechia",
+      "liga": "3ª Liga",
+      "fecha_local": "2026-12-05",
+      "hora_local": "09:00",
+      "equipo_local": "SC Verl",
+      "equipo_visitante": "FC Ingolstadt 04",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 1.94,
-        "empate_x": 3.5,
-        "visitante_2": 3.4
+        "local_1": 2.28,
+        "empate_x": 3.65,
+        "visitante_2": 2.6
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -146,7 +128,7 @@
         "empate_x": 3.45,
         "visitante_2": 2.76
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -164,43 +146,43 @@
         "empate_x": 4.1,
         "visitante_2": 5.6
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
     {
-      "match_slug": "2026-11-29_lajong_vs_rajasthan",
+      "match_slug": "2026-12-12_stuttgart_vs_union-berlin",
       "deporte": "Fútbol",
-      "liga": "INDIA: IFL",
-      "fecha_local": "2026-11-29",
-      "hora_local": "09:00",
-      "equipo_local": "Lajong",
-      "equipo_visitante": "Rajasthan United",
+      "liga": "Bundesliga",
+      "fecha_local": "2026-12-12",
+      "hora_local": "10:30",
+      "equipo_local": "Stuttgart",
+      "equipo_visitante": "Union Berlin",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 2.34,
-        "empate_x": 3.35,
-        "visitante_2": 2.68
+        "local_1": 1.33,
+        "empate_x": 6.2,
+        "visitante_2": 8.6
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
     {
-      "match_slug": "2026-11-29_al-ain_vs_al-ahli-dubai",
+      "match_slug": "2026-12-05_lechia-gdansk_vs_chrobry-glogow",
       "deporte": "Fútbol",
-      "liga": "EMIRATOS ÁRABES UNIDOS: Super Cup",
-      "fecha_local": "2026-11-29",
-      "hora_local": "11:30",
-      "equipo_local": "Al-Ain",
-      "equipo_visitante": "Al-Ahli Dubai",
+      "liga": "Liga I",
+      "fecha_local": "2026-12-05",
+      "hora_local": "10:30",
+      "equipo_local": "Lechia Gdansk",
+      "equipo_visitante": "Chrobry Glogow",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 2.06,
-        "empate_x": 3.35,
-        "visitante_2": 3.3
+        "local_1": 1.74,
+        "empate_x": 3.75,
+        "visitante_2": 3.9
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -214,11 +196,11 @@
       "equipo_visitante": "FC Fulham",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 1.9,
-        "empate_x": 3.8,
-        "visitante_2": 4.1
+        "local_1": 1.82,
+        "empate_x": 3.9,
+        "visitante_2": 4.5
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -236,7 +218,7 @@
         "empate_x": 5.6,
         "visitante_2": 6.8
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -251,10 +233,10 @@
       "mercado": "1X2",
       "cuotas_1x2": {
         "local_1": 1.37,
-        "empate_x": 5.2,
+        "empate_x": 5.4,
         "visitante_2": 8.8
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -272,7 +254,25 @@
         "empate_x": 3.15,
         "visitante_2": 3.8
       },
-      "capturado_en": "2026-11-29T07:30:25-04:00",
+      "capturado_en": "2026-11-29T15:56:44-04:00",
+      "url": "https://app.apuestasroyal.com/",
+      "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
+    },
+    {
+      "match_slug": "2026-12-06_polonia-varsovia_vs_ts-podbeskidzie-bielitz-biala",
+      "deporte": "Fútbol",
+      "liga": "Liga I",
+      "fecha_local": "2026-12-06",
+      "hora_local": "07:00",
+      "equipo_local": "Polonia Varsovia",
+      "equipo_visitante": "TS Podbeskidzie Bielitz Biala",
+      "mercado": "1X2",
+      "cuotas_1x2": {
+        "local_1": 1.67,
+        "empate_x": 3.75,
+        "visitante_2": 4.3
+      },
+      "capturado_en": "2026-11-29T15:56:44-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     }
