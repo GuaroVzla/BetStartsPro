@@ -6,8 +6,8 @@
   "fecha_local": "2026-11-28",
   "dia": "hoy",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-11-28T15:32:48-04:00",
-  "total_partidos": 1321,
+  "capturado_en": "2026-11-28T21:53:24-04:00",
+  "total_partidos": 1312,
   "partidos": [
     {
       "match_slug": "2026-11-28_colonia_vs_elversberg",
@@ -259,9 +259,9 @@
       "equipo_local": "Le Havre",
       "equipo_visitante": "Estrasburgo",
       "cuotas_1x2": {
-        "local_1": 3.4,
-        "empate_x": 3.5,
-        "visitante_2": 2.1
+        "local_1": 3.6,
+        "empate_x": 3.6,
+        "visitante_2": 2
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -331,9 +331,9 @@
       "equipo_local": "PSG",
       "equipo_visitante": "Lorient",
       "cuotas_1x2": {
-        "local_1": 1.22,
-        "empate_x": 6,
-        "visitante_2": 15
+        "local_1": 1.25,
+        "empate_x": 5.75,
+        "visitante_2": 13
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -475,9 +475,9 @@
       "equipo_local": "Inter",
       "equipo_visitante": "Genoa",
       "cuotas_1x2": {
-        "local_1": 1.22,
+        "local_1": 1.25,
         "empate_x": 6.5,
-        "visitante_2": 10
+        "visitante_2": 9.5
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -638,8 +638,8 @@
       "deporte": "Fútbol",
       "liga": "ÁFRICA: Liga de Campeones CAF",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Berkane (Mar)",
       "equipo_visitante": "Colombe (Cmr)",
       "cuotas_1x2": {
@@ -662,8 +662,8 @@
       "deporte": "Fútbol",
       "liga": "ÁFRICA: Copa Confederaciones CAF",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "FAR Rabat (Mar)",
       "equipo_visitante": "Durban City (Rsa)",
       "cuotas_1x2": {
@@ -686,8 +686,8 @@
       "deporte": "Fútbol",
       "liga": "ÁFRICA: Copa Confederaciones CAF",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Raja Casablanca (Mar)",
       "equipo_visitante": "Kara (Tog)",
       "cuotas_1x2": {
@@ -926,8 +926,8 @@
       "deporte": "Fútbol",
       "liga": "ALEMANIA: 2. Bundesliga",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:30",
+      "estado": "Programado",
       "equipo_local": "Osnabruck",
       "equipo_visitante": "Hannover",
       "cuotas_1x2": {
@@ -3230,8 +3230,8 @@
       "deporte": "Fútbol",
       "liga": "ANDORRA: Primera Divisió",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:30",
+      "estado": "Programado",
       "equipo_local": "Esperanca",
       "equipo_visitante": "FC Rangers",
       "cuotas_1x2": {
@@ -3837,7 +3837,7 @@
       "cuotas_1x2": {
         "local_1": 2.1,
         "empate_x": 3.1,
-        "visitante_2": 3.9
+        "visitante_2": 3.75
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -3854,12 +3854,12 @@
       "deporte": "Fútbol",
       "liga": "ARGENTINA: Liga Profesional - Clausura - Playoffs",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Instituto",
       "equipo_visitante": "River Plate",
       "cuotas_1x2": {
-        "local_1": 3.9,
+        "local_1": 4,
         "empate_x": 3.3,
         "visitante_2": 1.96
       },
@@ -4118,8 +4118,8 @@
       "deporte": "Fútbol",
       "liga": "AUSTRIA: Bundesliga",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:30",
+      "estado": "Programado",
       "equipo_local": "A. Lustenau",
       "equipo_visitante": "SK Rapid",
       "cuotas_1x2": {
@@ -4531,9 +4531,9 @@
       "equipo_local": "Charleroi",
       "equipo_visitante": "Beveren",
       "cuotas_1x2": {
-        "local_1": 1.65,
-        "empate_x": 3.9,
-        "visitante_2": 5
+        "local_1": 1.73,
+        "empate_x": 3.75,
+        "visitante_2": 4.33
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4555,9 +4555,9 @@
       "equipo_local": "Lommel SK",
       "equipo_visitante": "Waregem",
       "cuotas_1x2": {
-        "local_1": 3.2,
+        "local_1": 3.3,
         "empate_x": 3.5,
-        "visitante_2": 2.1
+        "visitante_2": 2.05
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4622,8 +4622,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Challenger Pro League",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Sporting Lokeren",
       "equipo_visitante": "Beerschot VA",
       "cuotas_1x2": {
@@ -4670,8 +4670,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: National Division 1 - ACFF",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Flenu",
       "equipo_visitante": "Habay La Neuve",
       "cuotas_1x2": {
@@ -4694,8 +4694,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: National Division 1 - ACFF",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Meux",
       "equipo_visitante": "Renaissance Mons",
       "cuotas_1x2": {
@@ -4718,8 +4718,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: National Division 1 - ACFF",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "RWDM Brussels",
       "equipo_visitante": "Onhaye",
       "cuotas_1x2": {
@@ -4742,8 +4742,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: National Division 1 - ACFF",
       "fecha_local": "2026-11-28",
-      "hora_local": "15:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Union Rochefortoise",
       "equipo_visitante": "Royal Union SG 2",
       "cuotas_1x2": {
@@ -4766,8 +4766,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: National Division 1 - VV",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Heist",
       "equipo_visitante": "SK Roeselare",
       "cuotas_1x2": {
@@ -4790,8 +4790,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: National Division 1 - VV",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Lyra-Lierse",
       "equipo_visitante": "Tienen",
       "cuotas_1x2": {
@@ -4814,8 +4814,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: National Division 1 - VV",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Thes Sport",
       "equipo_visitante": "Merelbeke",
       "cuotas_1x2": {
@@ -5294,8 +5294,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Primera División - Femenina",
       "fecha_local": "2026-11-28",
-      "hora_local": "12:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Mons F",
       "equipo_visitante": "RSC Anderlecht II F",
       "cuotas_1x2": {
@@ -5558,8 +5558,8 @@
       "deporte": "Fútbol",
       "liga": "BOLIVIA: División Profesional",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "GV San Jose",
       "equipo_visitante": "Real Potosí",
       "cuotas_1x2": {
@@ -5587,9 +5587,9 @@
       "equipo_local": "Guabirá",
       "equipo_visitante": "Universitario de Vinto",
       "cuotas_1x2": {
-        "local_1": 1.53,
-        "empate_x": 4.33,
-        "visitante_2": 4.75
+        "local_1": 1.66,
+        "empate_x": 4,
+        "visitante_2": 4
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -5611,9 +5611,9 @@
       "equipo_local": "Nacional Potosí",
       "equipo_visitante": "Oriente Petrolero",
       "cuotas_1x2": {
-        "local_1": 1.02,
-        "empate_x": 21,
-        "visitante_2": 41
+        "local_1": 1.01,
+        "empate_x": 23,
+        "visitante_2": 51
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -5822,14 +5822,14 @@
       "deporte": "Fútbol",
       "liga": "BRASIL: Serie A",
       "fecha_local": "2026-11-28",
-      "hora_local": "20:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Botafogo",
       "equipo_visitante": "Bahia",
       "cuotas_1x2": {
-        "local_1": 2,
+        "local_1": 1.96,
         "empate_x": 3.75,
-        "visitante_2": 3.4
+        "visitante_2": 3.5
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -5870,8 +5870,8 @@
       "deporte": "Fútbol",
       "liga": "BRASIL: Carioca B1 - Playoffs",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Niteroiense",
       "equipo_visitante": "Serrano FC",
       "cuotas_1x2": {
@@ -5936,30 +5936,6 @@
       },
       "mid": "EHhjqJVp",
       "url": "http://m.flashscore.com.ve/partido/EHhjqJVp/?d=0"
-    },
-    {
-      "match_slug": "2026-11-28_riachao_vs_sete-junho",
-      "deporte": "Fútbol",
-      "liga": "BRASIL: Sergipano 3",
-      "fecha_local": "2026-11-28",
-      "hora_local": "14:00",
-      "estado": "Programado",
-      "equipo_local": "Riachao",
-      "equipo_visitante": "Sete de Junho",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "KEux7MNi",
-      "url": "http://m.flashscore.com.ve/partido/KEux7MNi/?d=0"
     },
     {
       "match_slug": "2026-11-28_rosario-central_vs_forca-jovem-aquidaba",
@@ -6062,8 +6038,8 @@
       "deporte": "Fútbol",
       "liga": "BRASIL: Pernambucano Sub-20 - Playoffs",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Sport Recife Sub-20",
       "equipo_visitante": "Santa Cruz Sub-20",
       "cuotas_1x2": {
@@ -6134,8 +6110,8 @@
       "deporte": "Fútbol",
       "liga": "BRASIL: Copinha Femenina",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Corinthians Sub-20 F",
       "equipo_visitante": "Atlético-MG Sub-20 F",
       "cuotas_1x2": {
@@ -6158,8 +6134,8 @@
       "deporte": "Fútbol",
       "liga": "BRASIL: Copinha Femenina",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Sport Recife Sub-20 F",
       "equipo_visitante": "Botafogo Sub-20 F",
       "cuotas_1x2": {
@@ -6298,6 +6274,30 @@
       "url": "http://m.flashscore.com.ve/partido/pl9Q5HwJ/?d=0"
     },
     {
+      "match_slug": "2026-11-28_socorro-f_vs_america-ec-f",
+      "deporte": "Fútbol",
+      "liga": "BRASIL: Sergipano Femenino",
+      "fecha_local": "2026-11-28",
+      "hora_local": "14:00",
+      "estado": "Programado",
+      "equipo_local": "Socorro F",
+      "equipo_visitante": "America EC F",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "Cf1CTKVP",
+      "url": "http://m.flashscore.com.ve/partido/Cf1CTKVP/?d=0"
+    },
+    {
       "match_slug": "2026-11-28_mirassol-f_vs_realidade-jovem-f",
       "deporte": "Fútbol",
       "liga": "BRASIL: Copa Paulista Women",
@@ -6392,30 +6392,6 @@
       },
       "mid": "xS9x80k1",
       "url": "http://m.flashscore.com.ve/partido/xS9x80k1/?d=0"
-    },
-    {
-      "match_slug": "2026-11-28_botev-vratsa_vs_ludogorets",
-      "deporte": "Fútbol",
-      "liga": "BULGARIA: efbet League",
-      "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "Programado",
-      "equipo_local": "Botev Vratsa",
-      "equipo_visitante": "Ludogorets",
-      "cuotas_1x2": {
-        "local_1": 7,
-        "empate_x": 4,
-        "visitante_2": 1.46
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "vFnUDjwK",
-      "url": "http://m.flashscore.com.ve/partido/vFnUDjwK/?d=0"
     },
     {
       "match_slug": "2026-11-28_cherno-more_vs_botev-plovdiv",
@@ -7435,9 +7411,9 @@
       "equipo_local": "Coquimbo",
       "equipo_visitante": "Limache",
       "cuotas_1x2": {
-        "local_1": 1.61,
-        "empate_x": 3.6,
-        "visitante_2": 5
+        "local_1": 1.66,
+        "empate_x": 3.7,
+        "visitante_2": 4.75
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -7459,9 +7435,9 @@
       "equipo_local": "Colo Colo",
       "equipo_visitante": "La Serena",
       "cuotas_1x2": {
-        "local_1": 1.56,
-        "empate_x": 4.2,
-        "visitante_2": 4.5
+        "local_1": 1.79,
+        "empate_x": 3.8,
+        "visitante_2": 3.6
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -7790,8 +7766,8 @@
       "deporte": "Fútbol",
       "liga": "COLOMBIA: Primera A - Clausura - Cuadrangular",
       "fecha_local": "2026-11-28",
-      "hora_local": "20:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Ind. Santa Fe",
       "equipo_visitante": "Atl. Nacional",
       "cuotas_1x2": {
@@ -8150,13 +8126,13 @@
       "deporte": "Fútbol",
       "liga": "COSTA RICA: Primera División - Apertura",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Cartaginés",
       "equipo_visitante": "Pérez Zeledón",
       "cuotas_1x2": {
         "local_1": 1.17,
-        "empate_x": 6.25,
+        "empate_x": 6.5,
         "visitante_2": 12
       },
       "estadisticas_complementarias": {
@@ -8174,13 +8150,13 @@
       "deporte": "Fútbol",
       "liga": "COSTA RICA: Primera División - Apertura",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "San Carlos",
       "equipo_visitante": "Alajuelense",
       "cuotas_1x2": {
         "local_1": 2.88,
-        "empate_x": 3.1,
+        "empate_x": 3.2,
         "visitante_2": 2.2
       },
       "estadisticas_complementarias": {
@@ -8198,14 +8174,14 @@
       "deporte": "Fútbol",
       "liga": "COSTA RICA: Primera División - Apertura",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Saprissa",
       "equipo_visitante": "Inter San Carlos",
       "cuotas_1x2": {
-        "local_1": 1.2,
+        "local_1": 1.22,
         "empate_x": 5.5,
-        "visitante_2": 10
+        "visitante_2": 9.5
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -8222,13 +8198,13 @@
       "deporte": "Fútbol",
       "liga": "COSTA RICA: Primera División - Apertura",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Sporting FC",
       "equipo_visitante": "Puntarenas FC",
       "cuotas_1x2": {
-        "local_1": 1.48,
-        "empate_x": 4.1,
+        "local_1": 1.45,
+        "empate_x": 4.2,
         "visitante_2": 5.25
       },
       "estadisticas_complementarias": {
@@ -8582,8 +8558,8 @@
       "deporte": "Fútbol",
       "liga": "ECUADOR: Liga Pro - Grupo de Campeonato",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Macará",
       "equipo_visitante": "LDU Quito",
       "cuotas_1x2": {
@@ -8602,13 +8578,13 @@
       "url": "http://m.flashscore.com.ve/partido/OW51eDk5/?d=0"
     },
     {
-      "match_slug": "2026-11-28_barcelona_vs_aucas",
+      "match_slug": "2026-11-28_barcelona-2_vs_aucas",
       "deporte": "Fútbol",
       "liga": "ECUADOR: Liga Pro - Grupo de Campeonato",
       "fecha_local": "2026-11-28",
       "hora_local": "17:30",
       "estado": "Programado",
-      "equipo_local": "Barcelona SC",
+      "equipo_local": "Barcelona SC\n2",
       "equipo_visitante": "Aucas",
       "cuotas_1x2": {
         "local_1": 2.05,
@@ -8654,8 +8630,8 @@
       "deporte": "Fútbol",
       "liga": "EL SALVADOR: Primera División - Apertura - Playoffs",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "FAS",
       "equipo_visitante": "Platense Municipal",
       "cuotas_1x2": {
@@ -8870,8 +8846,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Premiership",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:45",
+      "estado": "Programado",
       "equipo_local": "Motherwell",
       "equipo_visitante": "Hibernian",
       "cuotas_1x2": {
@@ -9974,8 +9950,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Primera Federación - Grupo 1",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:45",
+      "estado": "Programado",
       "equipo_local": "Lugo",
       "equipo_visitante": "UD Ourense",
       "cuotas_1x2": {
@@ -9998,8 +9974,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Primera Federación - Grupo 1",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:45",
+      "estado": "Programado",
       "equipo_local": "Real Unión",
       "equipo_visitante": "Arenas Club",
       "cuotas_1x2": {
@@ -10022,8 +9998,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Primera Federación - Grupo 1",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:45",
+      "estado": "Programado",
       "equipo_local": "Zamora",
       "equipo_visitante": "Pontevedra",
       "cuotas_1x2": {
@@ -10142,8 +10118,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Primera Federación - Grupo 2",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:45",
+      "estado": "Programado",
       "equipo_local": "Alcorcón",
       "equipo_visitante": "Real Zaragoza",
       "cuotas_1x2": {
@@ -10166,8 +10142,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Primera Federación - Grupo 2",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:45",
+      "estado": "Programado",
       "equipo_local": "J. Torremolinos",
       "equipo_visitante": "Cartagena",
       "cuotas_1x2": {
@@ -10190,8 +10166,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Primera Federación - Grupo 2",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "CE Europa",
       "equipo_visitante": "Villarreal B",
       "cuotas_1x2": {
@@ -10546,13 +10522,13 @@
       "url": "http://m.flashscore.com.ve/partido/AFpbug2t/?d=0"
     },
     {
-      "match_slug": "2026-11-28_murcia-b_vs_castellon-b",
+      "match_slug": "2026-11-28_murcia-b-2_vs_castellon-b",
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 3",
       "fecha_local": "2026-11-28",
       "hora_local": "11:00",
       "estado": "Programado",
-      "equipo_local": "Real Murcia B",
+      "equipo_local": "Real Murcia B\n2",
       "equipo_visitante": "Castellón B",
       "cuotas_1x2": {
         "local_1": null,
@@ -10670,8 +10646,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 3",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Alcoyano",
       "equipo_visitante": "Lorca Deportiva",
       "cuotas_1x2": {
@@ -10694,8 +10670,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 4",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "At. Sanluqueño",
       "equipo_visitante": "Antoniano",
       "cuotas_1x2": {
@@ -10718,8 +10694,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 4",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "CD Badajoz",
       "equipo_visitante": "Mijas Las Lagunas",
       "cuotas_1x2": {
@@ -11366,8 +11342,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 5",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:45",
+      "estado": "Programado",
       "equipo_local": "San Juan Atletico de Montcada",
       "equipo_visitante": "Badalona",
       "cuotas_1x2": {
@@ -11678,8 +11654,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 9",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Málaga B",
       "equipo_visitante": "Torredonjimeno",
       "cuotas_1x2": {
@@ -12710,8 +12686,8 @@
       "deporte": "Fútbol",
       "liga": "ESTADOS UNIDOS: MLS - Playoffs",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:30",
+      "estado": "Programado",
       "equipo_local": "Charlotte",
       "equipo_visitante": "Chicago Fire",
       "cuotas_1x2": {
@@ -12763,9 +12739,9 @@
       "equipo_local": "Philadelphia Union",
       "equipo_visitante": "New England Revolution",
       "cuotas_1x2": {
-        "local_1": 1.57,
-        "empate_x": 4.33,
-        "visitante_2": 5.25
+        "local_1": 1.67,
+        "empate_x": 4.1,
+        "visitante_2": 4.75
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -12787,9 +12763,9 @@
       "equipo_local": "Cincinnati",
       "equipo_visitante": "Nashville SC",
       "cuotas_1x2": {
-        "local_1": 3.25,
-        "empate_x": 3.8,
-        "visitante_2": 2.05
+        "local_1": 3.7,
+        "empate_x": 3.9,
+        "visitante_2": 1.91
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -12806,14 +12782,14 @@
       "deporte": "Fútbol",
       "liga": "ESTADOS UNIDOS: MLS - Playoffs",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Los Angeles FC",
       "equipo_visitante": "St. Louis City",
       "cuotas_1x2": {
-        "local_1": 1.55,
-        "empate_x": 4.5,
-        "visitante_2": 5.25
+        "local_1": 1.57,
+        "empate_x": 4.33,
+        "visitante_2": 5
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -12835,9 +12811,9 @@
       "equipo_local": "Portland Timbers",
       "equipo_visitante": "FC Dallas",
       "cuotas_1x2": {
-        "local_1": 2.2,
+        "local_1": 2.3,
         "empate_x": 3.8,
-        "visitante_2": 2.9
+        "visitante_2": 2.8
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -13334,8 +13310,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Europeo Femenino Sub-19 - Clasificación - Ronda 1 - Liga A",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Alemania Sub-19 F",
       "equipo_visitante": "Eslovenia Sub-19 F",
       "cuotas_1x2": {
@@ -13934,8 +13910,8 @@
       "deporte": "Fútbol",
       "liga": "FRANCIA: Copa de Francia",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:30",
+      "estado": "Programado",
       "equipo_local": "US Castanet",
       "equipo_visitante": "Pau FC",
       "cuotas_1x2": {
@@ -14102,8 +14078,8 @@
       "deporte": "Fútbol",
       "liga": "FRANCIA: Copa de Francia",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Saint-Étienne",
       "equipo_visitante": "Villefranche",
       "cuotas_1x2": {
@@ -14174,8 +14150,8 @@
       "deporte": "Fútbol",
       "liga": "FRANCIA: Copa de Francia",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Vannes",
       "equipo_visitante": "Concarneau",
       "cuotas_1x2": {
@@ -14216,150 +14192,6 @@
       },
       "mid": "plyDTPzg",
       "url": "http://m.flashscore.com.ve/partido/plyDTPzg/?d=0"
-    },
-    {
-      "match_slug": "2026-11-28_lozo_vs_pelican-lambarene",
-      "deporte": "Fútbol",
-      "liga": "GABÓN: Championnat D1",
-      "fecha_local": "2026-11-28",
-      "hora_local": "10:30",
-      "estado": "Programado",
-      "equipo_local": "Lozo",
-      "equipo_visitante": "Pelican Lambarene",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "QRxTPszI",
-      "url": "http://m.flashscore.com.ve/partido/QRxTPszI/?d=0"
-    },
-    {
-      "match_slug": "2026-11-28_missile_vs_vautour",
-      "deporte": "Fútbol",
-      "liga": "GABÓN: Championnat D1",
-      "fecha_local": "2026-11-28",
-      "hora_local": "10:30",
-      "estado": "Programado",
-      "equipo_local": "Missile",
-      "equipo_visitante": "Vautour",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "roI0vskB",
-      "url": "http://m.flashscore.com.ve/partido/roI0vskB/?d=0"
-    },
-    {
-      "match_slug": "2026-11-28_ogooue_vs_oyem",
-      "deporte": "Fútbol",
-      "liga": "GABÓN: Championnat D1",
-      "fecha_local": "2026-11-28",
-      "hora_local": "10:30",
-      "estado": "Programado",
-      "equipo_local": "Ogooue",
-      "equipo_visitante": "Oyem AC",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "l4GprPkn",
-      "url": "http://m.flashscore.com.ve/partido/l4GprPkn/?d=0"
-    },
-    {
-      "match_slug": "2026-11-28_stade-mandji_vs_mberi-sportif",
-      "deporte": "Fútbol",
-      "liga": "GABÓN: Championnat D1",
-      "fecha_local": "2026-11-28",
-      "hora_local": "10:30",
-      "estado": "Programado",
-      "equipo_local": "Stade Mandji",
-      "equipo_visitante": "Mberi Sportif",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "zLEht3Kb",
-      "url": "http://m.flashscore.com.ve/partido/zLEht3Kb/?d=0"
-    },
-    {
-      "match_slug": "2026-11-28_stade-migoveen_vs_libreville",
-      "deporte": "Fútbol",
-      "liga": "GABÓN: Championnat D1",
-      "fecha_local": "2026-11-28",
-      "hora_local": "10:30",
-      "estado": "Programado",
-      "equipo_local": "Stade Migoveen",
-      "equipo_visitante": "FC Libreville",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "I1ZKR355",
-      "url": "http://m.flashscore.com.ve/partido/I1ZKR355/?d=0"
-    },
-    {
-      "match_slug": "2026-11-28_us-oyem_vs_bitam",
-      "deporte": "Fútbol",
-      "liga": "GABÓN: Championnat D1",
-      "fecha_local": "2026-11-28",
-      "hora_local": "10:30",
-      "estado": "Programado",
-      "equipo_local": "US Oyem",
-      "equipo_visitante": "Bitam",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "YityOL4U",
-      "url": "http://m.flashscore.com.ve/partido/YityOL4U/?d=0"
     },
     {
       "match_slug": "2026-11-28_barry_vs_caernarfon",
@@ -14726,8 +14558,8 @@
       "deporte": "Fútbol",
       "liga": "GRECIA: Superliga",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Kifisia",
       "equipo_visitante": "Kalamata",
       "cuotas_1x2": {
@@ -16094,7 +15926,7 @@
       "deporte": "Fútbol",
       "liga": "HONDURAS: Liga Nacional - Apertura",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "Atletico Independiente",
       "equipo_visitante": "Platense",
@@ -16118,8 +15950,8 @@
       "deporte": "Fútbol",
       "liga": "HONDURAS: Liga Nacional - Apertura",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Choloma",
       "equipo_visitante": "Real España",
       "cuotas_1x2": {
@@ -16142,8 +15974,8 @@
       "deporte": "Fútbol",
       "liga": "HONDURAS: Liga Nacional - Apertura",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Lobos UPNFM",
       "equipo_visitante": "Juticalpa",
       "cuotas_1x2": {
@@ -16166,8 +15998,8 @@
       "deporte": "Fútbol",
       "liga": "HONDURAS: Liga Nacional - Apertura",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Marathón",
       "equipo_visitante": "Genesis",
       "cuotas_1x2": {
@@ -16190,8 +16022,8 @@
       "deporte": "Fútbol",
       "liga": "HONDURAS: Liga Nacional - Apertura",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Olancho",
       "equipo_visitante": "Motagua",
       "cuotas_1x2": {
@@ -16214,8 +16046,8 @@
       "deporte": "Fútbol",
       "liga": "HONDURAS: Liga Nacional - Apertura",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Olimpia",
       "equipo_visitante": "Estrella Roja",
       "cuotas_1x2": {
@@ -16310,8 +16142,8 @@
       "deporte": "Fútbol",
       "liga": "HUNGRÍA: NB I.",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:15",
+      "estado": "Programado",
       "equipo_local": "Kisvarda",
       "equipo_visitante": "Nyiregyhaza",
       "cuotas_1x2": {
@@ -18446,8 +18278,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: NPL Premier Division",
       "fecha_local": "2026-11-28",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Cleethorpes",
       "equipo_visitante": "Quorn",
       "cuotas_1x2": {
@@ -20030,8 +19862,8 @@
       "deporte": "Fútbol",
       "liga": "IRLANDA DEL NORTE: NIFL Premiership",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Ballymena",
       "equipo_visitante": "Cliftonville",
       "cuotas_1x2": {
@@ -20246,8 +20078,8 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: Ligat ha'Al",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:15",
+      "estado": "Programado",
       "equipo_local": "B. Jerusalem",
       "equipo_visitante": "Hapoel Jerusalem",
       "cuotas_1x2": {
@@ -20294,8 +20126,8 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: Liga Alef Norte",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:45",
+      "estado": "Programado",
       "equipo_local": "Maccabi Neve Shaanan Eldad",
       "equipo_visitante": "H. Migdal HaEmek",
       "cuotas_1x2": {
@@ -20414,8 +20246,8 @@
       "deporte": "Fútbol",
       "liga": "ITALIA: Serie B",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:30",
+      "estado": "Programado",
       "equipo_local": "Palermo",
       "equipo_visitante": "Benevento",
       "cuotas_1x2": {
@@ -22118,8 +21950,8 @@
       "deporte": "Fútbol",
       "liga": "LUXEMBURGO: BGL Ligue",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Wiltz",
       "equipo_visitante": "Hostert",
       "cuotas_1x2": {
@@ -22550,8 +22382,8 @@
       "deporte": "Fútbol",
       "liga": "MALI: Premiere Division",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:15",
+      "estado": "Programado",
       "equipo_local": "AS Kayes",
       "equipo_visitante": "Onze Createurs",
       "cuotas_1x2": {
@@ -23054,14 +22886,14 @@
       "deporte": "Fútbol",
       "liga": "MÉXICO: Liga MX - Apertura - Playoffs",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Atlas",
       "equipo_visitante": "Toluca",
       "cuotas_1x2": {
-        "local_1": 2.87,
+        "local_1": 3.1,
         "empate_x": 3.8,
-        "visitante_2": 2.2
+        "visitante_2": 2.1
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -23083,9 +22915,9 @@
       "equipo_local": "Club América",
       "equipo_visitante": "Monterrey",
       "cuotas_1x2": {
-        "local_1": 1.86,
-        "empate_x": 3.4,
-        "visitante_2": 4.2
+        "local_1": 2,
+        "empate_x": 3.3,
+        "visitante_2": 3.8
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -23246,8 +23078,8 @@
       "deporte": "Fútbol",
       "liga": "MÉXICO: Primera Premier",
       "fecha_local": "2026-11-28",
-      "hora_local": "20:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Chiapas",
       "equipo_visitante": "Tapachula",
       "cuotas_1x2": {
@@ -23270,8 +23102,8 @@
       "deporte": "Fútbol",
       "liga": "MÉXICO: Primera Premier",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Celaya",
       "equipo_visitante": "Inter Playa Del Carmen",
       "cuotas_1x2": {
@@ -23438,8 +23270,8 @@
       "deporte": "Fútbol",
       "liga": "MÉXICO: Liga Premier Serie A",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "La Tribu de Cd. Juarez",
       "equipo_visitante": "Mineros de Fresnillo",
       "cuotas_1x2": {
@@ -23678,8 +23510,8 @@
       "deporte": "Fútbol",
       "liga": "MUNDIAL: Mundial Femenino - Clasificación - Grupo Ascenso",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Ghana F",
       "equipo_visitante": "Ecuador F",
       "cuotas_1x2": {
@@ -24038,8 +23870,8 @@
       "deporte": "Fútbol",
       "liga": "NICARAGUA: Liga Primera - Apertura - Ganadores",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Real Estelí",
       "equipo_visitante": "Sport Sebaco",
       "cuotas_1x2": {
@@ -24446,8 +24278,8 @@
       "deporte": "Fútbol",
       "liga": "NORTE, CENTROAMÉRICA Y CARIBE: Campeonato Femenino CONCACAF",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Canadá F",
       "equipo_visitante": "Panamá F",
       "cuotas_1x2": {
@@ -24590,8 +24422,8 @@
       "deporte": "Fútbol",
       "liga": "NUEVA ZELANDA: National League - Grupo de Campeonato",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Cashmere Technical",
       "equipo_visitante": "Auckland United",
       "cuotas_1x2": {
@@ -24614,8 +24446,8 @@
       "deporte": "Fútbol",
       "liga": "NUEVA ZELANDA: National League - Grupo de Campeonato",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Napier City",
       "equipo_visitante": "Eastern Suburbs",
       "cuotas_1x2": {
@@ -24758,8 +24590,8 @@
       "deporte": "Fútbol",
       "liga": "PAÍSES BAJOS: Eredivisie",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:45",
+      "estado": "Programado",
       "equipo_local": "PSV",
       "equipo_visitante": "G.A. Eagles",
       "cuotas_1x2": {
@@ -24787,9 +24619,9 @@
       "equipo_local": "Cambuur",
       "equipo_visitante": "Sparta Rotterdam",
       "cuotas_1x2": {
-        "local_1": 1.83,
-        "empate_x": 3.9,
-        "visitante_2": 4
+        "local_1": 1.8,
+        "empate_x": 4,
+        "visitante_2": 4.1
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -25454,8 +25286,8 @@
       "deporte": "Fútbol",
       "liga": "PANAMÁ: LPF - Apertura - Playoffs",
       "fecha_local": "2026-11-28",
-      "hora_local": "21:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Plaza Amador",
       "equipo_visitante": "Tauro",
       "cuotas_1x2": {
@@ -25550,8 +25382,8 @@
       "deporte": "Fútbol",
       "liga": "POLONIA: Ekstraklasa",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:15",
+      "estado": "Programado",
       "equipo_local": "Wisla",
       "equipo_visitante": "Motor Lublin",
       "cuotas_1x2": {
@@ -26462,8 +26294,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Liga Portugal",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Academico Viseu",
       "equipo_visitante": "Alverca",
       "cuotas_1x2": {
@@ -26491,9 +26323,9 @@
       "equipo_local": "Vitória Guimaraes",
       "equipo_visitante": "Estrela",
       "cuotas_1x2": {
-        "local_1": 1.86,
-        "empate_x": 3.6,
-        "visitante_2": 3.9
+        "local_1": 1.9,
+        "empate_x": 3.5,
+        "visitante_2": 3.75
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -26582,8 +26414,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Liga Portugal 2",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Lusitania FC",
       "equipo_visitante": "Vizela",
       "cuotas_1x2": {
@@ -26606,8 +26438,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Liga Portugal 2",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Sporting CP B",
       "equipo_visitante": "Amarante",
       "cuotas_1x2": {
@@ -27082,30 +26914,6 @@
       "url": "http://m.flashscore.com.ve/partido/Ag7NLOkA/?d=0"
     },
     {
-      "match_slug": "2026-11-28_juv-evora_vs_santa-clara-b",
-      "deporte": "Fútbol",
-      "liga": "PORTUGAL: Campeonato de Portugal - Group D",
-      "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
-      "equipo_local": "Juv. Evora",
-      "equipo_visitante": "Santa Clara B",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "AFvMurh3",
-      "url": "http://m.flashscore.com.ve/partido/AFvMurh3/?d=0"
-    },
-    {
       "match_slug": "2026-11-28_1-dezembro_vs_lagoa",
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Campeonato de Portugal - Group D",
@@ -27442,6 +27250,30 @@
       "url": "http://m.flashscore.com.ve/partido/vPiTIIQr/?d=0"
     },
     {
+      "match_slug": "2026-11-28_mazembe_vs_lubumbashi-sport",
+      "deporte": "Fútbol",
+      "liga": "RD CONGO: Ligue 1",
+      "fecha_local": "2026-11-28",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Mazembe",
+      "equipo_visitante": "Lubumbashi Sport",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "rg6cOv3L",
+      "url": "http://m.flashscore.com.ve/partido/rg6cOv3L/?d=0"
+    },
+    {
       "match_slug": "2026-11-28_st-eloi-lupopo_vs_tanganyika",
       "deporte": "Fútbol",
       "liga": "RD CONGO: Ligue 1",
@@ -27758,8 +27590,8 @@
       "deporte": "Fútbol",
       "liga": "RUMANÍA: Superliga",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "FCSB",
       "equipo_visitante": "Csikszereda M. Ciuc",
       "cuotas_1x2": {
@@ -29122,30 +28954,6 @@
       "url": "http://m.flashscore.com.ve/partido/EDY5rAKP/?d=0"
     },
     {
-      "match_slug": "2026-11-28_sloboda_vs_sloven-ruma",
-      "deporte": "Fútbol",
-      "liga": "SERBIA: Srpska Liga - Vojvodina",
-      "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
-      "equipo_local": "Sloboda",
-      "equipo_visitante": "Sloven Ruma",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "fPodQAbs",
-      "url": "http://m.flashscore.com.ve/partido/fPodQAbs/?d=0"
-    },
-    {
       "match_slug": "2026-11-28_veternik_vs_tekstilac-odzaci",
       "deporte": "Fútbol",
       "liga": "SERBIA: Srpska Liga - Vojvodina",
@@ -29408,30 +29216,6 @@
       },
       "mid": "hfMbvQAm",
       "url": "http://m.flashscore.com.ve/partido/hfMbvQAm/?d=0"
-    },
-    {
-      "match_slug": "2026-11-28_amazulu_vs_milford",
-      "deporte": "Fútbol",
-      "liga": "SUDÁFRICA: Betway Premiership",
-      "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "Programado",
-      "equipo_local": "AmaZulu",
-      "equipo_visitante": "Milford FC",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "8AvTdqJi",
-      "url": "http://m.flashscore.com.ve/partido/8AvTdqJi/?d=0"
     },
     {
       "match_slug": "2026-11-28_chippa_vs_kaizer-chiefs",
@@ -29798,8 +29582,8 @@
       "deporte": "Fútbol",
       "liga": "SUIZA: Super League",
       "fecha_local": "2026-11-28",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:30",
+      "estado": "Programado",
       "equipo_local": "Servette",
       "equipo_visitante": "Lausanne",
       "cuotas_1x2": {
@@ -30302,8 +30086,8 @@
       "deporte": "Fútbol",
       "liga": "TÚNEZ: Ligue 2",
       "fecha_local": "2026-11-28",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "AS Gabes",
       "equipo_visitante": "EM Mahdia",
       "cuotas_1x2": {
