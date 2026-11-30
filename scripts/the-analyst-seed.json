@@ -2,10 +2,51 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-11-29",
+  "fecha_extraccion": "2026-11-30",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
+    {
+      "articulo_id": "270810",
+      "titulo": "Ukraine vs England Prediction: Women’s World Cup Play-off Preview",
+      "url": "https://theanalyst.com/articles/ukraine-vs-england-prediction-womens-world-cup-2027-play-off",
+      "fecha_publicacion": "2026-11-30T09:49:58.000Z",
+      "tipo": "match_preview",
+      "liga": "Women’s World Cup Play-off",
+      "equipo_local": "Ukraine",
+      "equipo_visitante": "England",
+      "resumen": "We look ahead to Tuesday’s Women’s World Cup play-off first leg at Pinatar Arena Football Center with our Ukraine vs England prediction and preview. Can Sarina Wiegman’s side claim a first-leg advantage?",
+      "insight": {
+        "match_slug": "2026-11-30_ukraine_vs_england",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Women’s World Cup Play-off",
+        "equipo_local": "Ukraine",
+        "equipo_visitante": "England",
+        "probabilidades": {
+          "home": 0.084,
+          "draw": 0.036,
+          "away": 0.88,
+          "inferidas": [
+            "draw"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Ukraine vs England Head-to-Head England have won all six of their games against Ukraine, the last four of which have all come in World Cup qualifiers."
+        },
+        "resumen": "We look ahead to Tuesday’s Women’s World Cup play-off first leg at Pinatar Arena Football Center with our Ukraine vs England prediction and preview. Can Sarina Wiegman’s side claim a first-leg advantage?",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-11-30T12:57:10.648Z",
+      "notas": null
+    },
     {
       "articulo_id": "270467",
       "titulo": "Arsenal vs Manchester City Prediction: Premier League Preview",
@@ -42,7 +83,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T02:27:41.913Z",
+      "capturado_en": "2026-11-30T12:57:10.649Z",
       "notas": null
     },
     {
@@ -81,7 +122,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T02:27:41.913Z",
+      "capturado_en": "2026-11-30T12:57:10.650Z",
       "notas": null
     },
     {
@@ -120,7 +161,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-11-30T02:27:41.914Z",
+      "capturado_en": "2026-11-30T12:57:10.650Z",
       "notas": null
     },
     {
@@ -159,7 +200,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T02:27:41.914Z",
+      "capturado_en": "2026-11-30T12:57:10.651Z",
       "notas": null
     },
     {
@@ -173,7 +214,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 11 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-11-30T02:27:41.914Z",
+      "capturado_en": "2026-11-30T12:57:10.651Z",
       "notas": null
     },
     {
@@ -212,7 +253,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T02:27:41.914Z",
+      "capturado_en": "2026-11-30T12:57:10.652Z",
       "notas": null
     },
     {
@@ -226,7 +267,7 @@
       "equipo_visitante": null,
       "resumen": "Arsenal, Barcelona, Bayern Munich, PSG and Real Madrid are the favourites for Champions League glory according to the Opta supercomputer.",
       "insight": null,
-      "capturado_en": "2026-11-30T02:27:41.915Z",
+      "capturado_en": "2026-11-30T12:57:10.652Z",
       "notas": null
     },
     {
@@ -240,7 +281,7 @@
       "equipo_visitante": null,
       "resumen": "The engine is all revved as FCS football heads up the on-ramp to the second season. Here are predictions of first-round playoff games in No. 1 seed Montana State’s half of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-11-30T02:27:41.915Z",
+      "capturado_en": "2026-11-30T12:57:10.652Z",
       "notas": null
     },
     {
@@ -254,7 +295,7 @@
       "equipo_visitante": null,
       "resumen": "The engine is all revved as FCS football heads up the on-ramp to the second season. Here are predictions of first-round playoff games on No. 2 seed Tarleton State’s half of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-11-30T02:27:41.915Z",
+      "capturado_en": "2026-11-30T12:57:10.652Z",
       "notas": null
     },
     {
@@ -293,7 +334,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-11-30T02:27:41.915Z",
+      "capturado_en": "2026-11-30T12:57:10.653Z",
       "notas": null
     },
     {
@@ -332,7 +373,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-11-30T02:27:41.915Z",
+      "capturado_en": "2026-11-30T12:57:10.653Z",
       "notas": null
     },
     {
@@ -371,7 +412,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T02:27:41.916Z",
+      "capturado_en": "2026-11-30T12:57:10.654Z",
       "notas": null
     },
     {
@@ -410,7 +451,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T02:27:41.916Z",
+      "capturado_en": "2026-11-30T12:57:10.654Z",
       "notas": null
     },
     {
@@ -424,7 +465,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the AI-powered Opta supercomputer, we provide our UEFA Champions League match predictions for every game across the 2026-27 competition.",
       "insight": null,
-      "capturado_en": "2026-11-30T02:27:41.916Z",
+      "capturado_en": "2026-11-30T12:57:10.655Z",
       "notas": null
     },
     {
@@ -438,7 +479,7 @@
       "equipo_visitante": null,
       "resumen": "We look back on the weekend’s Premier League action by jumping to five conclusions based on just a single round of action.",
       "insight": null,
-      "capturado_en": "2026-11-30T02:27:41.916Z",
+      "capturado_en": "2026-11-30T12:57:10.655Z",
       "notas": null
     },
     {
@@ -452,7 +493,7 @@
       "equipo_visitante": null,
       "resumen": "Eleven teams are qualified for the 2026 FCS playoffs. With 13 more teams about to get the call on Selection Sunday, our bracketology predicts how the field may turn out.",
       "insight": null,
-      "capturado_en": "2026-11-30T02:27:41.916Z",
+      "capturado_en": "2026-11-30T12:57:10.655Z",
       "notas": null
     },
     {
@@ -491,7 +532,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T02:27:41.916Z",
+      "capturado_en": "2026-11-30T12:57:10.655Z",
       "notas": null
     },
     {
@@ -530,7 +571,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T02:27:41.917Z",
+      "capturado_en": "2026-11-30T12:57:10.655Z",
       "notas": null
     },
     {
@@ -544,46 +585,7 @@
       "equipo_visitante": null,
       "resumen": "Who will win the 2026 MLS Cup? Here, we detail how the Opta supercomputer sees the 2026 Major League Soccer play-offs bracket playing out.",
       "insight": null,
-      "capturado_en": "2026-11-30T02:27:41.917Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "269255",
-      "titulo": "Man City vs Tottenham Prediction: WSL Preview",
-      "url": "https://theanalyst.com/articles/man-city-vs-tottenham-prediction-wsl-preview-11-2026",
-      "fecha_publicacion": "2026-11-20T11:04:43.000Z",
-      "tipo": "match_preview",
-      "liga": "WSL",
-      "equipo_local": "Man City",
-      "equipo_visitante": "Tottenham",
-      "resumen": "Can Andrée Jeglertz’s side bounce back after their defeat at Chelsea? Look ahead to this Women’s Super League game with our Man City vs Tottenham prediction and preview.",
-      "insight": {
-        "match_slug": "2026-11-20_man-city_vs_tottenham",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "WSL",
-        "equipo_local": "Man City",
-        "equipo_visitante": "Tottenham",
-        "probabilidades": {
-          "home": 0.74,
-          "draw": 0.152,
-          "away": 0.74,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": "Man City have won each of their last 17 WSL home games, including all 10 in 2026; only Chelsea have ever won more home matches in a calendar year, winning 11 in both 2022 and 2023.",
-          "racha_visitante": "Tottenham have lost six of their last seven away matches against Man City in all competitions (W1).",
-          "h2h_resumen": "Man City vs Tottenham Head-to-Head The two sides’ history points confidently in City’s favour."
-        },
-        "resumen": "Can Andrée Jeglertz’s side bounce back after their defeat at Chelsea? Look ahead to this Women’s Super League game with our Man City vs Tottenham prediction and preview.",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-11-30T02:27:41.917Z",
+      "capturado_en": "2026-11-30T12:57:10.656Z",
       "notas": null
     }
   ],

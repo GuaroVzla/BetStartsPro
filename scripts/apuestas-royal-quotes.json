@@ -2,43 +2,61 @@
   "target_app": "BetStats Pro",
   "source": "apuestas_royal_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-11-29",
+  "fecha_extraccion": "2026-11-30",
   "zona_horaria": "America/Caracas",
   "total_cotizaciones": 15,
   "cotizaciones": [
     {
       "match_slug": "2026-12-01_hapoel-jerusalem_vs_hapoel-haifa",
       "deporte": "Fútbol",
-      "liga": "Liga Premier",
+      "liga": "ISRAEL: Ligat ha'Al",
       "fecha_local": "2026-12-01",
       "hora_local": "13:45",
-      "equipo_local": "Hapoel Jerusalem FC",
-      "equipo_visitante": "Hapoel Haifa FC",
+      "equipo_local": "Hapoel Haifa",
+      "equipo_visitante": "Hapoel Jerusalem",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 2.74,
+        "local_1": 2.62,
         "empate_x": 3.35,
-        "visitante_2": 2.34
+        "visitante_2": 2.46
       },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
+      "capturado_en": "2026-11-30T08:57:02-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
     {
-      "match_slug": "2026-12-01_ironi-tiberias_vs_hapoel-ramat-gan-givatayim",
+      "match_slug": "2026-12-01_ironi-tiberias_vs_hap-ramat-gan",
       "deporte": "Fútbol",
-      "liga": "Liga Premier",
+      "liga": "ISRAEL: Ligat ha'Al",
       "fecha_local": "2026-12-01",
       "hora_local": "13:30",
       "equipo_local": "Ironi Tiberias",
-      "equipo_visitante": "Hapoel Ramat Gan Givatayim FC",
+      "equipo_visitante": "Hap. Ramat Gan",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 2.52,
-        "empate_x": 3.5,
+        "local_1": 2.54,
+        "empate_x": 3.45,
         "visitante_2": 2.48
       },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
+      "capturado_en": "2026-11-30T08:57:02-04:00",
+      "url": "https://app.apuestasroyal.com/",
+      "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
+    },
+    {
+      "match_slug": "2026-12-02_monterrey_vs_cd-guadalajara",
+      "deporte": "Fútbol",
+      "liga": "Liga MX",
+      "fecha_local": "2026-12-02",
+      "hora_local": "17:00",
+      "equipo_local": "CF Monterrey",
+      "equipo_visitante": "CD Guadalajara",
+      "mercado": "1X2",
+      "cuotas_1x2": {
+        "local_1": 2.38,
+        "empate_x": 3.2,
+        "visitante_2": 2.94
+      },
+      "capturado_en": "2026-11-30T08:57:02-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -52,11 +70,11 @@
       "equipo_visitante": "Everton FC",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 2,
+        "local_1": 1.98,
         "empate_x": 3.8,
-        "visitante_2": 3.75
+        "visitante_2": 3.8
       },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
+      "capturado_en": "2026-11-30T08:57:02-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -70,29 +88,47 @@
       "equipo_visitante": "PSV Eindhoven",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 2.86,
+        "local_1": 2.76,
         "empate_x": 3.95,
-        "visitante_2": 2.14
+        "visitante_2": 2.2
       },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
+      "capturado_en": "2026-11-30T08:57:02-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
     {
-      "match_slug": "2026-12-01_reading_vs_doncaster-rovers",
+      "match_slug": "2026-12-06_famalicao_vs_academico-viseu",
       "deporte": "Fútbol",
-      "liga": "Liga Uno",
-      "fecha_local": "2026-12-01",
-      "hora_local": "16:00",
-      "equipo_local": "FC Reading",
-      "equipo_visitante": "Doncaster Rovers",
+      "liga": "Primeira Liga Portuguesa",
+      "fecha_local": "2026-12-06",
+      "hora_local": "16:30",
+      "equipo_local": "FC Famalicao",
+      "equipo_visitante": "Academico de Viseu FC",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 1.52,
-        "empate_x": 4.3,
-        "visitante_2": 5
+        "local_1": 1.85,
+        "empate_x": 3.55,
+        "visitante_2": 4.1
       },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
+      "capturado_en": "2026-11-30T08:57:02-04:00",
+      "url": "https://app.apuestasroyal.com/",
+      "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
+    },
+    {
+      "match_slug": "2026-12-01_reading_vs_doncaster",
+      "deporte": "Fútbol",
+      "liga": "INGLATERRA: League One",
+      "fecha_local": "2026-12-01",
+      "hora_local": "16:00",
+      "equipo_local": "Reading",
+      "equipo_visitante": "Doncaster",
+      "mercado": "1X2",
+      "cuotas_1x2": {
+        "local_1": 1.47,
+        "empate_x": 4.4,
+        "visitante_2": 5.4
+      },
+      "capturado_en": "2026-11-30T08:57:02-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -106,11 +142,11 @@
       "equipo_visitante": "FC Ingolstadt 04",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 2.28,
+        "local_1": 2.34,
         "empate_x": 3.7,
-        "visitante_2": 2.56
+        "visitante_2": 2.5
       },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
+      "capturado_en": "2026-11-30T08:57:02-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -128,7 +164,7 @@
         "empate_x": 4.8,
         "visitante_2": 7.6
       },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
+      "capturado_en": "2026-11-30T08:57:02-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -142,11 +178,11 @@
       "equipo_visitante": "Melbourne Victory FC",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 2.38,
+        "local_1": 2.36,
         "empate_x": 3.45,
-        "visitante_2": 2.76
+        "visitante_2": 2.74
       },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
+      "capturado_en": "2026-11-30T08:57:02-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -161,10 +197,28 @@
       "mercado": "1X2",
       "cuotas_1x2": {
         "local_1": 1.53,
-        "empate_x": 4.1,
-        "visitante_2": 5.6
+        "empate_x": 4,
+        "visitante_2": 5.8
       },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
+      "capturado_en": "2026-11-30T08:57:02-04:00",
+      "url": "https://app.apuestasroyal.com/",
+      "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
+    },
+    {
+      "match_slug": "2026-11-30_belgica-sub-17_vs_arabia-saudi-sub-17",
+      "deporte": "Fútbol",
+      "liga": "MUNDIAL: Mundial Sub-17 - Playoffs",
+      "fecha_local": "2026-11-30",
+      "hora_local": "09:30",
+      "equipo_local": "Bélgica Sub-17",
+      "equipo_visitante": "Arabia Saudí Sub-17",
+      "mercado": "1X2",
+      "cuotas_1x2": {
+        "local_1": 1.49,
+        "empate_x": 3.85,
+        "visitante_2": 6
+      },
+      "capturado_en": "2026-11-30T08:57:02-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -178,11 +232,11 @@
       "equipo_visitante": "Union Berlin",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 1.36,
-        "empate_x": 6,
-        "visitante_2": 7.8
+        "local_1": 1.37,
+        "empate_x": 5.8,
+        "visitante_2": 7.6
       },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
+      "capturado_en": "2026-11-30T08:57:02-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
@@ -196,83 +250,29 @@
       "equipo_visitante": "Chrobry Glogow",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 1.74,
+        "local_1": 1.73,
         "empate_x": 3.75,
         "visitante_2": 3.9
       },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
+      "capturado_en": "2026-11-30T08:57:02-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     },
     {
-      "match_slug": "2026-12-03_tottenham-hotspur_vs_fulham",
+      "match_slug": "2026-12-01_midlands-wanderers_vs_lerumo-lions",
       "deporte": "Fútbol",
-      "liga": "Premier League",
-      "fecha_local": "2026-12-03",
-      "hora_local": "16:00",
-      "equipo_local": "Tottenham Hotspur FC",
-      "equipo_visitante": "FC Fulham",
+      "liga": "SUDÁFRICA: Cup",
+      "fecha_local": "2026-12-01",
+      "hora_local": "09:30",
+      "equipo_local": "Midlands Wanderers",
+      "equipo_visitante": "Lerumo Lions",
       "mercado": "1X2",
       "cuotas_1x2": {
-        "local_1": 1.74,
-        "empate_x": 4,
-        "visitante_2": 4.8
+        "local_1": 2.64,
+        "empate_x": 2.96,
+        "visitante_2": 2.62
       },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
-      "url": "https://app.apuestasroyal.com/",
-      "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
-    },
-    {
-      "match_slug": "2026-12-07_al-qadisiyah_vs_al-shamal",
-      "deporte": "Fútbol",
-      "liga": "AFC Champions League Elite",
-      "fecha_local": "2026-12-07",
-      "hora_local": "12:00",
-      "equipo_local": "Al-Qadisiyah",
-      "equipo_visitante": "Al-Shamal",
-      "mercado": "1X2",
-      "cuotas_1x2": {
-        "local_1": 1.32,
-        "empate_x": 5.6,
-        "visitante_2": 6.8
-      },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
-      "url": "https://app.apuestasroyal.com/",
-      "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
-    },
-    {
-      "match_slug": "2026-12-05_ssc-napoles_vs_us-lecce",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "fecha_local": "2026-12-05",
-      "hora_local": "15:45",
-      "equipo_local": "SSC Nápoles",
-      "equipo_visitante": "US Lecce",
-      "mercado": "1X2",
-      "cuotas_1x2": {
-        "local_1": 1.37,
-        "empate_x": 5.4,
-        "visitante_2": 8.8
-      },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
-      "url": "https://app.apuestasroyal.com/",
-      "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
-    },
-    {
-      "match_slug": "2026-12-05_cd-tenerife_vs_cd-eldense",
-      "deporte": "Fútbol",
-      "liga": "LaLiga 2",
-      "fecha_local": "2026-12-05",
-      "hora_local": "16:00",
-      "equipo_local": "CD Tenerife",
-      "equipo_visitante": "CD Eldense",
-      "mercado": "1X2",
-      "cuotas_1x2": {
-        "local_1": 2.02,
-        "empate_x": 3.15,
-        "visitante_2": 3.8
-      },
-      "capturado_en": "2026-11-29T22:27:35-04:00",
+      "capturado_en": "2026-11-30T08:57:02-04:00",
       "url": "https://app.apuestasroyal.com/",
       "nota": "Cuota 1X2 publicada por la API autenticada del lobby de Apuestas Royal"
     }
