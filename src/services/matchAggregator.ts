@@ -1313,16 +1313,26 @@ async function buildDashboardData(): Promise<DashboardData> {
     let existing = mergedByKey.get(key);
     if (!existing) {
       const dateBucket = dateInVET(match.commenceTime);
-      const candidates = byDateBucket.get(dateBucket) ?? [];
-      existing = candidates.find(
-        (c) =>
-          namesLikelyMatch(c.home.name, match.home.name) &&
-          namesLikelyMatch(c.away.name, match.away.name),
-      );
+      const bucketCandidates = byDateBucket.get(dateBucket) ?? [];
+      // También revisar buckets adyacentes: fuentes con hora placeholder (00:00Z)
+      // pueden caer en distinto día VET para el mismo partido.
+      const prev = new Date(new Date(dateBucket + "T12:00:00Z").getTime() - 86400000).toISOString().slice(0, 10);
+      const next = new Date(new Date(dateBucket + "T12:00:00Z").getTime() + 86400000).toISOString().slice(0, 10);
+      const candidates = [
+        ...bucketCandidates,
+        ...(byDateBucket.get(prev) ?? []),
+        ...(byDateBucket.get(next) ?? []),
+      ];
+      existing = candidates.find((c) => {
+        if (!namesLikelyMatch(c.home.name, match.home.name)) return false;
+        if (!namesLikelyMatch(c.away.name, match.away.name)) return false;
+        const diffMs = Math.abs(new Date(c.commenceTime).getTime() - new Date(match.commenceTime).getTime());
+        return diffMs <= 26 * 60 * 60 * 1000;
+      });
       if (!existing) {
         mergedByKey.set(key, match);
-        candidates.push(match);
-        byDateBucket.set(dateBucket, candidates);
+        bucketCandidates.push(match);
+        byDateBucket.set(dateBucket, bucketCandidates);
         continue;
       }
     }
@@ -1331,6 +1341,19 @@ async function buildDashboardData(): Promise<DashboardData> {
     existing.sourceTags = Array.from(
       new Set([...(existing.sourceTags ?? []), ...(match.sourceTags ?? [])]),
     );
+    // Si el existente tiene hora placeholder (00:00:00Z) y el entrante no, preferir la hora real.
+    const exTime = new Date(existing.commenceTime);
+    const inTime = new Date(match.commenceTime);
+    const exPlaceholder = existing.commenceTime.endsWith("T00:00:00Z") || existing.commenceTime.endsWith("T00:00:00.000Z");
+    const inPlaceholder = match.commenceTime.endsWith("T00:00:00Z") || match.commenceTime.endsWith("T00:00:00.000Z");
+    if (exPlaceholder && !inPlaceholder && Number.isFinite(inTime.getTime())) {
+      existing.commenceTime = match.commenceTime;
+    } else if (!Number.isFinite(exTime.getTime()) && Number.isFinite(inTime.getTime())) {
+      existing.commenceTime = match.commenceTime;
+    }
+    if ((!existing.venue || existing.venue === "Sin especificar") && match.venue && match.venue !== "Sin especificar") {
+      existing.venue = match.venue;
+    }
     const incomingBookmakers = match.odds?.bookmakers ?? [];
     if (incomingBookmakers.length > 0) {
       const mergedBookmakers = dedupeBookmakers([

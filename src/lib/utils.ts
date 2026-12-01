@@ -68,6 +68,22 @@ function namesLikelyMatchNormalized(a: string, b: string): boolean {
     return true;
   }
 
+  // Sufijo/prefijo genérico: "Real Tomayapo" vs "Tomayapo", "Coventry City" vs "Coventry".
+  // Solo si el nombre corto es distintivo (>=7 chars o >=2 tokens) y los tokens extra
+  // del largo son todos prefijos/sufijos de club genéricos.
+  const GENERIC_CLUB_TOKENS = new Set(["real", "city", "town", "united", "utd", "sporting", "sport", "cd", "sd", "ud", "ad", "ce", "ca", "ss", "us", "as", "rc", "fk", "nk", "sk", "bk", "if", "ff"]);
+  if (shorterTokens.length > 0 && longerTokens.length > shorterTokens.length) {
+    const shorterSet = new Set(shorterTokens);
+    const longerSet = new Set(longerTokens);
+    const allShortInLong = shorterTokens.every((t) => longerSet.has(t));
+    if (allShortInLong) {
+      const extras = longerTokens.filter((t) => !shorterSet.has(t));
+      const extrasGeneric = extras.length > 0 && extras.every((t) => GENERIC_CLUB_TOKENS.has(t));
+      const distinctive = shorterTokens.length >= 2 || shorterStr.length >= 7;
+      if (extrasGeneric && distinctive) return true;
+    }
+  }
+
   // Alias abreviado: todos los tokens del nombre corto deben coincidir por
   // igualdad o prefijo no ambiguo en el largo (p. ej. Man City/Manchester City).
   if (shorterTokens.length >= 2) {
