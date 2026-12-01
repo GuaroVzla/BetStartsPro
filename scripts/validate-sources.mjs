@@ -35,25 +35,6 @@ function record(name, status, detail) {
   results.push({ name, status, detail });
 }
 
-async function probeOddsApi() {
-  const key = process.env.THE_ODDS_API_KEY;
-  if (!key) return record("The Odds API", "not_configured", "falta THE_ODDS_API_KEY");
-  try {
-    const result = await fetchJson(
-      `https://api.the-odds-api.com/v4/sports?apiKey=${encodeURIComponent(key)}`,
-    );
-    record(
-      "The Odds API",
-      result.ok ? "ok" : "fail",
-      result.ok
-        ? `${Array.isArray(result.json) ? result.json.length : 0} deportes; remaining=${result.headers?.get?.("x-requests-remaining") ?? "?"}`
-        : `HTTP ${result.status} ${result.text.slice(0, 120)}`,
-    );
-  } catch (error) {
-    record("The Odds API", "fail", String(error).slice(0, 160));
-  }
-}
-
 async function probeApiSports() {
   const key = process.env.APISPORTS_KEY;
   if (!key) return record("API-Sports", "not_configured", "falta APISPORTS_KEY");
@@ -188,7 +169,6 @@ async function probeOpenLigaDb() {
 }
 
 await Promise.all([
-  probeOddsApi(),
   probeApiSports(),
   probeSportMonks(),
   probeEspn(),

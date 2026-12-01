@@ -7,11 +7,6 @@ import {
   fetchTeamStatistics,
   type ApiSportsEvent,
 } from "@/services/apiSportsService";
-import {
-  fetchOddsForLeague,
-  findOddsEventForTeams,
-  type NormalizedOddsEvent,
-} from "@/services/oddsApiService";
 import { fetchSportMonksForLeague } from "@/services/sportMonksService";
 import {
   canonicalFavoriteFromSummary,
@@ -37,8 +32,8 @@ import { listQuotes as listApuestasRoyalQuotes } from "@/services/apuestasRoyalI
 import { listInsights as listTheAnalystInsights } from "@/services/theAnalystStore";
 import { findTheAnalystMatch } from "@/services/theAnalystAdapter";
 import { listScoutingStatsPredictions } from "@/services/scoutingStatsStore";
-import { curatedRecordsToMatches } from "@/services/curatedAdapter";
-import { listCuratedMatches } from "@/services/curatedIngestStore";
+
+
 import { fetchAllSportsApiMatches } from "@/services/allSportsApiService";
 import { fetchFreeSourceMatches } from "@/services/freeSourcesService";
 import { enrichWithEspnStandings } from "@/services/espnStandingsService";
@@ -55,6 +50,7 @@ import {
 import type {
   AnalystInsight,
   DataSourceId,
+  NormalizedOddsEvent,
   BookmakerQuote,
   DashboardData,
   FormResult,
@@ -327,10 +323,10 @@ function buildIntel(params: {
 
 const MAX_QUOTE_AGE_MS = 24 * 60 * 60 * 1000;
 
-function dedupeBookmakers(bookmakers: BookmakerQuote[], now = Date.now()): BookmakerQuote[] {
+function dedupeBookmakers(bookmakers: BookmakerQuote[], now: Date = new Date()): BookmakerQuote[] {
   const fresh = bookmakers.filter((bookmaker) => {
     const ts = Date.parse(bookmaker.asOf ?? bookmaker.updatedAt);
-    return !Number.isFinite(ts) || now - ts <= MAX_QUOTE_AGE_MS;
+    return !Number.isFinite(ts) || now.getTime() - ts <= MAX_QUOTE_AGE_MS;
   });
   const candidates = fresh.length > 0 ? fresh : bookmakers;
   const byHouse = new Map<string, BookmakerQuote>();
@@ -366,15 +362,22 @@ function findOddsEvent(
   homeName: string,
   awayName: string,
 ): NormalizedOddsEvent | null {
-  const exact = findOddsEventForTeams(events, homeName, awayName);
-  if (exact) return exact;
-  return (
-    events.find(
-      (event) =>
-        namesLikelyMatch(event.homeTeam, homeName) &&
-        namesLikelyMatch(event.awayTeam, awayName),
-    ) ?? null
+  const normalizedHome = homeName.toLowerCase();
+  const normalizedAway = awayName.toLowerCase();
+  const exact = events.find(
+    (event) =>
+      event.homeTeam.toLowerCase() === normalizedHome &&
+      event.awayTeam.toLowerCase() === normalizedAway,
   );
+  if (exact) return exact;
+  const partial = events.find(
+    (event) =>
+      (event.homeTeam.toLowerCase().includes(normalizedHome) ||
+        normalizedHome.includes(event.homeTeam.toLowerCase())) &&
+      (event.awayTeam.toLowerCase().includes(normalizedAway) ||
+        normalizedAway.includes(event.awayTeam.toLowerCase())),
+  );
+  return partial ?? null;
 }
 
 function buildMatchStatus(
@@ -422,7 +425,7 @@ async function buildLiveLeague(league: LeagueInfo): Promise<LiveLeagueResult> {
     };
   }
 
-  const [standingsResult, injuriesResult, oddsLeagueResult] = await Promise.all([
+  const [standingsResult, injuriesResult] = await Promise.all([
     useSportMonks
       ? Promise.resolve({ standings: [], remaining: null, error: undefined })
       : fetchLeagueStandings(league),
@@ -434,7 +437,6 @@ async function buildLiveLeague(league: LeagueInfo): Promise<LiveLeagueResult> {
         error: undefined,
       })
       : fetchLeagueInjuries(league),
-    fetchOddsForLeague(league),
   ]);
 
   if (standingsResult.error) {
@@ -442,9 +444,6 @@ async function buildLiveLeague(league: LeagueInfo): Promise<LiveLeagueResult> {
   }
   if (injuriesResult.error && league.sport === "soccer") {
     warnings.push(`${league.name}: ${injuriesResult.error}`);
-  }
-  if (oddsLeagueResult.error) {
-    warnings.push(`${league.name}: ${oddsLeagueResult.error}`);
   }
 
   const uniqueTeamIds = Array.from(
@@ -481,11 +480,6 @@ async function buildLiveLeague(league: LeagueInfo): Promise<LiveLeagueResult> {
       event.awayTeamId,
       event.awayLogo,
     );
-    const oddsEvent = findOddsEvent(
-      oddsLeagueResult.events,
-      event.homeTeamName,
-      event.awayTeamName,
-    );
     const sportMonksOddsEvent = useSportMonks
       ? findOddsEvent(
         sportMonksResult.oddsEvents,
@@ -495,7 +489,6 @@ async function buildLiveLeague(league: LeagueInfo): Promise<LiveLeagueResult> {
       : null;
     const apiSportsOdds = oddsEventResults[index]?.bookmakers ?? [];
     const bookmakers = dedupeBookmakers([
-      ...(oddsEvent?.bookmakers ?? []),
       ...(sportMonksOddsEvent?.bookmakers ?? []),
       ...apiSportsOdds,
     ]);
@@ -546,7 +539,7 @@ async function buildLiveLeague(league: LeagueInfo): Promise<LiveLeagueResult> {
     league,
     matches,
     warnings,
-    oddsCredits: oddsLeagueResult.creditsRemaining,
+    oddsCredits: null,
     sportmonksCredits: sportMonksResult.creditsRemaining,
     apiCredits: minNullable(credits),
   };
@@ -592,7 +585,6 @@ function finalizeDashboard(
 
 function missingKeysDashboard(now: Date = new Date()): DashboardData {
   const missing: string[] = [];
-  if (!process.env.THE_ODDS_API_KEY) missing.push("THE_ODDS_API_KEY");
   if (!process.env.SPORTMONKS_KEY) missing.push("SPORTMONKS_KEY");
   if (!process.env.APISPORTS_KEY) missing.push("APISPORTS_KEY");
 
@@ -614,7 +606,6 @@ function missingKeysDashboard(now: Date = new Date()): DashboardData {
           : "No hay datos reales disponibles.",
       ],
       sources: {
-        oddsApi: Boolean(process.env.THE_ODDS_API_KEY),
         sportmonks: Boolean(process.env.SPORTMONKS_KEY),
         apiSports: Boolean(process.env.APISPORTS_KEY),
       },
@@ -625,16 +616,14 @@ function missingKeysDashboard(now: Date = new Date()): DashboardData {
 async function getAggregatedDataUnfinalized(): Promise<
   Omit<DashboardData, "dayCounts">
 > {
-  const hasOddsKey = Boolean(process.env.THE_ODDS_API_KEY);
   const hasSportMonksKey = Boolean(process.env.SPORTMONKS_KEY);
   const hasApiSportsKey = Boolean(process.env.APISPORTS_KEY);
 
   const missing: string[] = [];
-  if (!hasOddsKey) missing.push("THE_ODDS_API_KEY");
   if (!hasSportMonksKey) missing.push("SPORTMONKS_KEY");
   if (!hasApiSportsKey) missing.push("APISPORTS_KEY");
 
-  if (!hasOddsKey && !hasSportMonksKey && !hasApiSportsKey) {
+  if (!hasSportMonksKey && !hasApiSportsKey) {
     const base = missingKeysDashboard();
     return {
       matches: base.matches,
@@ -665,7 +654,6 @@ async function getAggregatedDataUnfinalized(): Promise<
     );
     const apiCredits = minNullable(results.map((result) => result.apiCredits));
     const sources = {
-      oddsApi: hasOddsKey,
       sportmonks: hasSportMonksKey,
       apiSports: hasApiSportsKey,
     };
@@ -729,7 +717,6 @@ async function getAggregatedDataUnfinalized(): Promise<
           `Fallo de las APIs premium: ${message}. No se muestran datos simulados.`,
         ]),
         sources: {
-          oddsApi: Boolean(process.env.THE_ODDS_API_KEY),
           sportmonks: Boolean(process.env.SPORTMONKS_KEY),
           apiSports: Boolean(process.env.APISPORTS_KEY),
         },
@@ -950,7 +937,7 @@ function withScoutingStatsInsights(matches: SportsMatch[]): {
     return {
       ...match,
       analyst: {
-        source: "opta-analyst" as const,
+        source: "scoutingstats" as const,
         xgHome: null,
         xgAway: null,
         winProbabilities: {
@@ -958,11 +945,13 @@ function withScoutingStatsInsights(matches: SportsMatch[]): {
           draw: found.drawProb,
           away: found.awayWinProb,
         },
+        streakHome: null,
+        streakAway: null,
         headline: "Predicción IA (ScoutingStats)",
-        summary: `Probabilidades 1X2: ${(found.homeWinProb * 100).toFixed(0)}% / ${(found.drawProb * 100).toFixed(0)}% / ${(found.awayWinProb * 100).toFixed(0)}%`,
-        confidence: "medium" as const,
-        keyFactors: ["Modelo IA ScoutingStats.ai"],
+        url: null,
         updatedAt: found.scrapedAt,
+        confidence: 0.6,
+        provenance: "editorial" as const,
       },
     };
   });
@@ -1015,7 +1004,7 @@ async function buildDashboardData(): Promise<DashboardData> {
           sportmonksRemaining: null,
           apiSportsRemaining: null,
           warnings: [],
-          sources: { oddsApi: false, sportmonks: false, apiSports: false },
+          sources: { sportmonks: false, apiSports: false },
         },
       },
       ahora,
@@ -1039,14 +1028,6 @@ async function buildDashboardData(): Promise<DashboardData> {
       "flashscore",
       async () => {
         const data = flashscoreRecordsToMatches(listFlashscoreRecords(), ahora);
-        return { data, dataPoints: data.length };
-      },
-      { fallback: [] as SportsMatch[] },
-    ),
-    runResilientSource(
-      "curated",
-      async () => {
-        const data = curatedRecordsToMatches(listCuratedMatches(), ahora);
         return { data, dataPoints: data.length };
       },
       { fallback: [] as SportsMatch[] },
@@ -1112,14 +1093,13 @@ async function buildDashboardData(): Promise<DashboardData> {
 
   const baseSettled = settled[0] as PromiseSettledResult<SourceResult<DashboardData>>;
   const flashscore = settled[1] as PromiseSettledResult<SourceResult<SportsMatch[]>>;
-  const curated = settled[2] as PromiseSettledResult<SourceResult<SportsMatch[]>>;
-  const free = settled[3] as PromiseSettledResult<
+  const free = settled[2] as PromiseSettledResult<
     SourceResult<Awaited<ReturnType<typeof fetchFreeSourceMatches>>>
   >;
-  const allSports = settled[4] as PromiseSettledResult<
+  const allSports = settled[3] as PromiseSettledResult<
     SourceResult<Awaited<ReturnType<typeof fetchAllSportsApiMatches>>>
   >;
-  const rundownSettled = settled[5] as PromiseSettledResult<
+  const rundownSettled = settled[4] as PromiseSettledResult<
     SourceResult<Awaited<ReturnType<typeof fetchTheRundownMatches>>>
   >;
 
@@ -1131,10 +1111,6 @@ async function buildDashboardData(): Promise<DashboardData> {
     flashscore.status === "fulfilled"
       ? flashscore.value
       : failedSourceResult("flashscore", [] as SportsMatch[], "Promise.allSettled rechazado");
-  const curatedResult =
-    curated.status === "fulfilled"
-      ? curated.value
-      : failedSourceResult("curated", [] as SportsMatch[], "Promise.allSettled rechazado");
   const freeResult =
     free.status === "fulfilled"
       ? free.value
@@ -1167,7 +1143,6 @@ async function buildDashboardData(): Promise<DashboardData> {
   const adapters = [
     baseResult,
     flashscoreResult,
-    curatedResult,
     freeResult,
     allSportsResult,
     rundownResult,
@@ -1176,13 +1151,10 @@ async function buildDashboardData(): Promise<DashboardData> {
   for (const adapter of adapters) {
     sourceHealth[adapter.source] = snapshotFromResult(adapter);
   }
-  // Las tres APIs premium se consultan dentro del mismo adapter; se refleja su
+  // Las APIs premium se consultan dentro del mismo adapter; se refleja su
   // configuración sin duplicar peticiones.
-  for (const id of ["the-odds-api", "sportmonks"] as const) {
-    const configured =
-      id === "the-odds-api"
-        ? baseResult.data.meta.sources.oddsApi
-        : baseResult.data.meta.sources.sportmonks;
+  for (const id of ["sportmonks"] as const) {
+    const configured = baseResult.data.meta.sources.sportmonks;
     if (configured) {
       sourceHealth[id] = {
         ...healthSnapshot(id),
@@ -1216,7 +1188,6 @@ async function buildDashboardData(): Promise<DashboardData> {
 
   const base = baseResult.data;
   const flashscoreMatches = tagMatches(flashscoreResult.data, "flashscore");
-  const curatedMatches = tagMatches(curatedResult.data, "curated");
   const freeSources = freeResult.data;
   const allSportsApi = allSportsResult.data;
   const rundown = rundownResult.data;
@@ -1224,7 +1195,6 @@ async function buildDashboardData(): Promise<DashboardData> {
   const baseSources: DataSourceId[] = [];
   if (base.meta.sources.apiSports) baseSources.push("api-sports");
   if (base.meta.sources.sportmonks) baseSources.push("sportmonks");
-  if (base.meta.sources.oddsApi) baseSources.push("the-odds-api");
   const taggedBase = tagMatches(base.matches, ...baseSources);
   // Las fuentes gratuitas ya vienen etiquetadas por partido en freeSourcesService;
   // no re-etiquetar globalmente para no inflar la procedencia.
@@ -1240,20 +1210,17 @@ async function buildDashboardData(): Promise<DashboardData> {
 
   const baseUpcoming = taggedBase.filter(esVigente);
   const upcomingFlashscore = flashscoreMatches.filter(esVigente);
-  const upcomingCurated = curatedMatches.filter(esVigente);
   const upcomingFree = taggedFree.filter(esVigente);
   const upcomingAllSports = taggedAllSports.filter(esVigente);
   const upcomingRundown = taggedRundown.filter(esVigente);
   const excluded =
     taggedBase.length - baseUpcoming.length +
     (flashscoreMatches.length - upcomingFlashscore.length) +
-    (curatedMatches.length - upcomingCurated.length) +
     (taggedFree.length - upcomingFree.length) +
     (taggedAllSports.length - upcomingAllSports.length) +
     (taggedRundown.length - upcomingRundown.length);
 
   const ingested = [
-    ...upcomingCurated,
     ...upcomingFlashscore,
     ...upcomingAllSports,
     ...upcomingRundown,
@@ -1297,7 +1264,6 @@ async function buildDashboardData(): Promise<DashboardData> {
             sources: {
               ...base.meta.sources,
               flashscore: upcomingFlashscore.length > 0,
-              curated: upcomingCurated.length > 0,
               espn: freeSources.sources.espn,
               sportsdb: freeSources.sources.sportsdb,
               openligadb: freeSources.sources.openligadb,
@@ -1343,19 +1309,20 @@ async function buildDashboardData(): Promise<DashboardData> {
     existing.sourceTags = Array.from(
       new Set([...(existing.sourceTags ?? []), ...(match.sourceTags ?? [])]),
     );
-    if (match.bookmakers.length > 0) {
-      existing.bookmakers = dedupeBookmakers([...existing.bookmakers, ...match.bookmakers], ahora);
-      existing.marketSummary = summarizeMarket(
-        existing.bookmakers,
-        existing.home.name,
-        existing.away.name,
-        existing.sport,
-      );
-      existing.favorite = canonicalFavoriteFromSummary(
-        existing.marketSummary,
-        existing.home.name,
-        existing.away.name,
-      );
+    const incomingBookmakers = match.odds?.bookmakers ?? [];
+    if (incomingBookmakers.length > 0) {
+      const mergedBookmakers = dedupeBookmakers([
+        ...existing.odds.bookmakers,
+        ...incomingBookmakers,
+      ], ahora);
+      existing.odds = {
+        ...existing.odds,
+        bookmakers: mergedBookmakers,
+        bookmakerCount: mergedBookmakers.length,
+      };
+      const canonicalFavorite = canonicalFavoriteFromSummary(existing.odds);
+      existing.favoriteSide = canonicalFavorite;
+      existing.canonicalFavorite = canonicalFavorite;
     }
   }
   const mergedMatches = Array.from(mergedByKey.values());
@@ -1382,7 +1349,6 @@ async function buildDashboardData(): Promise<DashboardData> {
           mode: "live",
           generatedAt: new Date().toISOString(),
           warnings: uniqueWarnings([
-            ...(upcomingCurated.length > 0 ? [`${upcomingCurated.length} partidos curados ETL pendientes hoy/mañana (VET).`] : []),
             ...(upcomingFlashscore.length > 0 ? [`${upcomingFlashscore.length} partidos de Flashscore pendientes hoy/mañana (VET).`] : []),
             ...(upcomingFree.length > 0 ? [`${upcomingFree.length} partidos de fuentes gratuitas (ESPN/TheSportsDB/OpenLigaDB) pendientes hoy/mañana (VET).`] : []),
             ...(upcomingAllSports.length > 0 ? [`${upcomingAllSports.length} partidos de AllSportsAPI pendientes hoy/mañana (VET).`] : []),
@@ -1402,7 +1368,6 @@ async function buildDashboardData(): Promise<DashboardData> {
           sources: {
             ...base.meta.sources,
             flashscore: upcomingFlashscore.length > 0,
-            curated: upcomingCurated.length > 0,
             espn: freeSources.sources.espn,
             sportsdb: freeSources.sources.sportsdb,
             openligadb: freeSources.sources.openligadb,

@@ -1,5 +1,5 @@
 import type { ApiSportsEvent } from "@/services/apiSportsService";
-import type { NormalizedOddsEvent } from "@/services/oddsApiService";
+import type { NormalizedOddsEvent } from "@/types/sports";
 import type { BookmakerQuote, LeagueInfo, OutcomePrices } from "@/types/sports";
 import { dateInVET, dateInVETOffset, normalizeCommenceTime } from "@/lib/format";
 import { canonicalBookmakerName } from "@/lib/utils";

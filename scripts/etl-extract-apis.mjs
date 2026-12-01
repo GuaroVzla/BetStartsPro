@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Extracción API-only (The Odds API, API-Sports, SportMonks) hacia payloads normalizados.
+ * Extracción API-only (API-Sports, SportMonks) hacia payloads normalizados.
  * No usa browser. Diseñado para cron/GitHub Actions.
  *
  * Uso:
@@ -19,7 +19,6 @@ const site = (cli.values.site ?? process.env.SITE_URL ?? "").replace(/\/$/, "");
 const ingestToken = process.env.INGEST_TOKEN ?? "";
 const allowStale = cli.flags.has("allow-stale");
 
-const ODDS_API_KEY = process.env.THE_ODDS_API_KEY;
 const SPORTMONKS_KEY = process.env.SPORTMONKS_KEY;
 const APISPORTS_KEY = process.env.APISPORTS_KEY;
 
@@ -63,68 +62,10 @@ const report = {
   window_vet: { today, tomorrow },
   sources: {},
   warnings: [],
-  counts: { odds_events: 0, api_sports_fixtures: 0, sportmonks_fixtures: 0, espn_events: 0, openligadb_matches: 0, normalized: 0 },
+  counts: { api_sports_fixtures: 0, sportmonks_fixtures: 0, espn_events: 0, openligadb_matches: 0, normalized: 0 },
 };
 
 const normalized = [];
-
-async function extractOddsApi() {
-  if (!ODDS_API_KEY) {
-    report.sources.the_odds_api = { enabled: false, reason: "missing THE_ODDS_API_KEY" };
-    return;
-  }
-  const sportsUrl = `https://api.the-odds-api.com/v4/sports?apiKey=${ODDS_API_KEY}`;
-  const sports = await fetchJson(sportsUrl);
-  if (!sports.ok) {
-    report.sources.the_odds_api = { enabled: true, ok: false, status: sports.status, error: sports.text.slice(0, 200) };
-    return;
-  }
-  const active = (sports.json ?? []).filter((s) => s.active && !s.has_outrights).slice(0, 20);
-  let events = 0;
-  for (const sport of active) {
-    const oddsUrl = `https://api.the-odds-api.com/v4/sports/${sport.key}/odds/?apiKey=${ODDS_API_KEY}&regions=us,eu,uk,au&markets=h2h&oddsFormat=decimal&dateFormat=iso`;
-    const odds = await fetchJson(oddsUrl);
-    if (!odds.ok) { report.warnings.push(`odds-api ${sport.key}: HTTP ${odds.status}`); continue; }
-    for (const ev of odds.json ?? []) {
-      const dateVet = toVetDate(ev.commence_time);
-      if (!allowStale && (!dateVet || !windowDates.has(dateVet))) continue;
-      const matchSlug = `${dateVet}_${slugify(ev.home_team)}_vs_${slugify(ev.away_team)}`;
-      const quotes = [];
-      for (const bm of ev.bookmakers ?? []) {
-        const h2h = bm.markets?.find((m) => m.key === "h2h");
-        if (!h2h) continue;
-        let home = null, draw = null, away = null;
-        for (const o of h2h.outcomes ?? []) {
-          const name = String(o.name ?? "").toLowerCase();
-          if (name === String(ev.home_team).toLowerCase()) home = o.price;
-          else if (name === String(ev.away_team).toLowerCase()) away = o.price;
-          else if (name === "draw" || name === "tie") draw = o.price;
-        }
-        if (!(home > 1) || !(away > 1)) continue;
-        quotes.push({ bookmaker: bm.title, canonical: String(bm.key ?? bm.title).toLowerCase(), home, draw: draw > 1 ? draw : null, away, updated_at: bm.last_update ?? null, source: "the-odds-api" });
-      }
-      if (quotes.length === 0) continue;
-      events++;
-      normalized.push({
-        match_key: matchSlug,
-        match_slug: matchSlug,
-        sport: sport.group ?? sport.key,
-        league: { id: sport.key, name: sport.title ?? sport.key },
-        commence_time_utc: ev.commence_time,
-        date_local_vet: dateVet,
-        time_local_vet: toVetTime(ev.commence_time),
-        status: "scheduled",
-        home: { name: ev.home_team },
-        away: { name: ev.away_team },
-        odds_1x2: quotes,
-        provenance: "api",
-        source: "odds-api",
-      });
-    }
-  }
-  report.sources.the_odds_api = { enabled: true, ok: true, events, remaining: sports.headers.get("x-requests-remaining") };
-  report.counts.odds_events = events;
-}
 
 async function extractApiSports() {
   if (!APISPORTS_KEY) {
@@ -335,7 +276,6 @@ async function extractOpenLigaDb() {
   report.counts.openligadb_matches = count;
 }
 
-await extractOddsApi();
 await extractApiSports();
 await extractSportMonks();
 await extractEspn();

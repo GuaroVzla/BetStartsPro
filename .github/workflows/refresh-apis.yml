@@ -17,7 +17,6 @@ jobs:
     env:
       INGEST_TOKEN: ${{ secrets.INGEST_TOKEN }}
       SITE_URL: ${{ secrets.SITE_URL }}
-      THE_ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
       SPORTMONKS_KEY: ${{ secrets.SPORTMONKS_KEY }}
       APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
       ALLSPORTSAPI_KEY: ${{ secrets.ALLSPORTSAPI_KEY }}

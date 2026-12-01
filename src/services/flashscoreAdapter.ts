@@ -108,7 +108,6 @@ function buildLeague(liga: string | null, sport: SportKey, fecha: string): Leagu
   return {
     id: `fs-${normalizeName(name) || "liga"}`,
     sport,
-    oddsApiKey: "",
     apiSportsId: 0,
     name: shortName,
     shortName,

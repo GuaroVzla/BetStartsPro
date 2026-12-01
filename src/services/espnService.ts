@@ -228,7 +228,6 @@ function resolveLeague(feed: EspnFeed, label: string, seasonYear: number): Leagu
   const league: LeagueInfo = {
     id: `espn-${slugify(label) || feed.sport}`,
     sport: feed.sport,
-    oddsApiKey: "",
     apiSportsId: 0,
     name: label,
     shortName: label,

@@ -9,26 +9,26 @@ export type InjuryImpact = "high" | "medium" | "low";
 export type DataMode = "live" | "hybrid";
 
 export type OddsSource =
-  | "the-odds-api"
   | "sportmonks"
   | "api-sports"
   | "espn"
   | "flashscore"
   | "allsportsapi"
   | "therundown"
-  | "apuestas-royal";
+  | "apuestas-royal"
+  | "curated";
 
 export type AnalyticsSource =
   | "the-analyst"
   | "sportmonks"
   | "api-sports"
+  | "scoutingstats"
   | "modelo";
 
 export type DataProvenance = "api" | "table-derived" | "editorial" | "none";
 
 /** Identificador estable de cada adapter/fuente que participa en la fusión. */
 export type DataSourceId =
-  | "the-odds-api"
   | "api-sports"
   | "sportmonks"
   | "espn"
@@ -114,7 +114,6 @@ export interface SportMeta {
 export interface LeagueInfo {
   id: string;
   sport: SportKey;
-  oddsApiKey: string;
   apiSportsId: number;
   sportmonksLeagueId?: number;
   /** Ruta ESPN usada por la fuente gratuita (p. ej. soccer/eng.1). */
@@ -247,6 +246,16 @@ export interface BookmakerQuote {
   overround?: number;
 }
 
+/** Evento de cuotas normalizado (1X2) para cruzar con fixtures de cualquier fuente. */
+export interface NormalizedOddsEvent {
+  id: string;
+  leagueId: string;
+  homeTeam: string;
+  awayTeam: string;
+  commenceTime: string;
+  bookmakers: BookmakerQuote[];
+}
+
 export interface MarketSummary {
   best: OutcomePrices;
   average: OutcomePrices;
@@ -288,7 +297,6 @@ export interface SportsMatch {
 }
 
 export interface ApiSourceStatus {
-  oddsApi: boolean;
   sportmonks: boolean;
   apiSports: boolean;
   flashscore?: boolean;

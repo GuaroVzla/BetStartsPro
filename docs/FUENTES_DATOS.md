@@ -6,7 +6,6 @@ Validación ejecutable: `npm run sources:check` (`scripts/validate-sources.mjs`)
 
 | Fuente | Requiere key | Aporta | Estado | Notas |
 |---|---:|---|---|---|
-| The Odds API | Sí (`THE_ODDS_API_KEY`) | Cuotas 1X2, casas, timestamps, créditos | Activa si hay key | Sin key se omite; no bloquea fuentes gratuitas. |
 | API-Sports | Sí (`APISPORTS_KEY`) | Fixtures, estado, standings, lesiones, stats, odds por evento | Activa si hay key | Fútbol, básquet, béisbol y hockey. |
 | SportMonks | Sí (`SPORTMONKS_KEY`) | Fixtures y cuotas de fútbol | Activa si hay key | Se usa como respaldo si API-Sports no devuelve eventos. |
 | ESPN (pública) | No | Fixtures, estado, sede y moneyline 1X2 | Activa | `soccer/all` cubre todas las competiciones de fútbol del día; feeds de NBA, Euroliga, NCAA (básquet), MLB, ligas invernales, NCAA (béisbol), NHL y NCAA (hockey). Endpoint no oficial; cache 30 min. |

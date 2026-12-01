@@ -75,7 +75,6 @@ export const LEAGUES: LeagueInfo[] = [
   {
     id: "epl",
     sport: "soccer",
-    oddsApiKey: "soccer_epl",
     apiSportsId: 39,
     sportmonksLeagueId: 8,
     espnPath: "soccer/eng.1",
@@ -87,7 +86,6 @@ export const LEAGUES: LeagueInfo[] = [
   {
     id: "laliga",
     sport: "soccer",
-    oddsApiKey: "soccer_spain_la_liga",
     apiSportsId: 140,
     espnPath: "soccer/esp.1",
     name: "LaLiga",
@@ -98,7 +96,6 @@ export const LEAGUES: LeagueInfo[] = [
   {
     id: "serie-a",
     sport: "soccer",
-    oddsApiKey: "soccer_italy_serie_a",
     apiSportsId: 135,
     espnPath: "soccer/ita.1",
     name: "Serie A",
@@ -109,7 +106,6 @@ export const LEAGUES: LeagueInfo[] = [
   {
     id: "bundesliga",
     sport: "soccer",
-    oddsApiKey: "soccer_germany_bundesliga",
     apiSportsId: 78,
     sportmonksLeagueId: 82,
     espnPath: "soccer/ger.1",
@@ -121,7 +117,6 @@ export const LEAGUES: LeagueInfo[] = [
   {
     id: "champions",
     sport: "soccer",
-    oddsApiKey: "soccer_uefa_champs_league",
     apiSportsId: 2,
     espnPath: "soccer/uefa.champions",
     name: "UEFA Champions League",
@@ -132,7 +127,6 @@ export const LEAGUES: LeagueInfo[] = [
   {
     id: "nba",
     sport: "basketball",
-    oddsApiKey: "basketball_nba",
     apiSportsId: 12,
     espnPath: "basketball/nba",
     name: "NBA",
@@ -143,7 +137,6 @@ export const LEAGUES: LeagueInfo[] = [
   {
     id: "euroleague",
     sport: "basketball",
-    oddsApiKey: "basketball_euroleague",
     apiSportsId: 120,
     espnPath: "basketball/euroleague",
     name: "Euroliga",
@@ -154,7 +147,6 @@ export const LEAGUES: LeagueInfo[] = [
   {
     id: "mlb",
     sport: "baseball",
-    oddsApiKey: "baseball_mlb",
     apiSportsId: 1,
     espnPath: "baseball/mlb",
     name: "MLB",
@@ -165,7 +157,6 @@ export const LEAGUES: LeagueInfo[] = [
   {
     id: "lidom",
     sport: "baseball",
-    oddsApiKey: "baseball_lidom",
     apiSportsId: 17,
     espnPath: "baseball/dominican-winter-league",
     name: "LIDOM",
@@ -176,7 +167,6 @@ export const LEAGUES: LeagueInfo[] = [
   {
     id: "nhl",
     sport: "hockey",
-    oddsApiKey: "icehockey_nhl",
     apiSportsId: 57,
     espnPath: "hockey/nhl",
     name: "NHL",

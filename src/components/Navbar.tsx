@@ -52,7 +52,6 @@ export function Navbar({ meta, todayCount, onRefresh, refreshing }: NavbarProps)
   }
 
   const hasLiveSources =
-    meta.sources.oddsApi ||
     meta.sources.sportmonks ||
     meta.sources.apiSports ||
     meta.sources.espn ||

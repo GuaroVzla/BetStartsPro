@@ -121,7 +121,6 @@ Las fuentes premium se omiten solas si sus variables están vacías; no se inven
 Crea `.env.local` a partir de `.env.example`. Para habilitar cobertura premium añade:
 
 ```env
-THE_ODDS_API_KEY=tu_clave_de_the_odds_api
 SPORTMONKS_KEY=tu_token_de_sportmonks
 APISPORTS_KEY=tu_clave_de_api_sports
 ALLSPORTSAPI_KEY=tu_clave_de_allsportsapi
@@ -133,7 +132,6 @@ INGEST_TOKEN=token_largo_y_aleatorio
 SITE_URL=https://betstatspro.tu-cuenta.workers.dev
 ```
 
-- **The Odds API** se consulta con `regions=us,eu`, `markets=h2h` y `oddsFormat=decimal`. La interfaz muestra los créditos restantes de `x-requests-remaining`.
 - **SportMonks** se consulta en Football v3 con el header `Authorization`. Aporta partidos y cuotas 1X2 de Premier League y Bundesliga en el plan free; sus créditos se leen de `rate_limit.remaining` / `x-ratelimit-remaining`. Si API-Sports no entrega eventos, SportMonks puede servir como fuente de partidos para esas ligas.
 - **API-Sports** usa una única clave con el header `x-apisports-key` y enruta al host correspondiente: Football v3, Basketball v1, Baseball v1 y Hockey v1.
 - Si una clave falta, la cuota se agota o una llamada falla, la capa de agregación devuelve advertencias y estado vacío (sin datos simulados).
@@ -174,7 +172,6 @@ src/
 │  └─ utils.ts
 ├─ services/
 │  ├─ apiSportsService.ts
-│  ├─ oddsApiService.ts
 │  ├─ sportMonksService.ts
 │  ├─ apuestasRoyalIngestStore.ts
 │  ├─ theAnalystStore.ts
@@ -235,7 +232,7 @@ El repositorio `https://github.com/GuaroVzla/BetStartsPro` incluye el workflow `
 
 Al terminar el workflow, abre **Workers y Pages → betstatspro → Dominios y rutas** en https://dash.cloudflare.com/ y encontrarás la URL `https://betstatspro.<tu-cuenta>.workers.dev`. El mismo enlace se imprime en el log del job de GitHub Actions.
 
-La app no usa datos simulados. Sin claves/fuentes configuradas mostrará estado vacío y advertencias; para datos reales agrega `THE_ODDS_API_KEY`, `SPORTMONKS_KEY` y `APISPORTS_KEY` como **Variables y secretos del Worker** en Cloudflare (no como secretos de GitHub), porque se leen en tiempo de ejecución dentro del Worker.
+La app no usa datos simulados. Sin claves/fuentes configuradas mostrará estado vacío y advertencias; para datos reales agrega `SPORTMONKS_KEY` y `APISPORTS_KEY` como **Variables y secretos del Worker** en Cloudflare (no como secretos de GitHub), porque se leen en tiempo de ejecución dentro del Worker.
 
 ## Scripts
 

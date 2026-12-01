@@ -68,7 +68,6 @@ async function executeFullIngestion(): Promise<{ data: DashboardData; stats: Ing
     stats.appliedRoyal = listApuestasRoyalQuotes().length;
     stats.appliedFlashscore = listFlashscoreRecords().length;
     stats.enabledSources.push(
-      ...(liveData.meta.sources.oddsApi ? ["the-odds-api"] : []),
       ...(liveData.meta.sources.sportmonks ? ["sportmonks"] : []),
       ...(liveData.meta.sources.apiSports ? ["api-sports"] : []),
       ...(liveData.meta.sources.flashscore ? ["flashscore"] : []),
@@ -98,7 +97,7 @@ async function executeFullIngestion(): Promise<{ data: DashboardData; stats: Ing
         sportmonksRemaining: null,
         apiSportsRemaining: null,
         warnings,
-        sources: { oddsApi: false, sportmonks: false, apiSports: false },
+        sources: { sportmonks: false, apiSports: false },
       },
     },
     stats,

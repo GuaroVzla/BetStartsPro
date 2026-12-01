@@ -107,7 +107,6 @@ function resolveLeague(label: string, key: string, season: string): LeagueInfo {
   return {
     id: `asa-${key || normalizeName(label) || "liga"}`,
     sport: "soccer",
-    oddsApiKey: "",
     apiSportsId: 0,
     name: label || "Fútbol internacional",
     shortName: label || "Fútbol",

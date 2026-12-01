@@ -190,7 +190,6 @@ function resolveLeague(item: RundownSport, season: string): LeagueInfo {
   return {
     id: `trd-${item.id}`,
     sport: item.sport,
-    oddsApiKey: "",
     apiSportsId: 0,
     name: item.label,
     shortName: item.label,

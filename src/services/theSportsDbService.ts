@@ -81,7 +81,6 @@ function buildLeague(event: JsonObject, sport: SportKey): LeagueInfo {
   return {
     id: `tsdb-${asString(event.idLeague) || normalizeName(name)}`,
     sport,
-    oddsApiKey: "",
     apiSportsId: 0,
     name,
     shortName: name,

@@ -70,7 +70,6 @@ function makeMatch(overrides = {}) {
     league: {
       id: "epl",
       sport: "soccer",
-      oddsApiKey: "",
       apiSportsId: 0,
       name: "Premier League",
       shortName: "EPL",

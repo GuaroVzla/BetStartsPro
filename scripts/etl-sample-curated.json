@@ -19,7 +19,7 @@
       "home": { "name": "Arsenal" },
       "away": { "name": "Chelsea" },
       "odds_1x2": [
-        { "bookmaker": "Bet365", "canonical": "bet365", "home": 1.95, "draw": 3.4, "away": 4.1, "updated_at": "2026-11-24T19:55:00Z", "source": "the-odds-api" }
+        { "bookmaker": "Bet365", "canonical": "bet365", "home": 1.95, "draw": 3.4, "away": 4.1, "updated_at": "2026-11-24T19:55:00Z", "source": "curated" }
       ],
       "provenance": "api"
     }

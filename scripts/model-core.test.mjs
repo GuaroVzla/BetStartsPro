@@ -48,8 +48,8 @@ test("createNameMatcher respeta el comportamiento con caché y es simétrico", (
 });
 
 test("canonicalBookmakerName deduplica prefijo de proveedor", () => {
-  assert.equal(canonicalBookmakerName("Bet365", "the-odds-api"), "bet365");
-  assert.equal(canonicalBookmakerName("the-odds-api Bet365", "the-odds-api"), "bet365");
+  assert.equal(canonicalBookmakerName("Bet365", "curated"), "bet365");
+  assert.equal(canonicalBookmakerName("curated Bet365", "curated"), "bet365");
 });
 
 test("devig proporcional elimina overround y conserva orden", () => {
