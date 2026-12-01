@@ -13,6 +13,9 @@ Validación ejecutable: `npm run sources:check` (`scripts/validate-sources.mjs`)
 | AllSportsAPI | Sí (`ALLSPORTSAPI_KEY`) | Fixtures de fútbol, cuotas 1X2 de varias casas y tablas reales | Activa si hay key | Tier gratuito: 2 ventanas de fixtures + odds y hasta 6 standings por actualización; caché 15 min. Sin xG ni lesiones. |
 | TheRundown | Sí (`THERUNDOWN_API_KEY`) | Fixtures multi-deporte y moneyline 1X2 de DraftKings/BetMGM/FanDuel | Activa si hay key | Plan gratis: 1 req/s, 20.000 data points/día, 5 min de retraso, 7 días de historia. `market_ids=1`, `main_line`, `hide_closed`, `offset=-240`, cache 30 min. |
 | OpenLigaDB | No | Fixtures/estado de Bundesliga | Activa | Respaldo de ESPN; se deduplica por fecha+equipos. |
+| ClubElo | No | Ratings Elo por club (fútbol) | Activa | CSV público por fecha; se usa como prior de fuerza en `elo` y mejora la confianza del modelo. |
+| SoccerStats | No | Tabla, forma, PPG local/visitante, goles, rachas | Activa | Scraping HTML server-rendered con caché; enriquece `intel.standings`/`intel.stats`. |
+| Football-Data.co.uk | No | Resultados históricos y stats por temporada (CSV) | Activa | CSV público por liga/temporada; enriquece forma y promedios de goles para calibración. |
 | Flashscore ingest | No | Partidos/cuotas capturadas por agente | Activa si hay seed/ingesta | Store en memoria; semilla en bundle. |
 | Apuestas Royal ingest | No | Cuotas locales capturadas | Activa si hay captura vigente | Sesión storageState. |
 | The Analyst | No | xG/probabilidades/rachas editoriales | Activa si hay seed/ingesta | Señal editorial, no verdad única. |

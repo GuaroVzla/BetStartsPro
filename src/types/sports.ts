@@ -40,6 +40,9 @@ export type DataSourceId =
   | "curated"
   | "apuestas-royal"
   | "the-analyst"
+  | "clubelo"
+  | "soccerstats"
+  | "footballdata"
   | "modelo";
 
 export type FusionLayer =
@@ -309,6 +312,9 @@ export interface ApiSourceStatus {
   openligadb?: boolean;
   allsportsapi?: boolean;
   therundown?: boolean;
+  clubelo?: boolean;
+  soccerstats?: boolean;
+  footballdata?: boolean;
 }
 
 export type SourceHealthStatus = "closed" | "open" | "half-open";

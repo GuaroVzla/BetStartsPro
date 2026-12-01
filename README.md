@@ -106,6 +106,9 @@ Con eso el dashboard se alimenta de:
 
 - **ESPN** (pública, sin key): fixtures, estado, sede y moneyline 1X2. Usa `soccer/all` para cubrir todas las competiciones de fútbol del día y feeds de NBA, Euroliga, NCAA, MLB, ligas invernales y NHL.
 - **OpenLigaDB** (pública, sin key): respaldo de Bundesliga.
+- **ClubElo** (pública, sin key): ratings Elo por club para prior de fuerza del modelo.
+- **SoccerStats** (pública, sin key): tablas, forma, PPG local/visitante y promedios de goles.
+- **Football-Data.co.uk** (pública, sin key): CSVs históricos por temporada para forma y promedios de goles.
 - **Ingestas locales** ya capturadas (Flashscore, The Analyst, Apuestas Royal) y ETL curado.
 
 Verificación:

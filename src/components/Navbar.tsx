@@ -57,7 +57,10 @@ export function Navbar({ meta, todayCount, onRefresh, refreshing }: NavbarProps)
     meta.sources.espn ||
     meta.sources.sportsdb ||
     meta.sources.curated ||
-    meta.sources.flashscore;
+    meta.sources.flashscore ||
+    meta.sources.clubelo ||
+    meta.sources.soccerstats ||
+    meta.sources.footballdata;
 
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/85 backdrop-blur-2xl supports-[backdrop-filter]:bg-white/75 dark:border-white/[0.06] dark:bg-ink-950/85 dark:supports-[backdrop-filter]:bg-ink-950/75">

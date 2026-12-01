@@ -39,6 +39,9 @@ import { fetchFreeSourceMatches } from "@/services/freeSourcesService";
 import { enrichWithEspnStandings } from "@/services/espnStandingsService";
 import { enrichWithFallbackStandings } from "@/services/fallbackStandingsService";
 import { enrichWithTheSportsDbStats } from "@/services/theSportsDbStatsService";
+import { enrichWithClubElo } from "@/services/clubEloService";
+import { enrichWithSoccerStats } from "@/services/soccerStatsService";
+import { enrichWithFootballData } from "@/services/footballDataService";
 import { fetchTheRundownMatches } from "@/services/theRundownService";
 import { buildRankedFavorites } from "@/services/favoriteRankingService";
 import {
@@ -1229,7 +1232,11 @@ async function buildDashboardData(): Promise<DashboardData> {
   if (ingested.length === 0) {
     const captured = withCapturedBookmakerQuotes(baseUpcoming, ahora);
     const analyst = withTheAnalystInsights(captured.matches);
-    const tsdbEnriched = await enrichWithTheSportsDbStats(analyst.matches);
+    const scouting = withScoutingStatsInsights(analyst.matches);
+    const eloEnriched = await enrichWithClubElo(scouting.matches, ahora);
+    const soccerStatsEnriched = await enrichWithSoccerStats(eloEnriched.matches, ahora);
+    const footballDataEnriched = await enrichWithFootballData(soccerStatsEnriched.matches, ahora);
+    const tsdbEnriched = await enrichWithTheSportsDbStats(footballDataEnriched.matches);
     const espnEnriched = await enrichWithEspnStandings(tsdbEnriched.matches);
     const enriched = await enrichWithFallbackStandings(espnEnriched.matches);
     return withRanking(
@@ -1253,8 +1260,20 @@ async function buildDashboardData(): Promise<DashboardData> {
               ...freeSources.warnings,
               ...allSportsApi.warnings,
               ...rundown.warnings,
+              ...eloEnriched.warnings,
+              ...soccerStatsEnriched.warnings,
+              ...footballDataEnriched.warnings,
               ...(analyst.applied > 0
                 ? [`${analyst.applied} análisis de The Analyst cruzados con partidos.`]
+                : []),
+              ...(eloEnriched.applied > 0
+                ? [`${eloEnriched.applied} partido(s) enriquecidos con Elo de ClubElo.`]
+                : []),
+              ...(soccerStatsEnriched.applied > 0
+                ? [`${soccerStatsEnriched.applied} partido(s) enriquecidos con SoccerStats.`]
+                : []),
+              ...(footballDataEnriched.applied > 0
+                ? [`${footballDataEnriched.applied} partido(s) enriquecidos con Football-Data.co.uk.`]
                 : []),
               ...(enriched.applied > 0
                 ? [`${enriched.applied} partido(s) con posiciones/forma de TheSportsDB (tier gratuito).`]
@@ -1269,6 +1288,9 @@ async function buildDashboardData(): Promise<DashboardData> {
               openligadb: freeSources.sources.openligadb,
               allsportsapi: allSportsApi.connected,
               therundown: rundown.connected,
+              clubelo: eloEnriched.connected,
+              soccerstats: soccerStatsEnriched.connected,
+              footballdata: footballDataEnriched.connected,
               theAnalyst: analyst.connected,
               apuestasRoyal: captured.royalConnected,
             },
@@ -1330,7 +1352,10 @@ async function buildDashboardData(): Promise<DashboardData> {
   const captured = withCapturedBookmakerQuotes(mergedMatches, ahora);
   const analyst = withTheAnalystInsights(captured.matches);
   const scouting = withScoutingStatsInsights(analyst.matches);
-  const tsdbEnriched = await enrichWithTheSportsDbStats(scouting.matches);
+  const eloEnriched = await enrichWithClubElo(scouting.matches, ahora);
+  const soccerStatsEnriched = await enrichWithSoccerStats(eloEnriched.matches, ahora);
+  const footballDataEnriched = await enrichWithFootballData(soccerStatsEnriched.matches, ahora);
+  const tsdbEnriched = await enrichWithTheSportsDbStats(footballDataEnriched.matches);
   const espnEnriched = await enrichWithEspnStandings(tsdbEnriched.matches);
   const enriched = await enrichWithFallbackStandings(espnEnriched.matches);
   const finalMatches = enriched.matches;
@@ -1357,8 +1382,20 @@ async function buildDashboardData(): Promise<DashboardData> {
             ...freeSources.warnings,
             ...allSportsApi.warnings,
             ...rundown.warnings,
+            ...eloEnriched.warnings,
+            ...soccerStatsEnriched.warnings,
+            ...footballDataEnriched.warnings,
             ...(analyst.applied > 0
               ? [`${analyst.applied} análisis de The Analyst cruzados con partidos.`]
+              : []),
+            ...(eloEnriched.applied > 0
+              ? [`${eloEnriched.applied} partido(s) enriquecidos con Elo de ClubElo.`]
+              : []),
+            ...(soccerStatsEnriched.applied > 0
+              ? [`${soccerStatsEnriched.applied} partido(s) enriquecidos con SoccerStats.`]
+              : []),
+            ...(footballDataEnriched.applied > 0
+              ? [`${footballDataEnriched.applied} partido(s) enriquecidos con Football-Data.co.uk.`]
               : []),
             ...(enriched.applied > 0
               ? [`${enriched.applied} partido(s) con posiciones/forma de TheSportsDB (tier gratuito).`]
@@ -1375,6 +1412,9 @@ async function buildDashboardData(): Promise<DashboardData> {
             therundown: rundown.connected,
             theAnalyst: analyst.connected,
             apuestasRoyal: captured.royalConnected,
+            clubelo: eloEnriched.connected,
+            soccerstats: soccerStatsEnriched.connected,
+            footballdata: footballDataEnriched.connected,
           },
         },
       },
