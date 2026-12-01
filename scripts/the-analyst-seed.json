@@ -2,10 +2,24 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-11-30",
+  "fecha_extraccion": "2026-12-01",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
+    {
+      "articulo_id": "83282",
+      "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
+      "url": "https://theanalyst.com/articles/premier-league-match-predictions",
+      "fecha_publicacion": "2026-11-30T16:34:28.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 13 of the 2026-27 season.",
+      "insight": null,
+      "capturado_en": "2026-12-01T05:32:45.126Z",
+      "notas": null
+    },
     {
       "articulo_id": "270810",
       "titulo": "Ukraine vs England Prediction: Women’s World Cup Play-off Preview",
@@ -44,7 +58,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T12:57:10.648Z",
+      "capturado_en": "2026-12-01T05:32:45.130Z",
       "notas": null
     },
     {
@@ -83,7 +97,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T12:57:10.649Z",
+      "capturado_en": "2026-12-01T05:32:45.131Z",
       "notas": null
     },
     {
@@ -122,7 +136,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T12:57:10.650Z",
+      "capturado_en": "2026-12-01T05:32:45.132Z",
       "notas": null
     },
     {
@@ -161,7 +175,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-11-30T12:57:10.650Z",
+      "capturado_en": "2026-12-01T05:32:45.132Z",
       "notas": null
     },
     {
@@ -200,21 +214,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T12:57:10.651Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "83282",
-      "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
-      "url": "https://theanalyst.com/articles/premier-league-match-predictions",
-      "fecha_publicacion": "2026-11-27T07:17:49.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 11 of the 2026-27 season.",
-      "insight": null,
-      "capturado_en": "2026-11-30T12:57:10.651Z",
+      "capturado_en": "2026-12-01T05:32:45.133Z",
       "notas": null
     },
     {
@@ -253,7 +253,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T12:57:10.652Z",
+      "capturado_en": "2026-12-01T05:32:45.133Z",
       "notas": null
     },
     {
@@ -267,7 +267,7 @@
       "equipo_visitante": null,
       "resumen": "Arsenal, Barcelona, Bayern Munich, PSG and Real Madrid are the favourites for Champions League glory according to the Opta supercomputer.",
       "insight": null,
-      "capturado_en": "2026-11-30T12:57:10.652Z",
+      "capturado_en": "2026-12-01T05:32:45.133Z",
       "notas": null
     },
     {
@@ -281,7 +281,7 @@
       "equipo_visitante": null,
       "resumen": "The engine is all revved as FCS football heads up the on-ramp to the second season. Here are predictions of first-round playoff games in No. 1 seed Montana State’s half of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-11-30T12:57:10.652Z",
+      "capturado_en": "2026-12-01T05:32:45.133Z",
       "notas": null
     },
     {
@@ -295,7 +295,7 @@
       "equipo_visitante": null,
       "resumen": "The engine is all revved as FCS football heads up the on-ramp to the second season. Here are predictions of first-round playoff games on No. 2 seed Tarleton State’s half of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-11-30T12:57:10.652Z",
+      "capturado_en": "2026-12-01T05:32:45.133Z",
       "notas": null
     },
     {
@@ -334,7 +334,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-11-30T12:57:10.653Z",
+      "capturado_en": "2026-12-01T05:32:45.134Z",
       "notas": null
     },
     {
@@ -373,7 +373,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-11-30T12:57:10.653Z",
+      "capturado_en": "2026-12-01T05:32:45.134Z",
       "notas": null
     },
     {
@@ -412,7 +412,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T12:57:10.654Z",
+      "capturado_en": "2026-12-01T05:32:45.135Z",
       "notas": null
     },
     {
@@ -451,7 +451,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T12:57:10.654Z",
+      "capturado_en": "2026-12-01T05:32:45.135Z",
       "notas": null
     },
     {
@@ -465,7 +465,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the AI-powered Opta supercomputer, we provide our UEFA Champions League match predictions for every game across the 2026-27 competition.",
       "insight": null,
-      "capturado_en": "2026-11-30T12:57:10.655Z",
+      "capturado_en": "2026-12-01T05:32:45.135Z",
       "notas": null
     },
     {
@@ -479,7 +479,7 @@
       "equipo_visitante": null,
       "resumen": "We look back on the weekend’s Premier League action by jumping to five conclusions based on just a single round of action.",
       "insight": null,
-      "capturado_en": "2026-11-30T12:57:10.655Z",
+      "capturado_en": "2026-12-01T05:32:45.135Z",
       "notas": null
     },
     {
@@ -493,7 +493,7 @@
       "equipo_visitante": null,
       "resumen": "Eleven teams are qualified for the 2026 FCS playoffs. With 13 more teams about to get the call on Selection Sunday, our bracketology predicts how the field may turn out.",
       "insight": null,
-      "capturado_en": "2026-11-30T12:57:10.655Z",
+      "capturado_en": "2026-12-01T05:32:45.135Z",
       "notas": null
     },
     {
@@ -532,7 +532,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T12:57:10.655Z",
+      "capturado_en": "2026-12-01T05:32:45.136Z",
       "notas": null
     },
     {
@@ -571,7 +571,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-11-30T12:57:10.655Z",
+      "capturado_en": "2026-12-01T05:32:45.136Z",
       "notas": null
     },
     {
@@ -585,7 +585,7 @@
       "equipo_visitante": null,
       "resumen": "Who will win the 2026 MLS Cup? Here, we detail how the Opta supercomputer sees the 2026 Major League Soccer play-offs bracket playing out.",
       "insight": null,
-      "capturado_en": "2026-11-30T12:57:10.656Z",
+      "capturado_en": "2026-12-01T05:32:45.136Z",
       "notas": null
     }
   ],
