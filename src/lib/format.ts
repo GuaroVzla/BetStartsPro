@@ -87,6 +87,7 @@ export function formatSignedPercent(value: number, digits = 1): string {
 }
 
 export function formatInteger(value: number): string {
+  if (!Number.isFinite(value)) return "0";
   return integerFormatter.format(value);
 }
 

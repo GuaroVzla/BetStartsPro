@@ -231,7 +231,7 @@ export function Dashboard({ initialData, renderedAt }: DashboardProps) {
   return (
     <div className="min-h-screen">
       <div id="top" />
-      <Navbar meta={data.meta} todayCount={sportCountsByDay.today.soccer + sportCountsByDay.today.basketball + sportCountsByDay.today.baseball + sportCountsByDay.today.hockey} onRefresh={refreshData} refreshing={refreshing} />
+      <Navbar meta={data.meta} todayCount={(sportCountsByDay.today.soccer ?? 0) + (sportCountsByDay.today.basketball ?? 0) + (sportCountsByDay.today.baseball ?? 0) + (sportCountsByDay.today.hockey ?? 0)} onRefresh={refreshData} refreshing={refreshing} />
 
       <main className="mx-auto max-w-[1480px] px-4 pb-6 pt-4 sm:px-6">
         {refreshError ? (
