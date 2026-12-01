@@ -293,6 +293,7 @@ export interface ApiSourceStatus {
   apiSports: boolean;
   flashscore?: boolean;
   theAnalyst?: boolean;
+  scoutingStats?: boolean;
   apuestasRoyal?: boolean;
   curated?: boolean;
   espn?: boolean;

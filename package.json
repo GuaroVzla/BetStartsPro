@@ -18,6 +18,7 @@
     "royal:login": "node scripts/royal-login-session.mjs",
     "royal:export": "node scripts/royal-export-cdp.mjs",
     "refresh:the-analyst": "node scripts/the-analyst-scrape.mjs scripts/the-analyst-payload.json 20 prediction",
+    "refresh:scoutingstats": "node scripts/scoutingstats-scrape.mjs",
     "ingest:royal": "node scripts/ingest-apuestas-royal.mjs",
     "ingest:flashscore": "node scripts/ingest-payload.mjs",
     "etl:validate": "node scripts/validate-ingest-payload.mjs",

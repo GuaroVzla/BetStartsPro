@@ -359,7 +359,7 @@ export function fitDixonColesModel(
       const nextAttack =
         (gf + teamPrior) / Math.max(EPSILON, ef + teamPrior / Math.max(EPSILON, currentAttack));
       const nextDefense =
-        (ga + teamPrior) / Math.max(EPSILON, ea + teamPrior / Math.max(EPSILON, currentDefense));
+        (ea + teamPrior) / Math.max(EPSILON, ga + teamPrior / Math.max(EPSILON, currentDefense));
 
       const smoothAttack = Math.exp(
         clamp(Math.log(Math.max(EPSILON, nextAttack / Math.max(EPSILON, currentAttack))), -0.15, 0.15),

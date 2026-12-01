@@ -36,6 +36,7 @@ import { applyApuestasRoyalQuotes } from "@/services/apuestasRoyalAdapter";
 import { listQuotes as listApuestasRoyalQuotes } from "@/services/apuestasRoyalIngestStore";
 import { listInsights as listTheAnalystInsights } from "@/services/theAnalystStore";
 import { findTheAnalystMatch } from "@/services/theAnalystAdapter";
+import { listScoutingStatsPredictions } from "@/services/scoutingStatsStore";
 import { curatedRecordsToMatches } from "@/services/curatedAdapter";
 import { listCuratedMatches } from "@/services/curatedIngestStore";
 import { fetchAllSportsApiMatches } from "@/services/allSportsApiService";
@@ -910,6 +911,65 @@ let dashboardInFlight: Promise<DashboardData> | null = null;
  * fuentes y los cruces O(n·m), agotando el presupuesto de CPU (error 1102).
  * `forceRefresh` se reserva para el endpoint con `?refresh=1`.
  */
+function withScoutingStatsInsights(matches: SportsMatch[]): {
+  matches: SportsMatch[];
+  matched: number;
+} {
+  const predictions = listScoutingStatsPredictions();
+  if (predictions.length === 0) return { matches, matched: 0 };
+
+  let matched = 0;
+  const enriched = matches.map((match) => {
+    if (match.sport !== "soccer") return match;
+    const found = predictions.find(
+      (p) =>
+        namesLikelyMatch(p.home, match.home.name) &&
+        namesLikelyMatch(p.away, match.away.name),
+    );
+    if (!found) return match;
+    matched += 1;
+
+    if (match.analyst?.winProbabilities) {
+      const h = (match.analyst.winProbabilities.home + found.homeWinProb) / 2;
+      const d = (match.analyst.winProbabilities.draw + found.drawProb) / 2;
+      const a = (match.analyst.winProbabilities.away + found.awayWinProb) / 2;
+      const sum = h + d + a || 1;
+      return {
+        ...match,
+        analyst: {
+          ...match.analyst,
+          winProbabilities: {
+            home: Number((h / sum).toFixed(4)),
+            draw: Number((d / sum).toFixed(4)),
+            away: Number((a / sum).toFixed(4)),
+          },
+        },
+      };
+    }
+
+    return {
+      ...match,
+      analyst: {
+        source: "opta-analyst" as const,
+        xgHome: null,
+        xgAway: null,
+        winProbabilities: {
+          home: found.homeWinProb,
+          draw: found.drawProb,
+          away: found.awayWinProb,
+        },
+        headline: "Predicción IA (ScoutingStats)",
+        summary: `Probabilidades 1X2: ${(found.homeWinProb * 100).toFixed(0)}% / ${(found.drawProb * 100).toFixed(0)}% / ${(found.awayWinProb * 100).toFixed(0)}%`,
+        confidence: "medium" as const,
+        keyFactors: ["Modelo IA ScoutingStats.ai"],
+        updatedAt: found.scrapedAt,
+      },
+    };
+  });
+
+  return { matches: enriched, matched };
+}
+
 export async function getDashboardData(
   forceRefresh = false,
 ): Promise<DashboardData> {
@@ -1259,24 +1319,51 @@ async function buildDashboardData(): Promise<DashboardData> {
   // reconstruía la clave (y un `Intl.DateTimeFormat`) por cada comparación,
   // superando el límite de CPU del Worker al haber cientos de partidos.
   const mergedByKey = new Map<string, SportsMatch>();
+  const byDateBucket = new Map<string, SportsMatch[]>();
   for (const match of [...ingested, ...baseUpcoming]) {
     const key = keyOf(match);
-    const existing = mergedByKey.get(key);
+    let existing = mergedByKey.get(key);
     if (!existing) {
-      mergedByKey.set(key, match);
-      continue;
+      const dateBucket = dateInVET(match.commenceTime);
+      const candidates = byDateBucket.get(dateBucket) ?? [];
+      existing = candidates.find(
+        (c) =>
+          namesLikelyMatch(c.home.name, match.home.name) &&
+          namesLikelyMatch(c.away.name, match.away.name),
+      );
+      if (!existing) {
+        mergedByKey.set(key, match);
+        candidates.push(match);
+        byDateBucket.set(dateBucket, candidates);
+        continue;
+      }
     }
-    // El partido ganador conserva la identidad; las fuentes se suman para que
-    // el motor de fusión sepa quién respaldó cada señal.
+    // El partido ganador conserva la identidad; las fuentes y cuotas se suman para que
+    // el motor de fusión sepa quién respaldó cada señal y no se pierdan mercados.
     existing.sourceTags = Array.from(
       new Set([...(existing.sourceTags ?? []), ...(match.sourceTags ?? [])]),
     );
+    if (match.bookmakers.length > 0) {
+      existing.bookmakers = dedupeBookmakers([...existing.bookmakers, ...match.bookmakers], ahora);
+      existing.marketSummary = summarizeMarket(
+        existing.bookmakers,
+        existing.home.name,
+        existing.away.name,
+        existing.sport,
+      );
+      existing.favorite = canonicalFavoriteFromSummary(
+        existing.marketSummary,
+        existing.home.name,
+        existing.away.name,
+      );
+    }
   }
   const mergedMatches = Array.from(mergedByKey.values());
 
   const captured = withCapturedBookmakerQuotes(mergedMatches, ahora);
   const analyst = withTheAnalystInsights(captured.matches);
-  const tsdbEnriched = await enrichWithTheSportsDbStats(analyst.matches);
+  const scouting = withScoutingStatsInsights(analyst.matches);
+  const tsdbEnriched = await enrichWithTheSportsDbStats(scouting.matches);
   const espnEnriched = await enrichWithEspnStandings(tsdbEnriched.matches);
   const enriched = await enrichWithFallbackStandings(espnEnriched.matches);
   const finalMatches = enriched.matches;
