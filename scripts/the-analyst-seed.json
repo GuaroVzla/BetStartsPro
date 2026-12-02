@@ -7,6 +7,155 @@
   "total_registros": 20,
   "registros": [
     {
+      "articulo_id": "270873",
+      "titulo": "FCS Playoffs: Second-Round Predictions (Montana State Half of the Bracket)",
+      "url": "https://theanalyst.com/articles/fcs-playoffs-second-round-predictions-montana-state-half-of-the-bracket",
+      "fecha_publicacion": "2026-12-01T15:35:33.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "The playoffs in FCS football get even more serious as the teams that had first-round byes move into action and try to advance on the Road to Nashville. Here are predictions of second-round playoff games on second-seeded Tarleton State’s side of the bracket. ",
+      "insight": null,
+      "capturado_en": "2026-12-02T01:12:54.409Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "270924",
+      "titulo": "FCS Playoffs: Second-Round Predictions (Tarleton State Half of the Bracket)",
+      "url": "https://theanalyst.com/articles/fcs-playoffs-second-round-predictions-tarleton-state-half-of-the-bracket",
+      "fecha_publicacion": "2026-12-01T15:32:32.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "The playoffs in FCS football get even more serious as the teams that had first-round byes move into action and try to advance on the Road to Nashville. Here are predictions of second-round playoff games on second-seeded Tarleton State’s side of the bracket. ",
+      "insight": null,
+      "capturado_en": "2026-12-02T01:12:54.410Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "270978",
+      "titulo": "Barcelona vs Atlético Madrid Prediction: La Liga Preview",
+      "url": "https://theanalyst.com/articles/barcelona-vs-atletico-madrid-prediction-la-liga-preview-12-2026",
+      "fecha_publicacion": "2026-12-01T12:20:58.000Z",
+      "tipo": "match_preview",
+      "liga": "La Liga",
+      "equipo_local": "Barcelona",
+      "equipo_visitante": "Atlético Madrid",
+      "resumen": "Ahead of a huge top-of-the-table tussle in La Liga on Wednesday, we look ahead to the game with our Barcelona vs Atlético Madrid prediction and preview.",
+      "insight": {
+        "match_slug": "2026-12-01_barcelona_vs_atletico-madrid",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "La Liga",
+        "equipo_local": "Barcelona",
+        "equipo_visitante": "Atlético Madrid",
+        "probabilidades": {
+          "home": 0.636,
+          "draw": 0.184,
+          "away": 0.646,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": 0.73,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Barcelona vs Atlético Madrid Head-to-Head These two teams should be very familiar with one another by now, given Wednesday’s game will be their seventh head-to-head meeting in all competitions in 2026."
+        },
+        "resumen": "Ahead of a huge top-of-the-table tussle in La Liga on Wednesday, we look ahead to the game with our Barcelona vs Atlético Madrid prediction and preview.",
+        "metodo": "articulo",
+        "confianza": "baja"
+      },
+      "capturado_en": "2026-12-02T01:12:54.413Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "270802",
+      "titulo": "Brentford vs Arsenal Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/brentford-vs-arsenal-prediction-premier-league-12-2026",
+      "fecha_publicacion": "2026-12-01T11:54:02.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Brentford",
+      "equipo_visitante": "Arsenal",
+      "resumen": "After three games without a win, can Arsenal secure maximum points against Brentford? We look ahead to this Premier League match with our prediction and preview.",
+      "insight": {
+        "match_slug": "2026-12-01_brentford_vs_arsenal",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Brentford",
+        "equipo_visitante": "Arsenal",
+        "probabilidades": {
+          "home": 0.49,
+          "draw": 0.02,
+          "away": 0.49,
+          "inferidas": [
+            "draw"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "After three games without a win, can Arsenal secure maximum points against Brentford?",
+          "racha_visitante": "After three games without a win, can Arsenal secure maximum points against Brentford?",
+          "h2h_resumen": "Brentford vs Arsenal Head-to-Head After losing five of their first six away league games against Brentford between 1935 and 2021 (W1), Arsenal have now won three of their last four visits (D1)."
+        },
+        "resumen": "After three games without a win, can Arsenal secure maximum points against Brentford? We look ahead to this Premier League match with our prediction and preview.",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-02T01:12:54.413Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "270923",
+      "titulo": "Newcastle vs Manchester United Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/newcastle-vs-manchester-united-prediction-premier-league-12-2026",
+      "fecha_publicacion": "2026-12-01T11:14:06.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Newcastle",
+      "equipo_visitante": "Manchester United",
+      "resumen": "Will Mauricio Pochettino’s nightmare start continue at St James’ Park on Wednesday? We look ahead to the game with our Newcastle vs Manchester United prediction and preview.",
+      "insight": {
+        "match_slug": "2026-12-01_newcastle_vs_manchester-united",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Newcastle",
+        "equipo_visitante": "Manchester United",
+        "probabilidades": {
+          "home": 0.719,
+          "draw": 0.031,
+          "away": 0.25,
+          "inferidas": [
+            "draw"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "Overall, Man Utd have lost five of their last seven Premier League games against Newcastle (W2), as many defeats as they suffered in their previous 41 against the Magpies (W26 D10)",
+          "racha_visitante": "Overall, Man Utd have lost five of their last seven Premier League games against Newcastle (W2), as many defeats as they suffered in their previous 41 against the Magpies (W26 D10)",
+          "h2h_resumen": "Newcastle vs Manchester United Head-to-Head Man Utd have not found St James’ Park a pleasurable place to visit in recent years."
+        },
+        "resumen": "Will Mauricio Pochettino’s nightmare start continue at St James’ Park on Wednesday? We look ahead to the game with our Newcastle vs Manchester United prediction and preview.",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-02T01:12:54.413Z",
+      "notas": null
+    },
+    {
       "articulo_id": "83282",
       "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
       "url": "https://theanalyst.com/articles/premier-league-match-predictions",
@@ -17,7 +166,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 13 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-01T05:32:45.126Z",
+      "capturado_en": "2026-12-02T01:12:54.414Z",
       "notas": null
     },
     {
@@ -58,7 +207,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-01T05:32:45.130Z",
+      "capturado_en": "2026-12-02T01:12:54.414Z",
       "notas": null
     },
     {
@@ -97,7 +246,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-01T05:32:45.131Z",
+      "capturado_en": "2026-12-02T01:12:54.415Z",
       "notas": null
     },
     {
@@ -136,7 +285,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-01T05:32:45.132Z",
+      "capturado_en": "2026-12-02T01:12:54.415Z",
       "notas": null
     },
     {
@@ -175,7 +324,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-01T05:32:45.132Z",
+      "capturado_en": "2026-12-02T01:12:54.415Z",
       "notas": null
     },
     {
@@ -214,7 +363,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-01T05:32:45.133Z",
+      "capturado_en": "2026-12-02T01:12:54.416Z",
       "notas": null
     },
     {
@@ -253,7 +402,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-01T05:32:45.133Z",
+      "capturado_en": "2026-12-02T01:12:54.416Z",
       "notas": null
     },
     {
@@ -267,7 +416,7 @@
       "equipo_visitante": null,
       "resumen": "Arsenal, Barcelona, Bayern Munich, PSG and Real Madrid are the favourites for Champions League glory according to the Opta supercomputer.",
       "insight": null,
-      "capturado_en": "2026-12-01T05:32:45.133Z",
+      "capturado_en": "2026-12-02T01:12:54.416Z",
       "notas": null
     },
     {
@@ -281,7 +430,7 @@
       "equipo_visitante": null,
       "resumen": "The engine is all revved as FCS football heads up the on-ramp to the second season. Here are predictions of first-round playoff games in No. 1 seed Montana State’s half of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-12-01T05:32:45.133Z",
+      "capturado_en": "2026-12-02T01:12:54.416Z",
       "notas": null
     },
     {
@@ -295,7 +444,7 @@
       "equipo_visitante": null,
       "resumen": "The engine is all revved as FCS football heads up the on-ramp to the second season. Here are predictions of first-round playoff games on No. 2 seed Tarleton State’s half of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-12-01T05:32:45.133Z",
+      "capturado_en": "2026-12-02T01:12:54.416Z",
       "notas": null
     },
     {
@@ -334,7 +483,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-01T05:32:45.134Z",
+      "capturado_en": "2026-12-02T01:12:54.416Z",
       "notas": null
     },
     {
@@ -373,7 +522,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-01T05:32:45.134Z",
+      "capturado_en": "2026-12-02T01:12:54.417Z",
       "notas": null
     },
     {
@@ -412,7 +561,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-01T05:32:45.135Z",
+      "capturado_en": "2026-12-02T01:12:54.417Z",
       "notas": null
     },
     {
@@ -451,7 +600,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-01T05:32:45.135Z",
+      "capturado_en": "2026-12-02T01:12:54.420Z",
       "notas": null
     },
     {
@@ -465,127 +614,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the AI-powered Opta supercomputer, we provide our UEFA Champions League match predictions for every game across the 2026-27 competition.",
       "insight": null,
-      "capturado_en": "2026-12-01T05:32:45.135Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "269832",
-      "titulo": "Five Knee-Jerk Reactions to Premier League 2026-27 Matchday 11",
-      "url": "https://theanalyst.com/articles/premier-league-five-knee-jerk-reactions-2026-27-matchday-11",
-      "fecha_publicacion": "2026-11-23T13:39:53.000Z",
-      "tipo": "otro",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "We look back on the weekend’s Premier League action by jumping to five conclusions based on just a single round of action.",
-      "insight": null,
-      "capturado_en": "2026-12-01T05:32:45.135Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "269452",
-      "titulo": "FCS Playoff Bracket Predictions on the Eve of Selection Sunday",
-      "url": "https://theanalyst.com/articles/fcs-playoff-bracket-predictions-eve-of-selection-sunday-2026",
-      "fecha_publicacion": "2026-11-22T04:03:59.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "Eleven teams are qualified for the 2026 FCS playoffs. With 13 more teams about to get the call on Selection Sunday, our bracketology predicts how the field may turn out.",
-      "insight": null,
-      "capturado_en": "2026-12-01T05:32:45.135Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "269148",
-      "titulo": "Chelsea vs Leeds Prediction: Premier League Preview",
-      "url": "https://theanalyst.com/articles/chelsea-vs-leeds-prediction-premier-league-preview-11-2026",
-      "fecha_publicacion": "2026-11-21T12:20:57.000Z",
-      "tipo": "match_preview",
-      "liga": "Premier League",
-      "equipo_local": "Chelsea",
-      "equipo_visitante": "Leeds",
-      "resumen": "Can Xabi Alonso’s men get back to winning ways? Look ahead to this Premier League game at Stamford Bridge with our Chelsea vs Leeds prediction and preview.",
-      "insight": {
-        "match_slug": "2026-11-21_chelsea_vs_leeds",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Premier League",
-        "equipo_local": "Chelsea",
-        "equipo_visitante": "Leeds",
-        "probabilidades": {
-          "home": 0.511,
-          "draw": 0.248,
-          "away": 0.24,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": "W3 D1 L1",
-          "forma_visitante": null,
-          "racha_local": "The Whites last went unbeaten in three in a row against Chelsea between November 2000 and October 2001.",
-          "racha_visitante": null,
-          "h2h_resumen": "Moreover, the three managerial meetings between Chelsea boss Xabi Alonso and Leeds counterpart Daniel Farke have averaged six goals per game. Both managers have seen their sides score at least twice in all three of those matches, with Farke"
-        },
-        "resumen": "Can Xabi Alonso’s men get back to winning ways? Look ahead to this Premier League game at Stamford Bridge with our Chelsea vs Leeds prediction and preview.",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-01T05:32:45.136Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "269079",
-      "titulo": "Newcastle vs Arsenal Prediction: Premier League Preview",
-      "url": "https://theanalyst.com/articles/newcastle-vs-arsenal-prediction-premier-league-preview-11-2026",
-      "fecha_publicacion": "2026-11-21T12:20:53.000Z",
-      "tipo": "match_preview",
-      "liga": "Premier League",
-      "equipo_local": "Newcastle",
-      "equipo_visitante": "Arsenal",
-      "resumen": "Can Premier League leaders Arsenal keep up their winning run at Newcastle United? We look ahead to the clash at St James’ Park on Saturday with our prediction and preview.",
-      "insight": {
-        "match_slug": "2026-11-21_newcastle_vs_arsenal",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Premier League",
-        "equipo_local": "Newcastle",
-        "equipo_visitante": "Arsenal",
-        "probabilidades": {
-          "home": 0.217,
-          "draw": 0.219,
-          "away": 0.564,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": "Can Premier League leaders Arsenal keep up their winning run at Newcastle United?",
-          "racha_visitante": "Can Premier League leaders Arsenal keep up their winning run at Newcastle United?",
-          "h2h_resumen": "Newcastle vs Arsenal Head-to-Head Arsenal have taken all three points from their past three meetings with Newcastle, taking their overall tally of Premier League wins against the Magpies to 38 – they only have more against Everton (41) and "
-        },
-        "resumen": "Can Premier League leaders Arsenal keep up their winning run at Newcastle United? We look ahead to the clash at St James’ Park on Saturday with our prediction and preview.",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-01T05:32:45.136Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "269416",
-      "titulo": "MLS Cup 2026 Predictions: The Opta Supercomputer Play-Off Projections",
-      "url": "https://theanalyst.com/articles/mls-cup-2026-predictions-opta-supercomputer-play-off-projections",
-      "fecha_publicacion": "2026-11-20T12:00:53.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "Who will win the 2026 MLS Cup? Here, we detail how the Opta supercomputer sees the 2026 Major League Soccer play-offs bracket playing out.",
-      "insight": null,
-      "capturado_en": "2026-12-01T05:32:45.136Z",
+      "capturado_en": "2026-12-02T01:12:54.420Z",
       "notas": null
     }
   ],
