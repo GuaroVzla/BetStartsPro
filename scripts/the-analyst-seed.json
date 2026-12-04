@@ -2,10 +2,127 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-12-02",
+  "fecha_extraccion": "2026-12-03",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
+    {
+      "articulo_id": "271462",
+      "titulo": "England vs Ukraine Prediction: Women’s World Cup Play-Off Preview",
+      "url": "https://theanalyst.com/articles/england-vs-ukraine-prediction-womens-world-cup-2027-play-off",
+      "fecha_publicacion": "2026-12-03T18:06:44.000Z",
+      "tipo": "match_preview",
+      "liga": "Women’s World Cup Play-Off",
+      "equipo_local": "England",
+      "equipo_visitante": "Ukraine",
+      "resumen": "We look ahead to Saturday’s Women’s World Cup play-off second leg at Wembley Stadium with our England vs Ukraine prediction and preview. After a big first-leg victory, Sarina Wiegman’s side are closing in on a place in Brazil.",
+      "insight": {
+        "match_slug": "2026-12-03_england_vs_ukraine",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Women’s World Cup Play-Off",
+        "equipo_local": "England",
+        "equipo_visitante": "Ukraine",
+        "probabilidades": {
+          "home": 0.901,
+          "draw": 0.065,
+          "away": 0.034,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "England have won each of their last seven home matches without conceding.",
+          "racha_visitante": null,
+          "h2h_resumen": "Across those three meetings, Ukraine have averaged just 19% possession and have faced 75 more shots than they’ve recorded (14 for, 89 against). In the first leg, they faced 32 of those, with England getting 13 on target as well as hitting t"
+        },
+        "resumen": "We look ahead to Saturday’s Women’s World Cup play-off second leg at Wembley Stadium with our England vs Ukraine prediction and preview. After a big first-leg victory, Sarina Wiegman’s side are closing in on a place in Brazil.",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-04T03:55:01.303Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "271410",
+      "titulo": "Chelsea vs Liverpool Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/chelsea-vs-liverpool-premier-league-prediction-12-2026",
+      "fecha_publicacion": "2026-12-03T17:36:06.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Chelsea",
+      "equipo_visitante": "Liverpool",
+      "resumen": "We look ahead to Saturday’s Premier League game at Stamford Bridge with our Chelsea vs Liverpool prediction and preview. Can the Reds keep up a title push?",
+      "insight": {
+        "match_slug": "2026-12-03_chelsea_vs_liverpool",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Chelsea",
+        "equipo_visitante": "Liverpool",
+        "probabilidades": {
+          "home": 0.33,
+          "draw": 0.256,
+          "away": 0.414,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": "W2 D10 L8",
+          "forma_visitante": null,
+          "racha_local": "Liverpool are getting closer to the top two after their recent four-game Premier League unbeaten streak, but next up for them is a trip to Chelsea, who are trying to reignite their",
+          "racha_visitante": "Liverpool are getting closer to the top two after their recent four-game Premier League unbeaten streak, but next up for them is a trip to Chelsea, who are trying to reignite their",
+          "h2h_resumen": "Chelsea vs Liverpool Head-to-Head Chelsea are unbeaten in their last three Premier League meetings with Liverpool (W2 D1), earning as many wins in this run as they had in their previous 20 against the Reds (W2 D10 L8)."
+        },
+        "resumen": "We look ahead to Saturday’s Premier League game at Stamford Bridge with our Chelsea vs Liverpool prediction and preview. Can the Reds keep up a title push?",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-04T03:55:01.304Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "271388",
+      "titulo": "Man Utd vs Coventry Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/man-utd-vs-coventry-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-03T13:46:28.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Man Utd",
+      "equipo_visitante": "Coventry",
+      "resumen": "We look ahead to Saturday’s Premier League game with our Man Utd vs Coventry prediction and preview. Can Mauricio Pochettino get his first win as United boss at the fifth attempt?",
+      "insight": {
+        "match_slug": "2026-12-03_man-utd_vs_coventry",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Man Utd",
+        "equipo_visitante": "Coventry",
+        "probabilidades": {
+          "home": 0.498,
+          "draw": 0.253,
+          "away": 0.249,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Man Utd vs Coventry Head-to-Head This is the first meeting between Man Utd and Coventry in any competition since the 2023-24 FA Cup semi-final, when the Red Devils won 4-2 on penalties after a 3-3 draw at Wembley."
+        },
+        "resumen": "We look ahead to Saturday’s Premier League game with our Man Utd vs Coventry prediction and preview. Can Mauricio Pochettino get his first win as United boss at the fifth attempt?",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-04T03:55:01.304Z",
+      "notas": null
+    },
     {
       "articulo_id": "270780",
       "titulo": "2026 Week 13 NFL Predictions",
@@ -17,7 +134,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 13 games of the 2026 NFL season.",
       "insight": null,
-      "capturado_en": "2026-12-03T01:38:00.140Z",
+      "capturado_en": "2026-12-04T03:55:01.305Z",
       "notas": null
     },
     {
@@ -31,7 +148,7 @@
       "equipo_visitante": null,
       "resumen": "Your home for football predictions for various competitions in 2026-27 via the Opta supercomputer.",
       "insight": null,
-      "capturado_en": "2026-12-03T01:38:00.140Z",
+      "capturado_en": "2026-12-04T03:55:01.305Z",
       "notas": null
     },
     {
@@ -70,7 +187,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-03T01:38:00.143Z",
+      "capturado_en": "2026-12-04T03:55:01.305Z",
       "notas": null
     },
     {
@@ -111,7 +228,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-03T01:38:00.144Z",
+      "capturado_en": "2026-12-04T03:55:01.306Z",
       "notas": null
     },
     {
@@ -152,7 +269,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-03T01:38:00.144Z",
+      "capturado_en": "2026-12-04T03:55:01.306Z",
       "notas": null
     },
     {
@@ -191,7 +308,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-03T01:38:00.145Z",
+      "capturado_en": "2026-12-04T03:55:01.307Z",
       "notas": null
     },
     {
@@ -205,7 +322,7 @@
       "equipo_visitante": null,
       "resumen": "The playoffs in FCS football get even more serious as the teams that had first-round byes move into action and try to advance on the Road to Nashville. Here are predictions of second-round playoff games on second-seeded Tarleton State’s side of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-12-03T01:38:00.145Z",
+      "capturado_en": "2026-12-04T03:55:01.307Z",
       "notas": null
     },
     {
@@ -219,7 +336,7 @@
       "equipo_visitante": null,
       "resumen": "The playoffs in FCS football get even more serious as the teams that had first-round byes move into action and try to advance on the Road to Nashville. Here are predictions of second-round playoff games on second-seeded Tarleton State’s side of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-12-03T01:38:00.145Z",
+      "capturado_en": "2026-12-04T03:55:01.307Z",
       "notas": null
     },
     {
@@ -233,7 +350,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 13 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-03T01:38:00.146Z",
+      "capturado_en": "2026-12-04T03:55:01.308Z",
       "notas": null
     },
     {
@@ -274,7 +391,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-03T01:38:00.146Z",
+      "capturado_en": "2026-12-04T03:55:01.308Z",
       "notas": null
     },
     {
@@ -313,7 +430,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-03T01:38:00.147Z",
+      "capturado_en": "2026-12-04T03:55:01.309Z",
       "notas": null
     },
     {
@@ -352,7 +469,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-03T01:38:00.147Z",
+      "capturado_en": "2026-12-04T03:55:01.309Z",
       "notas": null
     },
     {
@@ -391,7 +508,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-03T01:38:00.148Z",
+      "capturado_en": "2026-12-04T03:55:01.309Z",
       "notas": null
     },
     {
@@ -430,7 +547,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-03T01:38:00.148Z",
+      "capturado_en": "2026-12-04T03:55:01.312Z",
       "notas": null
     },
     {
@@ -469,7 +586,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-03T01:38:00.149Z",
+      "capturado_en": "2026-12-04T03:55:01.313Z",
       "notas": null
     },
     {
@@ -483,7 +600,7 @@
       "equipo_visitante": null,
       "resumen": "Arsenal, Barcelona, Bayern Munich, PSG and Real Madrid are the favourites for Champions League glory according to the Opta supercomputer.",
       "insight": null,
-      "capturado_en": "2026-12-03T01:38:00.149Z",
+      "capturado_en": "2026-12-04T03:55:01.313Z",
       "notas": null
     },
     {
@@ -497,99 +614,7 @@
       "equipo_visitante": null,
       "resumen": "The engine is all revved as FCS football heads up the on-ramp to the second season. Here are predictions of first-round playoff games in No. 1 seed Montana State’s half of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-12-03T01:38:00.149Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "270318",
-      "titulo": "FCS Playoffs: First-Round Predictions (Tarleton State Half of the Bracket)",
-      "url": "https://theanalyst.com/articles/fcs-playoffs-first-round-predictions-tarleton-state-half-of-the-bracket",
-      "fecha_publicacion": "2026-11-25T19:05:46.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "The engine is all revved as FCS football heads up the on-ramp to the second season. Here are predictions of first-round playoff games on No. 2 seed Tarleton State’s half of the bracket. ",
-      "insight": null,
-      "capturado_en": "2026-12-03T01:38:00.152Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "269818",
-      "titulo": "Sporting CP vs Man Utd Prediction: UEFA Champions League Preview",
-      "url": "https://theanalyst.com/articles/sporting-cp-vs-man-utd-prediction-champions-league-preview-11-2026",
-      "fecha_publicacion": "2026-11-24T10:04:56.000Z",
-      "tipo": "match_preview",
-      "liga": "UEFA Champions League",
-      "equipo_local": "Sporting CP",
-      "equipo_visitante": "Man Utd",
-      "resumen": "We look ahead to Wednesday’s UEFA Champions League game at Estádio José Alvalade with our Sporting CP vs Man Utd prediction and preview.",
-      "insight": {
-        "match_slug": "2026-11-24_sporting-cp_vs_man-utd",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "UEFA Champions League",
-        "equipo_local": "Sporting CP",
-        "equipo_visitante": "Man Utd",
-        "probabilidades": {
-          "home": 0.395,
-          "draw": 0.248,
-          "away": 0.395,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "Sporting CP vs Man Utd Head-to-Head Sporting and United are meeting for the fifth time but first since the 2007-08 Champions League."
-        },
-        "resumen": "We look ahead to Wednesday’s UEFA Champions League game at Estádio José Alvalade with our Sporting CP vs Man Utd prediction and preview.",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-03T01:38:00.152Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "269744",
-      "titulo": "Club Brugge vs Liverpool Prediction: Champions League Preview",
-      "url": "https://theanalyst.com/articles/club-brugge-vs-liverpool-prediction-champions-league-preview-11-2026",
-      "fecha_publicacion": "2026-11-24T09:34:00.000Z",
-      "tipo": "match_preview",
-      "liga": "Champions League",
-      "equipo_local": "Club Brugge",
-      "equipo_visitante": "Liverpool",
-      "resumen": "We look ahead to Wednesday’s Champions League clash at Jan Breydelstadion with our Club Brugge vs Liverpool prediction and preview. Who will claim their fourth win of the league phase?",
-      "insight": {
-        "match_slug": "2026-11-24_club-brugge_vs_liverpool",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Champions League",
-        "equipo_local": "Club Brugge",
-        "equipo_visitante": "Liverpool",
-        "probabilidades": {
-          "home": 0.546,
-          "draw": 0.221,
-          "away": 0.546,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": "Liverpool are unbeaten in their three previous meetings with Club Brugge (W2 D1), and Opta’s supercomputer makes them favourites for victory here at 54.6%.",
-          "racha_visitante": "Liverpool are unbeaten in their three previous meetings with Club Brugge (W2 D1), and Opta’s supercomputer makes them favourites for victory here at 54.6%.",
-          "h2h_resumen": "Liverpool are unbeaten in their three previous meetings with Club Brugge (W2 D1), and Opta’s supercomputer makes them favourites for victory here at 54.6%. Brugge have lost nine of their 10 Champions League games against English opponents, "
-        },
-        "resumen": "We look ahead to Wednesday’s Champions League clash at Jan Breydelstadion with our Club Brugge vs Liverpool prediction and preview. Who will claim their fourth win of the league phase?",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-03T01:38:00.152Z",
+      "capturado_en": "2026-12-04T03:55:01.313Z",
       "notas": null
     }
   ],
