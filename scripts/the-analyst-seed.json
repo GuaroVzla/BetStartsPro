@@ -7,6 +7,250 @@
   "total_registros": 20,
   "registros": [
     {
+      "articulo_id": "271619",
+      "titulo": "Vancouver Whitecaps vs San Jose Earthquakes Prediction: MLS Cup Playoffs Preview",
+      "url": "https://theanalyst.com/articles/vancouver-whitecaps-vs-san-jose-earthquakes-mls-cup-playoffs-prediction-12-2026",
+      "fecha_publicacion": "2026-12-04T17:00:35.000Z",
+      "tipo": "match_preview",
+      "liga": "MLS Cup Playoffs",
+      "equipo_local": "Vancouver Whitecaps",
+      "equipo_visitante": "San Jose Earthquakes",
+      "resumen": "We look ahead to Sunday’s MLS Cup Playoffs clash at BC Place with our Vancouver Whitecaps vs San Jose Earthquakes prediction and preview. Can Jesper Sørensen’s side avoid an upset to reach the Western Conference final?",
+      "insight": {
+        "match_slug": "2026-12-04_vancouver-whitecaps_vs_san-jose-earthquakes",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "MLS Cup Playoffs",
+        "equipo_local": "Vancouver Whitecaps",
+        "equipo_visitante": "San Jose Earthquakes",
+        "probabilidades": {
+          "home": 0.602,
+          "draw": 0.209,
+          "away": 0.189,
+          "inferidas": [
+            "away"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Vancouver Whitecaps vs San Jose Earthquakes Head-to-Head This will be the second postseason meeting between Vancouver and San Jose, after the Whitecaps won 5-0 at home in the first round in 2017."
+        },
+        "resumen": "We look ahead to Sunday’s MLS Cup Playoffs clash at BC Place with our Vancouver Whitecaps vs San Jose Earthquakes prediction and preview. Can Jesper Sørensen’s side avoid an upset to reach the Western Conference final?",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-04T22:20:16.017Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "271532",
+      "titulo": "Tottenham vs Arsenal Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/tottenham-vs-arsenal-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-04T15:54:42.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Tottenham",
+      "equipo_visitante": "Arsenal",
+      "resumen": "We look ahead to Sunday’s Premier League contest at Tottenham Hotspur Stadium with our Tottenham vs Arsenal prediction and preview. Can the Gunners get back on track in the north London derby?",
+      "insight": {
+        "match_slug": "2026-12-04_tottenham_vs_arsenal",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Tottenham",
+        "equipo_visitante": "Arsenal",
+        "probabilidades": {
+          "home": 0.262,
+          "draw": 0.236,
+          "away": 0.502,
+          "inferidas": [
+            "home"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "Tottenham have lost each of their last four home league games against Arsenal, as many as they had in their previous 28 (W12 D12).",
+          "racha_visitante": "Tottenham have lost each of their last four home league games against Arsenal, as many as they had in their previous 28 (W12 D12).",
+          "h2h_resumen": "It’s the first time either side has had a different manager in the dugout in four consecutive league meetings. De Zerbi has faced Arsenal four times in the Premier League, losing three of those matches and winning one of them."
+        },
+        "resumen": "We look ahead to Sunday’s Premier League contest at Tottenham Hotspur Stadium with our Tottenham vs Arsenal prediction and preview. Can the Gunners get back on track in the north London derby?",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-04T22:20:16.018Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "271474",
+      "titulo": "New England Revolution vs Columbus Crew: MLS Cup Playoffs Preview",
+      "url": "https://theanalyst.com/articles/new-england-revolution-vs-columbus-crew-mls-cup-playoffs-preview-12-2026",
+      "fecha_publicacion": "2026-12-04T15:48:15.000Z",
+      "tipo": "stats",
+      "liga": "MLS Cup Playoffs",
+      "equipo_local": "New England Revolution",
+      "equipo_visitante": "Columbus Crew: MLS Cup Playoffs",
+      "resumen": "We look ahead to Sunday’s MLS Cup Playoffs clash at Gillette Stadium with our New England Revolution vs Columbus Crew prediction and preview. Who will reach the Eastern Conference final?",
+      "insight": {
+        "match_slug": "2026-12-04_new-england-revolution_vs_columbus-crew-mls-cup-playoffs",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "MLS Cup Playoffs",
+        "equipo_local": "New England Revolution",
+        "equipo_visitante": "Columbus Crew: MLS Cup Playoffs",
+        "probabilidades": {
+          "home": 0.655,
+          "draw": 0.258,
+          "away": 0.087,
+          "inferidas": [
+            "home"
+          ]
+        },
+        "metricas": {
+          "xg_local": 2,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "New England Revolution v Columbus Crew Head-to-Head This will be the fifth postseason tie between New England and Columbus."
+        },
+        "resumen": "We look ahead to Sunday’s MLS Cup Playoffs clash at Gillette Stadium with our New England Revolution vs Columbus Crew prediction and preview. Who will reach the Eastern Conference final?",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-04T22:20:16.019Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "271521",
+      "titulo": "Newcastle vs Sunderland Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/newcastle-vs-sunderland-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-04T15:41:16.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Newcastle",
+      "equipo_visitante": "Sunderland",
+      "resumen": "We look ahead to Sunday’s Premier League derby with our Newcastle vs Sunderland prediction and preview. Can the Magpies finally tame the Black Cats?",
+      "insight": {
+        "match_slug": "2026-12-04_newcastle_vs_sunderland",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Newcastle",
+        "equipo_visitante": "Sunderland",
+        "probabilidades": {
+          "home": 0.574,
+          "draw": 0.221,
+          "away": 0.205,
+          "inferidas": [
+            "draw"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": "W2 D3 L8",
+          "forma_visitante": null,
+          "racha_local": "Including a stirring second half in the recent 2-2 draw against Arsenal, Newcastle are unbeaten in four Premier League matches (W2 D2).",
+          "racha_visitante": "Ahead of a clash that will bring both cities to a standstill, Sunderland have won four of the last five league meetings in Newcastle (D1), equalling the tally from their previous 2",
+          "h2h_resumen": "However, the Magpies have lost eight of their last nine Premier League games against the Black Cats (D1) and are winless in 11 league meetings (D3 L8). Since a stunning 5-1 win in October 2010, Newcastle have failed to score more than once "
+        },
+        "resumen": "We look ahead to Sunday’s Premier League derby with our Newcastle vs Sunderland prediction and preview. Can the Magpies finally tame the Black Cats?",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-04T22:20:16.019Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "271564",
+      "titulo": "FC Dallas vs St. Louis City SC Prediction: MLS Preview",
+      "url": "https://theanalyst.com/articles/fc-dallas-vs-st-louis-city-sc-prediction-mls-preview",
+      "fecha_publicacion": "2026-12-04T15:37:07.000Z",
+      "tipo": "match_preview",
+      "liga": "MLS",
+      "equipo_local": "FC Dallas",
+      "equipo_visitante": "St. Louis City SC",
+      "resumen": "We look ahead to Sunday’s MLS playoff contest at Toyota Stadium with our FC Dallas vs St. Louis City SC prediction and preview. Who will make it into the Western Conference final?",
+      "insight": {
+        "match_slug": "2026-12-04_fc-dallas_vs_st-louis-city-sc",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "MLS",
+        "equipo_local": "FC Dallas",
+        "equipo_visitante": "St. Louis City SC",
+        "probabilidades": {
+          "home": 0.496,
+          "draw": null,
+          "away": null,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Louis City SC Head-to-Head This will be the 10th meeting between the teams."
+        },
+        "resumen": "We look ahead to Sunday’s MLS playoff contest at Toyota Stadium with our FC Dallas vs St. Louis City SC prediction and preview. Who will make it into the Western Conference final?",
+        "metodo": "articulo",
+        "confianza": "baja"
+      },
+      "capturado_en": "2026-12-04T22:20:16.020Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "271466",
+      "titulo": "Charlotte FC vs FC Cincinnati: MLS Cup Playoffs Preview",
+      "url": "https://theanalyst.com/articles/charlotte-vs-cincinnati-prediction-mls-cup-playoffs-preview",
+      "fecha_publicacion": "2026-12-04T15:13:16.000Z",
+      "tipo": "stats",
+      "liga": "MLS Cup Playoffs",
+      "equipo_local": "Charlotte FC",
+      "equipo_visitante": "FC Cincinnati: MLS Cup Playoffs",
+      "resumen": "We look ahead to Sunday’s MLS Cup Playoffs clash at Bank of America Stadium with our Charlotte FC vs FC Cincinnati prediction and preview. Can the Crown reach the Eastern Conference final?",
+      "insight": {
+        "match_slug": "2026-12-04_charlotte-fc_vs_fc-cincinnati-mls-cup-playoffs",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "MLS Cup Playoffs",
+        "equipo_local": "Charlotte FC",
+        "equipo_visitante": "FC Cincinnati: MLS Cup Playoffs",
+        "probabilidades": {
+          "home": 0.268,
+          "draw": 0.264,
+          "away": 0.468,
+          "inferidas": [
+            "home"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Charlotte vs Cincinnati Head-to-Head Charlotte and Cincinnati met twice this season and there were goals aplenty as the spoils were shared on each occasion."
+        },
+        "resumen": "We look ahead to Sunday’s MLS Cup Playoffs clash at Bank of America Stadium with our Charlotte FC vs FC Cincinnati prediction and preview. Can the Crown reach the Eastern Conference final?",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-04T22:20:16.020Z",
+      "notas": null
+    },
+    {
       "articulo_id": "83282",
       "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
       "url": "https://theanalyst.com/articles/premier-league-match-predictions",
@@ -17,7 +261,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 14 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-04T14:20:57.929Z",
+      "capturado_en": "2026-12-04T22:20:16.020Z",
       "notas": null
     },
     {
@@ -56,7 +300,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T14:20:57.932Z",
+      "capturado_en": "2026-12-04T22:20:16.021Z",
       "notas": null
     },
     {
@@ -95,7 +339,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T14:20:57.932Z",
+      "capturado_en": "2026-12-04T22:20:16.021Z",
       "notas": null
     },
     {
@@ -134,7 +378,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T14:20:57.933Z",
+      "capturado_en": "2026-12-04T22:20:16.022Z",
       "notas": null
     },
     {
@@ -148,7 +392,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 13 games of the 2026 NFL season.",
       "insight": null,
-      "capturado_en": "2026-12-04T14:20:57.933Z",
+      "capturado_en": "2026-12-04T22:20:16.022Z",
       "notas": null
     },
     {
@@ -162,7 +406,7 @@
       "equipo_visitante": null,
       "resumen": "Your home for football predictions for various competitions in 2026-27 via the Opta supercomputer.",
       "insight": null,
-      "capturado_en": "2026-12-04T14:20:57.933Z",
+      "capturado_en": "2026-12-04T22:20:16.022Z",
       "notas": null
     },
     {
@@ -201,7 +445,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T14:20:57.933Z",
+      "capturado_en": "2026-12-04T22:20:16.023Z",
       "notas": null
     },
     {
@@ -242,7 +486,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T14:20:57.934Z",
+      "capturado_en": "2026-12-04T22:20:16.023Z",
       "notas": null
     },
     {
@@ -283,7 +527,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T14:20:57.934Z",
+      "capturado_en": "2026-12-04T22:20:16.023Z",
       "notas": null
     },
     {
@@ -322,7 +566,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-04T14:20:57.935Z",
+      "capturado_en": "2026-12-04T22:20:16.026Z",
       "notas": null
     },
     {
@@ -336,7 +580,7 @@
       "equipo_visitante": null,
       "resumen": "The playoffs in FCS football get even more serious as the teams that had first-round byes move into action and try to advance on the Road to Nashville. Here are predictions of second-round playoff games on second-seeded Tarleton State’s side of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-12-04T14:20:57.935Z",
+      "capturado_en": "2026-12-04T22:20:16.026Z",
       "notas": null
     },
     {
@@ -350,7 +594,7 @@
       "equipo_visitante": null,
       "resumen": "The playoffs in FCS football get even more serious as the teams that had first-round byes move into action and try to advance on the Road to Nashville. Here are predictions of second-round playoff games on second-seeded Tarleton State’s side of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-12-04T14:20:57.935Z",
+      "capturado_en": "2026-12-04T22:20:16.026Z",
       "notas": null
     },
     {
@@ -391,7 +635,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T14:20:57.935Z",
+      "capturado_en": "2026-12-04T22:20:16.027Z",
       "notas": null
     },
     {
@@ -430,191 +674,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T14:20:57.935Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "270488",
-      "titulo": "Everton vs Liverpool Prediction: Premier League Preview",
-      "url": "https://theanalyst.com/articles/everton-vs-liverpool-prediction-premier-league-preview-11-2026",
-      "fecha_publicacion": "2026-11-27T12:06:15.000Z",
-      "tipo": "match_preview",
-      "liga": "Premier League",
-      "equipo_local": "Everton",
-      "equipo_visitante": "Liverpool",
-      "resumen": "We look ahead to Sunday’s Premier League clash with our Everton vs Liverpool prediction and preview. Can the Reds win a fourth straight Merseyside derby?",
-      "insight": {
-        "match_slug": "2026-11-27_everton_vs_liverpool",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Premier League",
-        "equipo_local": "Everton",
-        "equipo_visitante": "Liverpool",
-        "probabilidades": {
-          "home": 0.32,
-          "draw": 0.254,
-          "away": 0.427,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "The Toffees have won just two of the last 31 league meetings (D14 L15) between the two rivals. Liverpool have only lost once in their last 15 Premier League games at Everton (W4 D10)."
-        },
-        "resumen": "We look ahead to Sunday’s Premier League clash with our Everton vs Liverpool prediction and preview. Can the Reds win a fourth straight Merseyside derby?",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-04T14:20:57.936Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "270255",
-      "titulo": "Palmeiras vs Estudiantes: Opta Supercomputer Copa Libertadores Final Prediction",
-      "url": "https://theanalyst.com/articles/palmeiras-vs-estudiantes-opta-supercomputer-copa-libertadores-final-prediction-2026",
-      "fecha_publicacion": "2026-11-27T10:11:25.000Z",
-      "tipo": "match_preview",
-      "liga": "Opta Supercomputer Copa Libertadores Final",
-      "equipo_local": "Palmeiras",
-      "equipo_visitante": "Estudiantes: Opta Supercomputer Copa Libertadores Final",
-      "resumen": "We look ahead to Saturday’s 2026 Copa Libertadores final at the Estadio Centenario with our Palmeiras vs Estudiantes prediction and preview. Who will come out on top in South American football’s big showdown?",
-      "insight": {
-        "match_slug": "2026-11-27_palmeiras_vs_estudiantes-opta-supercomputer-copa-libertadores-final",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Opta Supercomputer Copa Libertadores Final",
-        "equipo_local": "Palmeiras",
-        "equipo_visitante": "Estudiantes: Opta Supercomputer Copa Libertadores Final",
-        "probabilidades": {
-          "home": 0.59,
-          "draw": null,
-          "away": null,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "Palmeiras vs Estudiantes Head-to-Head This is the second Libertadores season in which Palmeiras and Estudiantes will face off."
-        },
-        "resumen": "We look ahead to Saturday’s 2026 Copa Libertadores final at the Estadio Centenario with our Palmeiras vs Estudiantes prediction and preview. Who will come out on top in South American football’s big showdown?",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-04T14:20:57.936Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "270182",
-      "titulo": "Nottingham Forest vs Chelsea Prediction: Premier League Preview",
-      "url": "https://theanalyst.com/articles/nottingham-forest-vs-chelsea-prediction-premier-league-11-2026",
-      "fecha_publicacion": "2026-11-27T07:17:56.000Z",
-      "tipo": "match_preview",
-      "liga": "Premier League",
-      "equipo_local": "Nottingham Forest",
-      "equipo_visitante": "Chelsea",
-      "resumen": "We look ahead to this Friday night Premier League match at the City Ground with our Nottingham Forest vs Chelsea prediction and preview. Can Xabi Alonso’s men get back on track?",
-      "insight": {
-        "match_slug": "2026-11-27_nottingham-forest_vs_chelsea",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Premier League",
-        "equipo_local": "Nottingham Forest",
-        "equipo_visitante": "Chelsea",
-        "probabilidades": {
-          "home": 0.399,
-          "draw": 0.266,
-          "away": 0.335,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": "A 2–0 home win over Manchester United aside, Chelsea have now lost three of their last four Premier League games, and since the start of March, no side has lost more Premier League",
-          "h2h_resumen": "Nottingham Forest vs Chelsea Head-to-Head Forest’s 3–1 win at Stamford Bridge in May saw Taiwo Awoniyi score early in both halves either side of an Igor Jesus penalty in the 15th minute, with João Pedro pulling one back in second-half stopp"
-        },
-        "resumen": "We look ahead to this Friday night Premier League match at the City Ground with our Nottingham Forest vs Chelsea prediction and preview. Can Xabi Alonso’s men get back on track?",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-04T14:20:57.938Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "270448",
-      "titulo": "Man Utd vs Brentford Prediction: Premier League Preview",
-      "url": "https://theanalyst.com/articles/man-utd-vs-brentford-prediction-premier-league-preview-11-2026",
-      "fecha_publicacion": "2026-11-26T18:06:39.000Z",
-      "tipo": "match_preview",
-      "liga": "Premier League",
-      "equipo_local": "Man Utd",
-      "equipo_visitante": "Brentford",
-      "resumen": "Manchester United are considered slight favourites by the Opta supercomputer when they host Brentford in the Premier League on Saturday. Look ahead to the game at Old Trafford with our prediction and preview.",
-      "insight": {
-        "match_slug": "2026-11-26_man-utd_vs_brentford",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Premier League",
-        "equipo_local": "Man Utd",
-        "equipo_visitante": "Brentford",
-        "probabilidades": {
-          "home": 0.441,
-          "draw": 0.268,
-          "away": 0.291,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": "Brentford won just one of their first seven Premier League games against the Red Devils (D1, L5), but the Bees have consequently won two of the past three (L1).",
-          "h2h_resumen": "Man Utd vs Brentford Head-to-Head Man Utd might be in a rancid run of form, but they have emerged victorious in all five of their Premier League home games against Brentford."
-        },
-        "resumen": "Manchester United are considered slight favourites by the Opta supercomputer when they host Brentford in the Premier League on Saturday. Look ahead to the game at Old Trafford with our prediction and preview.",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-04T14:20:57.939Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "270415",
-      "titulo": "How the Champions League Has Opened Up, Leaving Five Frontrunners to Win it",
-      "url": "https://theanalyst.com/articles/champions-league-five-favourites-arsenal-real-madrid-bayern-psg-barcelona-predictions",
-      "fecha_publicacion": "2026-11-26T12:37:46.000Z",
-      "tipo": "otro",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "Arsenal, Barcelona, Bayern Munich, PSG and Real Madrid are the favourites for Champions League glory according to the Opta supercomputer.",
-      "insight": null,
-      "capturado_en": "2026-12-04T14:20:57.939Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "270272",
-      "titulo": "FCS Playoffs: First-Round Predictions (Montana State Half of the Bracket)",
-      "url": "https://theanalyst.com/articles/fcs-playoffs-first-round-predictions-montana-state-half-of-the-bracket",
-      "fecha_publicacion": "2026-11-25T19:09:08.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "The engine is all revved as FCS football heads up the on-ramp to the second season. Here are predictions of first-round playoff games in No. 1 seed Montana State’s half of the bracket. ",
-      "insight": null,
-      "capturado_en": "2026-12-04T14:20:57.939Z",
+      "capturado_en": "2026-12-04T22:20:16.027Z",
       "notas": null
     }
   ],
