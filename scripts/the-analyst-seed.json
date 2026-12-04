@@ -2,10 +2,24 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-12-03",
+  "fecha_extraccion": "2026-12-04",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
+    {
+      "articulo_id": "83282",
+      "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
+      "url": "https://theanalyst.com/articles/premier-league-match-predictions",
+      "fecha_publicacion": "2026-12-04T10:56:50.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 14 of the 2026-27 season.",
+      "insight": null,
+      "capturado_en": "2026-12-04T14:20:57.929Z",
+      "notas": null
+    },
     {
       "articulo_id": "271462",
       "titulo": "England vs Ukraine Prediction: Women’s World Cup Play-Off Preview",
@@ -42,7 +56,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T03:55:01.303Z",
+      "capturado_en": "2026-12-04T14:20:57.932Z",
       "notas": null
     },
     {
@@ -81,7 +95,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T03:55:01.304Z",
+      "capturado_en": "2026-12-04T14:20:57.932Z",
       "notas": null
     },
     {
@@ -120,7 +134,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T03:55:01.304Z",
+      "capturado_en": "2026-12-04T14:20:57.933Z",
       "notas": null
     },
     {
@@ -134,7 +148,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 13 games of the 2026 NFL season.",
       "insight": null,
-      "capturado_en": "2026-12-04T03:55:01.305Z",
+      "capturado_en": "2026-12-04T14:20:57.933Z",
       "notas": null
     },
     {
@@ -148,7 +162,7 @@
       "equipo_visitante": null,
       "resumen": "Your home for football predictions for various competitions in 2026-27 via the Opta supercomputer.",
       "insight": null,
-      "capturado_en": "2026-12-04T03:55:01.305Z",
+      "capturado_en": "2026-12-04T14:20:57.933Z",
       "notas": null
     },
     {
@@ -187,7 +201,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T03:55:01.305Z",
+      "capturado_en": "2026-12-04T14:20:57.933Z",
       "notas": null
     },
     {
@@ -228,7 +242,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T03:55:01.306Z",
+      "capturado_en": "2026-12-04T14:20:57.934Z",
       "notas": null
     },
     {
@@ -269,7 +283,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T03:55:01.306Z",
+      "capturado_en": "2026-12-04T14:20:57.934Z",
       "notas": null
     },
     {
@@ -308,7 +322,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-04T03:55:01.307Z",
+      "capturado_en": "2026-12-04T14:20:57.935Z",
       "notas": null
     },
     {
@@ -322,7 +336,7 @@
       "equipo_visitante": null,
       "resumen": "The playoffs in FCS football get even more serious as the teams that had first-round byes move into action and try to advance on the Road to Nashville. Here are predictions of second-round playoff games on second-seeded Tarleton State’s side of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-12-04T03:55:01.307Z",
+      "capturado_en": "2026-12-04T14:20:57.935Z",
       "notas": null
     },
     {
@@ -336,21 +350,7 @@
       "equipo_visitante": null,
       "resumen": "The playoffs in FCS football get even more serious as the teams that had first-round byes move into action and try to advance on the Road to Nashville. Here are predictions of second-round playoff games on second-seeded Tarleton State’s side of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-12-04T03:55:01.307Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "83282",
-      "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
-      "url": "https://theanalyst.com/articles/premier-league-match-predictions",
-      "fecha_publicacion": "2026-11-30T16:34:28.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 13 of the 2026-27 season.",
-      "insight": null,
-      "capturado_en": "2026-12-04T03:55:01.308Z",
+      "capturado_en": "2026-12-04T14:20:57.935Z",
       "notas": null
     },
     {
@@ -391,7 +391,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T03:55:01.308Z",
+      "capturado_en": "2026-12-04T14:20:57.935Z",
       "notas": null
     },
     {
@@ -430,7 +430,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T03:55:01.309Z",
+      "capturado_en": "2026-12-04T14:20:57.935Z",
       "notas": null
     },
     {
@@ -469,7 +469,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T03:55:01.309Z",
+      "capturado_en": "2026-12-04T14:20:57.936Z",
       "notas": null
     },
     {
@@ -508,7 +508,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-04T03:55:01.309Z",
+      "capturado_en": "2026-12-04T14:20:57.936Z",
       "notas": null
     },
     {
@@ -547,7 +547,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T03:55:01.312Z",
+      "capturado_en": "2026-12-04T14:20:57.938Z",
       "notas": null
     },
     {
@@ -586,7 +586,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-04T03:55:01.313Z",
+      "capturado_en": "2026-12-04T14:20:57.939Z",
       "notas": null
     },
     {
@@ -600,7 +600,7 @@
       "equipo_visitante": null,
       "resumen": "Arsenal, Barcelona, Bayern Munich, PSG and Real Madrid are the favourites for Champions League glory according to the Opta supercomputer.",
       "insight": null,
-      "capturado_en": "2026-12-04T03:55:01.313Z",
+      "capturado_en": "2026-12-04T14:20:57.939Z",
       "notas": null
     },
     {
@@ -614,7 +614,7 @@
       "equipo_visitante": null,
       "resumen": "The engine is all revved as FCS football heads up the on-ramp to the second season. Here are predictions of first-round playoff games in No. 1 seed Montana State’s half of the bracket. ",
       "insight": null,
-      "capturado_en": "2026-12-04T03:55:01.313Z",
+      "capturado_en": "2026-12-04T14:20:57.939Z",
       "notas": null
     }
   ],
