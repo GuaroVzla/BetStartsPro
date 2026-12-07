@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-08",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-07T02:13:05-04:00",
-  "total_partidos": 236,
+  "capturado_en": "2026-12-07T18:29:46-04:00",
+  "total_partidos": 232,
   "partidos": [
     {
       "match_slug": "2026-12-08_viking_vs_feyenoord",
@@ -19,9 +19,9 @@
       "equipo_local": "Viking",
       "equipo_visitante": "Feyenoord",
       "cuotas_1x2": {
-        "local_1": 2.5,
-        "empate_x": 3.8,
-        "visitante_2": 2.7
+        "local_1": 2.25,
+        "empate_x": 3.9,
+        "visitante_2": 3
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -67,9 +67,9 @@
       "equipo_local": "AEK",
       "equipo_visitante": "Galatasaray",
       "cuotas_1x2": {
-        "local_1": 2.6,
+        "local_1": 2.63,
         "empate_x": 3.5,
-        "visitante_2": 2.6
+        "visitante_2": 2.55
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -91,9 +91,9 @@
       "equipo_local": "Aston Villa",
       "equipo_visitante": "PSG",
       "cuotas_1x2": {
-        "local_1": 3.6,
+        "local_1": 3.4,
         "empate_x": 4.2,
-        "visitante_2": 1.85
+        "visitante_2": 1.9
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -115,9 +115,9 @@
       "equipo_local": "Barcelona",
       "equipo_visitante": "Manchester City",
       "cuotas_1x2": {
-        "local_1": 2,
+        "local_1": 1.91,
         "empate_x": 4.5,
-        "visitante_2": 3.1
+        "visitante_2": 3.2
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -140,7 +140,7 @@
       "equipo_visitante": "Slavia Praga",
       "cuotas_1x2": {
         "local_1": 1.14,
-        "empate_x": 8,
+        "empate_x": 8.5,
         "visitante_2": 17
       },
       "estadisticas_complementarias": {
@@ -165,7 +165,7 @@
       "cuotas_1x2": {
         "local_1": 1.95,
         "empate_x": 4.33,
-        "visitante_2": 3.2
+        "visitante_2": 3.3
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -187,9 +187,9 @@
       "equipo_local": "Nápoles",
       "equipo_visitante": "Club Brujas",
       "cuotas_1x2": {
-        "local_1": 1.73,
+        "local_1": 1.75,
         "empate_x": 4.2,
-        "visitante_2": 4.2
+        "visitante_2": 3.9
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -326,7 +326,7 @@
       "deporte": "Fútbol",
       "liga": "ARABIA SAUDÍ: Primera División",
       "fecha_local": "2026-12-08",
-      "hora_local": "08:50",
+      "hora_local": "10:50",
       "estado": "Programado",
       "equipo_local": "Al Najma",
       "equipo_visitante": "Al Adalah",
@@ -922,6 +922,30 @@
       "url": "http://m.flashscore.com.ve/partido/CvZHiWkd/?d=1"
     },
     {
+      "match_slug": "2026-12-08_enesia_vs_nico",
+      "deporte": "Fútbol",
+      "liga": "BOTSUANA: Premier League",
+      "fecha_local": "2026-12-08",
+      "hora_local": "13:00",
+      "estado": "Programado",
+      "equipo_local": "Enesia",
+      "equipo_visitante": "Nico United",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "OMt0yVk4",
+      "url": "http://m.flashscore.com.ve/partido/OMt0yVk4/?d=1"
+    },
+    {
       "match_slug": "2026-12-08_tuna-luso-sub-20_vs_paysandu-sub-20",
       "deporte": "Fútbol",
       "liga": "BRASIL: Paraense Sub-20 - Playoffs",
@@ -950,7 +974,7 @@
       "deporte": "Fútbol",
       "liga": "BRASIL: Copinha Femenina - Playoffs",
       "fecha_local": "2026-12-08",
-      "hora_local": "17:00",
+      "hora_local": "20:00",
       "estado": "Programado",
       "equipo_local": "Ferroviaria Sub-20 F",
       "equipo_visitante": "Flamengo Sub-20 F",
@@ -968,30 +992,6 @@
       },
       "mid": "KMBDY1Y8",
       "url": "http://m.flashscore.com.ve/partido/KMBDY1Y8/?d=1"
-    },
-    {
-      "match_slug": "2026-12-08_internacional-sub-20-f_vs_fluminense-sub-20-f",
-      "deporte": "Fútbol",
-      "liga": "BRASIL: Copinha Femenina - Playoffs",
-      "fecha_local": "2026-12-08",
-      "hora_local": "17:00",
-      "estado": "Programado",
-      "equipo_local": "Internacional Sub-20 F",
-      "equipo_visitante": "Fluminense Sub-20 F",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "QLwoGgIs",
-      "url": "http://m.flashscore.com.ve/partido/QLwoGgIs/?d=1"
     },
     {
       "match_slug": "2026-12-08_criciuma-f_vs_ajap-f",
@@ -2923,9 +2923,9 @@
       "equipo_local": "West Brom",
       "equipo_visitante": "Cardiff",
       "cuotas_1x2": {
-        "local_1": 1.61,
-        "empate_x": 4,
-        "visitante_2": 4.75
+        "local_1": 1.57,
+        "empate_x": 4.1,
+        "visitante_2": 5
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2996,7 +2996,7 @@
       "equipo_visitante": "Middlesbrough",
       "cuotas_1x2": {
         "local_1": 2.25,
-        "empate_x": 3.6,
+        "empate_x": 3.5,
         "visitante_2": 2.75
       },
       "estadisticas_complementarias": {
@@ -4090,150 +4090,6 @@
       "url": "http://m.flashscore.com.ve/partido/CrJGilGa/?d=1"
     },
     {
-      "match_slug": "2026-12-08_kara-gostar_vs_naft-bandar-abbas",
-      "deporte": "Fútbol",
-      "liga": "IRÁN: Azadegan League",
-      "fecha_local": "2026-12-08",
-      "hora_local": "06:30",
-      "estado": "Programado",
-      "equipo_local": "Kara Gostar",
-      "equipo_visitante": "Naft Bandar Abbas",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "CfyVgdb6",
-      "url": "http://m.flashscore.com.ve/partido/CfyVgdb6/?d=1"
-    },
-    {
-      "match_slug": "2026-12-08_niroye-zamini_vs_besat-kermanshah",
-      "deporte": "Fútbol",
-      "liga": "IRÁN: Azadegan League",
-      "fecha_local": "2026-12-08",
-      "hora_local": "06:30",
-      "estado": "Programado",
-      "equipo_local": "Niroye Zamini",
-      "equipo_visitante": "Besat Kermanshah",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "KKvwhzTI",
-      "url": "http://m.flashscore.com.ve/partido/KKvwhzTI/?d=1"
-    },
-    {
-      "match_slug": "2026-12-08_mes-kerman_vs_ario-eslamshahr",
-      "deporte": "Fútbol",
-      "liga": "IRÁN: Azadegan League",
-      "fecha_local": "2026-12-08",
-      "hora_local": "07:00",
-      "estado": "Programado",
-      "equipo_local": "Mes Kerman",
-      "equipo_visitante": "Ario Eslamshahr",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "CEROFwLP",
-      "url": "http://m.flashscore.com.ve/partido/CEROFwLP/?d=1"
-    },
-    {
-      "match_slug": "2026-12-08_saipa_vs_pars-janoobi-jam",
-      "deporte": "Fútbol",
-      "liga": "IRÁN: Azadegan League",
-      "fecha_local": "2026-12-08",
-      "hora_local": "07:30",
-      "estado": "Programado",
-      "equipo_local": "Saipa",
-      "equipo_visitante": "Pars Janoobi Jam",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "MmDfAHrm",
-      "url": "http://m.flashscore.com.ve/partido/MmDfAHrm/?d=1"
-    },
-    {
-      "match_slug": "2026-12-08_naft-m-i-s_vs_mes-rafsanjan",
-      "deporte": "Fútbol",
-      "liga": "IRÁN: Azadegan League",
-      "fecha_local": "2026-12-08",
-      "hora_local": "08:30",
-      "estado": "Programado",
-      "equipo_local": "Naft M.I.S",
-      "equipo_visitante": "Mes Rafsanjan",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "2REA6ZsC",
-      "url": "http://m.flashscore.com.ve/partido/2REA6ZsC/?d=1"
-    },
-    {
-      "match_slug": "2026-12-08_shahin-bandar-ameri_vs_naft-gachsaran",
-      "deporte": "Fútbol",
-      "liga": "IRÁN: Azadegan League",
-      "fecha_local": "2026-12-08",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Shahin Bandar Ameri",
-      "equipo_visitante": "Naft Gachsaran",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "8QtrlRRp",
-      "url": "http://m.flashscore.com.ve/partido/8QtrlRRp/?d=1"
-    },
-    {
       "match_slug": "2026-12-08_larne_vs_dungannon",
       "deporte": "Fútbol",
       "liga": "IRLANDA DEL NORTE: NIFL Premiership",
@@ -4267,9 +4123,9 @@
       "equipo_local": "Benevento",
       "equipo_visitante": "Padova",
       "cuotas_1x2": {
-        "local_1": 1.39,
-        "empate_x": 4,
-        "visitante_2": 8
+        "local_1": 1.45,
+        "empate_x": 3.75,
+        "visitante_2": 7.5
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4291,9 +4147,9 @@
       "equipo_local": "Carrarese",
       "equipo_visitante": "Pisa",
       "cuotas_1x2": {
-        "local_1": 2.7,
-        "empate_x": 3.2,
-        "visitante_2": 2.35
+        "local_1": 2.65,
+        "empate_x": 3.1,
+        "visitante_2": 2.5
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4618,6 +4474,30 @@
       "url": "http://m.flashscore.com.ve/partido/pWLtkBr4/?d=1"
     },
     {
+      "match_slug": "2026-12-08_macedonia-norte-sub-18_vs_turquia-sub-18",
+      "deporte": "Fútbol",
+      "liga": "MUNDIAL: Amistosos Internacionales",
+      "fecha_local": "2026-12-08",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "Macedonia del Norte Sub-18",
+      "equipo_visitante": "Turquía Sub-18",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "t0pEJWwq",
+      "url": "http://m.flashscore.com.ve/partido/t0pEJWwq/?d=1"
+    },
+    {
       "match_slug": "2026-12-08_dominica-sub-20-f_vs_antigua-barbuda-sub-20-f",
       "deporte": "Fútbol",
       "liga": "MUNDIAL: Amistosos Internacionales Femeninos",
@@ -4723,9 +4603,9 @@
       "equipo_local": "Venlo",
       "equipo_visitante": "Waalwijk",
       "cuotas_1x2": {
-        "local_1": 2.87,
-        "empate_x": 3.4,
-        "visitante_2": 2.3
+        "local_1": 2.4,
+        "empate_x": 3.7,
+        "visitante_2": 2.4
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4954,6 +4834,30 @@
       "url": "http://m.flashscore.com.ve/partido/6gl89PgD/?d=1"
     },
     {
+      "match_slug": "2026-12-08_don-bosco_vs_lubumbashi-sport",
+      "deporte": "Fútbol",
+      "liga": "RD CONGO: Ligue 1",
+      "fecha_local": "2026-12-08",
+      "hora_local": "06:00",
+      "estado": "Programado",
+      "equipo_local": "Don Bosco",
+      "equipo_visitante": "Lubumbashi Sport",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "vNSmrZgf",
+      "url": "http://m.flashscore.com.ve/partido/vNSmrZgf/?d=1"
+    },
+    {
       "match_slug": "2026-12-08_butras_vs_saint-luc",
       "deporte": "Fútbol",
       "liga": "RD CONGO: Ligue 1",
@@ -4976,30 +4880,6 @@
       },
       "mid": "ptoFo80n",
       "url": "http://m.flashscore.com.ve/partido/ptoFo80n/?d=1"
-    },
-    {
-      "match_slug": "2026-12-08_don-bosco_vs_lubumbashi-sport",
-      "deporte": "Fútbol",
-      "liga": "RD CONGO: Ligue 1",
-      "fecha_local": "2026-12-08",
-      "hora_local": "07:00",
-      "estado": "Programado",
-      "equipo_local": "Don Bosco",
-      "equipo_visitante": "Lubumbashi Sport",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "vNSmrZgf",
-      "url": "http://m.flashscore.com.ve/partido/vNSmrZgf/?d=1"
     },
     {
       "match_slug": "2026-12-08_simba_vs_tanganyika",
@@ -5096,6 +4976,30 @@
       },
       "mid": "vy0jMILi",
       "url": "http://m.flashscore.com.ve/partido/vy0jMILi/?d=1"
+    },
+    {
+      "match_slug": "2026-12-08_kiyovu_vs_amagaju",
+      "deporte": "Fútbol",
+      "liga": "RUANDA: Premier League",
+      "fecha_local": "2026-12-08",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Kiyovu",
+      "equipo_visitante": "Amagaju",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "KSG5IzLG",
+      "url": "http://m.flashscore.com.ve/partido/KSG5IzLG/?d=1"
     },
     {
       "match_slug": "2026-12-08_apr_vs_etoile-l-est",
