@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-08",
   "dia": "hoy",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-08T05:49:37-04:00",
-  "total_partidos": 231,
+  "capturado_en": "2026-12-08T19:06:33-04:00",
+  "total_partidos": 227,
   "partidos": [
     {
       "match_slug": "2026-12-08_viking_vs_feyenoord",
@@ -19,8 +19,8 @@
       "equipo_local": "Viking",
       "equipo_visitante": "Feyenoord",
       "cuotas_1x2": {
-        "local_1": 2.15,
-        "empate_x": 3.9,
+        "local_1": 2.2,
+        "empate_x": 3.7,
         "visitante_2": 3
       },
       "estadisticas_complementarias": {
@@ -45,7 +45,7 @@
       "cuotas_1x2": {
         "local_1": 1.18,
         "empate_x": 7.5,
-        "visitante_2": 15
+        "visitante_2": 13
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -67,8 +67,8 @@
       "equipo_local": "AEK",
       "equipo_visitante": "Galatasaray",
       "cuotas_1x2": {
-        "local_1": 2.5,
-        "empate_x": 3.5,
+        "local_1": 2.55,
+        "empate_x": 3.4,
         "visitante_2": 2.75
       },
       "estadisticas_complementarias": {
@@ -91,7 +91,7 @@
       "equipo_local": "Aston Villa",
       "equipo_visitante": "PSG",
       "cuotas_1x2": {
-        "local_1": 3.3,
+        "local_1": 3.6,
         "empate_x": 3.9,
         "visitante_2": 1.95
       },
@@ -117,7 +117,7 @@
       "cuotas_1x2": {
         "local_1": 2,
         "empate_x": 4.33,
-        "visitante_2": 3
+        "visitante_2": 3.1
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -163,8 +163,8 @@
       "equipo_local": "Manchester Utd",
       "equipo_visitante": "RB Leipzig",
       "cuotas_1x2": {
-        "local_1": 1.95,
-        "empate_x": 4.33,
+        "local_1": 2,
+        "empate_x": 4.1,
         "visitante_2": 3.25
       },
       "estadisticas_complementarias": {
@@ -187,9 +187,9 @@
       "equipo_local": "Nápoles",
       "equipo_visitante": "Club Brujas",
       "cuotas_1x2": {
-        "local_1": 1.8,
-        "empate_x": 4.33,
-        "visitante_2": 3.75
+        "local_1": 1.73,
+        "empate_x": 4.5,
+        "visitante_2": 4
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -211,9 +211,9 @@
       "equipo_local": "Roma",
       "equipo_visitante": "Sporting CP",
       "cuotas_1x2": {
-        "local_1": 1.53,
-        "empate_x": 4.5,
-        "visitante_2": 5.5
+        "local_1": 1.48,
+        "empate_x": 4.75,
+        "visitante_2": 6
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -350,8 +350,8 @@
       "deporte": "Fútbol",
       "liga": "ARGENTINA: División Reserva - Clausura - Playoffs",
       "fecha_local": "2026-12-08",
-      "hora_local": "18:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Talleres 2",
       "equipo_visitante": "Boca Jrs. 2",
       "cuotas_1x2": {
@@ -374,8 +374,8 @@
       "deporte": "Fútbol",
       "liga": "ARMENIA: First League",
       "fecha_local": "2026-12-08",
-      "hora_local": "06:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Ararat 2",
       "equipo_visitante": "Ararat-Armenia 2",
       "cuotas_1x2": {
@@ -398,8 +398,8 @@
       "deporte": "Fútbol",
       "liga": "ARMENIA: First League",
       "fecha_local": "2026-12-08",
-      "hora_local": "06:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "BKMA 2",
       "equipo_visitante": "Pyunik 2",
       "cuotas_1x2": {
@@ -422,8 +422,8 @@
       "deporte": "Fútbol",
       "liga": "ARMENIA: First League",
       "fecha_local": "2026-12-08",
-      "hora_local": "06:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Urartu 2",
       "equipo_visitante": "Olympia Yerevan",
       "cuotas_1x2": {
@@ -595,9 +595,9 @@
       "equipo_local": "Al Gharafa (Qat)",
       "equipo_visitante": "Al Nassr Riyadh (Sau)",
       "cuotas_1x2": {
-        "local_1": 10.8,
-        "empate_x": 7,
-        "visitante_2": 1.23
+        "local_1": 9.06,
+        "empate_x": 7.53,
+        "visitante_2": 1.24
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -619,9 +619,9 @@
       "equipo_local": "Al Ahli SC (Sau)",
       "equipo_visitante": "Shabab Al Ahli Dubai (Uae)",
       "cuotas_1x2": {
-        "local_1": 1.55,
-        "empate_x": 4.57,
-        "visitante_2": 5.44
+        "local_1": 1.5,
+        "empate_x": 4.49,
+        "visitante_2": 6.21
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -643,9 +643,9 @@
       "equipo_local": "Al Hussein (Jor)",
       "equipo_visitante": "Al Seeb (Oma)",
       "cuotas_1x2": {
-        "local_1": 1.83,
-        "empate_x": 3.45,
-        "visitante_2": 4.21
+        "local_1": 1.71,
+        "empate_x": 3.53,
+        "visitante_2": 4.93
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -667,9 +667,9 @@
       "equipo_local": "Al Shorta (Irq)",
       "equipo_visitante": "East Bengal (Ind)",
       "cuotas_1x2": {
-        "local_1": 1.59,
-        "empate_x": 4.27,
-        "visitante_2": 4.68
+        "local_1": 1.47,
+        "empate_x": 4.58,
+        "visitante_2": 5.85
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -763,9 +763,9 @@
       "equipo_local": "Floridsdorfer AC",
       "equipo_visitante": "Voitsberg",
       "cuotas_1x2": {
-        "local_1": 2.9,
-        "empate_x": 3.42,
-        "visitante_2": 2.26
+        "local_1": 2.97,
+        "empate_x": 3.5,
+        "visitante_2": 2.19
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -830,8 +830,8 @@
       "deporte": "Fútbol",
       "liga": "BANGLADÉS: Federation Cup",
       "fecha_local": "2026-12-08",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "04:30",
+      "estado": "Programado",
       "equipo_local": "Brothers U.",
       "equipo_visitante": "Abahani Limited",
       "cuotas_1x2": {
@@ -854,8 +854,8 @@
       "deporte": "Fútbol",
       "liga": "BANGLADÉS: Federation Cup",
       "fecha_local": "2026-12-08",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "04:30",
+      "estado": "Programado",
       "equipo_local": "Chattogram",
       "equipo_visitante": "Fortis",
       "cuotas_1x2": {
@@ -878,8 +878,8 @@
       "deporte": "Fútbol",
       "liga": "BANGLADÉS: Federation Cup",
       "fecha_local": "2026-12-08",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "04:30",
+      "estado": "Programado",
       "equipo_local": "Fakirerpool YMC",
       "equipo_visitante": "Rahmatgonj MFS",
       "cuotas_1x2": {
@@ -1051,9 +1051,9 @@
       "equipo_local": "Nea Salamis",
       "equipo_visitante": "Karmiotissa",
       "cuotas_1x2": {
-        "local_1": 1.57,
-        "empate_x": 3.94,
-        "visitante_2": 5.3
+        "local_1": 1.58,
+        "empate_x": 3.77,
+        "visitante_2": 5.86
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1075,8 +1075,8 @@
       "equipo_local": "América de Cali",
       "equipo_visitante": "Atl. Bucaramanga",
       "cuotas_1x2": {
-        "local_1": 2.2,
-        "empate_x": 3.1,
+        "local_1": 2.1,
+        "empate_x": 3.3,
         "visitante_2": 3.4
       },
       "estadisticas_complementarias": {
@@ -1100,7 +1100,7 @@
       "equipo_visitante": "Deportivo Cali",
       "cuotas_1x2": {
         "local_1": 1.6,
-        "empate_x": 3.8,
+        "empate_x": 3.7,
         "visitante_2": 5.75
       },
       "estadisticas_complementarias": {
@@ -1118,8 +1118,8 @@
       "deporte": "Fútbol",
       "liga": "COLOMBIA: Primera B - Ascenso - Playoffs",
       "fecha_local": "2026-12-08",
-      "hora_local": "18:45",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Real Cartagena",
       "equipo_visitante": "Envigado",
       "cuotas_1x2": {
@@ -1243,9 +1243,9 @@
       "equipo_local": "El Gaish",
       "equipo_visitante": "Wadi Degla",
       "cuotas_1x2": {
-        "local_1": 3.28,
-        "empate_x": 2.48,
-        "visitante_2": 2.52
+        "local_1": 3.01,
+        "empate_x": 2.83,
+        "visitante_2": 2.62
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1267,9 +1267,9 @@
       "equipo_local": "National Bank Egypt",
       "equipo_visitante": "El Gounah",
       "cuotas_1x2": {
-        "local_1": 1.71,
-        "empate_x": 3.18,
-        "visitante_2": 4.83
+        "local_1": 1.67,
+        "empate_x": 3.36,
+        "visitante_2": 5.8
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1291,9 +1291,9 @@
       "equipo_local": "Al Ittihad",
       "equipo_visitante": "Enppi",
       "cuotas_1x2": {
-        "local_1": 2.57,
-        "empate_x": 2.51,
-        "visitante_2": 3.15
+        "local_1": 2.72,
+        "empate_x": 2.9,
+        "visitante_2": 2.8
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1315,9 +1315,9 @@
       "equipo_local": "Ceramica Cleopatra",
       "equipo_visitante": "Arab Contractors",
       "cuotas_1x2": {
-        "local_1": 2.02,
-        "empate_x": 2.84,
-        "visitante_2": 3.86
+        "local_1": 2.21,
+        "empate_x": 2.97,
+        "visitante_2": 3.59
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1411,9 +1411,9 @@
       "equipo_local": "Espanyol B",
       "equipo_visitante": "Náxara",
       "cuotas_1x2": {
-        "local_1": 1.2,
-        "empate_x": 5.6,
-        "visitante_2": 11.1
+        "local_1": 1.28,
+        "empate_x": 5.81,
+        "visitante_2": 8.85
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1435,9 +1435,9 @@
       "equipo_local": "Málaga B",
       "equipo_visitante": "Torre del Mar",
       "cuotas_1x2": {
-        "local_1": 1.53,
-        "empate_x": 3.74,
-        "visitante_2": 5.32
+        "local_1": 1.6,
+        "empate_x": 3.82,
+        "visitante_2": 5.16
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1459,9 +1459,9 @@
       "equipo_local": "Almería B",
       "equipo_visitante": "Torredonjimeno",
       "cuotas_1x2": {
-        "local_1": 2.09,
-        "empate_x": 3.28,
-        "visitante_2": 3.08
+        "local_1": 2.15,
+        "empate_x": 3.58,
+        "visitante_2": 2.97
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1531,9 +1531,9 @@
       "equipo_local": "Churriana de la Vega",
       "equipo_visitante": "Mancha Real",
       "cuotas_1x2": {
-        "local_1": 1.8,
-        "empate_x": 3.2,
-        "visitante_2": 4.17
+        "local_1": 1.94,
+        "empate_x": 3.35,
+        "visitante_2": 3.77
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1555,9 +1555,9 @@
       "equipo_local": "Granada B",
       "equipo_visitante": "Huétor Vega",
       "cuotas_1x2": {
-        "local_1": 1.78,
-        "empate_x": 3.3,
-        "visitante_2": 4.09
+        "local_1": 1.86,
+        "empate_x": 3.51,
+        "visitante_2": 3.87
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1603,9 +1603,9 @@
       "equipo_local": "Atlético Porcuna",
       "equipo_visitante": "CD Alhaurino",
       "cuotas_1x2": {
-        "local_1": 2.69,
-        "empate_x": 3.13,
-        "visitante_2": 2.32
+        "local_1": 2.38,
+        "empate_x": 3.31,
+        "visitante_2": 2.79
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1627,9 +1627,9 @@
       "equipo_local": "Motril",
       "equipo_visitante": "Arenas Armilla",
       "cuotas_1x2": {
-        "local_1": 1.92,
-        "empate_x": 3.04,
-        "visitante_2": 3.85
+        "local_1": 1.99,
+        "empate_x": 3.26,
+        "visitante_2": 3.67
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1651,9 +1651,9 @@
       "equipo_local": "Atl. Onubense",
       "equipo_visitante": "Dos Hermanas",
       "cuotas_1x2": {
-        "local_1": 7.7,
-        "empate_x": 4.2,
-        "visitante_2": 1.35
+        "local_1": 6.81,
+        "empate_x": 4.54,
+        "visitante_2": 1.4
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1675,9 +1675,9 @@
       "equipo_local": "Cádiz B",
       "equipo_visitante": "San Roque de Lepe",
       "cuotas_1x2": {
-        "local_1": 3.18,
-        "empate_x": 3.13,
-        "visitante_2": 2.11
+        "local_1": 3.3,
+        "empate_x": 3.41,
+        "visitante_2": 2.06
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1699,9 +1699,9 @@
       "equipo_local": "Córdoba B",
       "equipo_visitante": "Real Betis C",
       "cuotas_1x2": {
-        "local_1": 2.88,
-        "empate_x": 3.38,
-        "visitante_2": 2.15
+        "local_1": 2.85,
+        "empate_x": 3.72,
+        "visitante_2": 2.17
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1723,9 +1723,9 @@
       "equipo_local": "Pozoblanco",
       "equipo_visitante": "Chiclana",
       "cuotas_1x2": {
-        "local_1": 2.3,
-        "empate_x": 3.14,
-        "visitante_2": 2.81
+        "local_1": 2.41,
+        "empate_x": 3.39,
+        "visitante_2": 2.7
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1738,18 +1738,18 @@
       "url": "http://m.flashscore.com.ve/partido/jDdMyhGN/?d=0"
     },
     {
-      "match_slug": "2026-12-08_rb-linense_vs_xerez-d-f-c",
+      "match_slug": "2026-12-08_rb-linense-2_vs_xerez-d-f-c",
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 10",
       "fecha_local": "2026-12-08",
       "hora_local": "07:00",
       "estado": "Programado",
-      "equipo_local": "RB Linense",
+      "equipo_local": "RB Linense\n2",
       "equipo_visitante": "Xerez D.F.C.",
       "cuotas_1x2": {
-        "local_1": 2.69,
-        "empate_x": 2.89,
-        "visitante_2": 2.47
+        "local_1": 2.65,
+        "empate_x": 3.22,
+        "visitante_2": 2.54
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1771,9 +1771,9 @@
       "equipo_local": "Utrera",
       "equipo_visitante": "Egabrense",
       "cuotas_1x2": {
-        "local_1": 2.12,
-        "empate_x": 3.3,
-        "visitante_2": 3
+        "local_1": 2.16,
+        "empate_x": 3.59,
+        "visitante_2": 2.95
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1795,9 +1795,9 @@
       "equipo_local": "AD Ceuta B",
       "equipo_visitante": "Bollullos",
       "cuotas_1x2": {
-        "local_1": 1.99,
-        "empate_x": 3.18,
-        "visitante_2": 3.43
+        "local_1": 1.95,
+        "empate_x": 3.2,
+        "visitante_2": 3.54
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1819,9 +1819,9 @@
       "equipo_local": "Conil",
       "equipo_visitante": "Tomares",
       "cuotas_1x2": {
-        "local_1": 2.4,
-        "empate_x": 2.92,
-        "visitante_2": 2.87
+        "local_1": 2.17,
+        "empate_x": 2.99,
+        "visitante_2": 3.51
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1843,9 +1843,9 @@
       "equipo_local": "Portuense",
       "equipo_visitante": "Sevilla C",
       "cuotas_1x2": {
-        "local_1": 1.51,
-        "empate_x": 3.85,
-        "visitante_2": 5.34
+        "local_1": 1.58,
+        "empate_x": 4.12,
+        "visitante_2": 4.89
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1867,9 +1867,9 @@
       "equipo_local": "Athletic Club F",
       "equipo_visitante": "Alavés F",
       "cuotas_1x2": {
-        "local_1": 1.6,
-        "empate_x": 3.65,
-        "visitante_2": 4.77
+        "local_1": 1.64,
+        "empate_x": 3.79,
+        "visitante_2": 5.12
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1891,9 +1891,9 @@
       "equipo_local": "Badalona F",
       "equipo_visitante": "Valencia F",
       "cuotas_1x2": {
-        "local_1": 1.7,
-        "empate_x": 3.52,
-        "visitante_2": 4.25
+        "local_1": 1.66,
+        "empate_x": 3.91,
+        "visitante_2": 4.69
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1915,9 +1915,9 @@
       "equipo_local": "Atlético de Madrid F",
       "equipo_visitante": "Costa Adeje Tenerife F",
       "cuotas_1x2": {
-        "local_1": 1.34,
-        "empate_x": 4.65,
-        "visitante_2": 6.78
+        "local_1": 1.37,
+        "empate_x": 4.97,
+        "visitante_2": 7.33
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1939,9 +1939,9 @@
       "equipo_local": "Barcelona F",
       "equipo_visitante": "Espanyol F",
       "cuotas_1x2": {
-        "local_1": 1.03,
-        "empate_x": 11.2,
-        "visitante_2": 16.5
+        "local_1": 1.04,
+        "empate_x": 15,
+        "visitante_2": 41
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -1963,9 +1963,9 @@
       "equipo_local": "Real Madrid F",
       "equipo_visitante": "Madrid CFF F",
       "cuotas_1x2": {
-        "local_1": 1.11,
-        "empate_x": 7.2,
-        "visitante_2": 11.7
+        "local_1": 1.18,
+        "empate_x": 7.09,
+        "visitante_2": 12.2
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2011,9 +2011,9 @@
       "equipo_local": "AEK Sub-19",
       "equipo_visitante": "Galatasaray Sub-19",
       "cuotas_1x2": {
-        "local_1": 2.05,
-        "empate_x": 3.68,
-        "visitante_2": 2.88
+        "local_1": 2.31,
+        "empate_x": 4.22,
+        "visitante_2": 2.62
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2035,9 +2035,9 @@
       "equipo_local": "Barcelona Sub-19",
       "equipo_visitante": "Manchester City Sub-19",
       "cuotas_1x2": {
-        "local_1": 2.15,
-        "empate_x": 3.82,
-        "visitante_2": 2.64
+        "local_1": 2.57,
+        "empate_x": 4.33,
+        "visitante_2": 2.31
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2059,9 +2059,9 @@
       "equipo_local": "Viking Sub-19",
       "equipo_visitante": "Feyenoord Sub-19",
       "cuotas_1x2": {
-        "local_1": 4.28,
-        "empate_x": 4.33,
-        "visitante_2": 1.56
+        "local_1": 4.21,
+        "empate_x": 4.74,
+        "visitante_2": 1.66
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2083,9 +2083,9 @@
       "equipo_local": "Villarreal Sub-19",
       "equipo_visitante": "Sabah FC Sub-19",
       "cuotas_1x2": {
-        "local_1": 1.01,
-        "empate_x": 23,
-        "visitante_2": 65
+        "local_1": 1.02,
+        "empate_x": 21,
+        "visitante_2": 49
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2107,9 +2107,9 @@
       "equipo_local": "Nápoles Sub-19",
       "equipo_visitante": "Club Brujas Sub-19",
       "cuotas_1x2": {
-        "local_1": 5.03,
-        "empate_x": 4.6,
-        "visitante_2": 1.45
+        "local_1": 5.45,
+        "empate_x": 5.45,
+        "visitante_2": 1.46
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2131,9 +2131,9 @@
       "equipo_local": "Roma Sub-19",
       "equipo_visitante": "Sporting CP Sub-19",
       "cuotas_1x2": {
-        "local_1": 2.18,
-        "empate_x": 3.5,
-        "visitante_2": 2.77
+        "local_1": 3.02,
+        "empate_x": 3.8,
+        "visitante_2": 2.18
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2155,9 +2155,9 @@
       "equipo_local": "Aston Villa Sub-19",
       "equipo_visitante": "PSG Sub-19",
       "cuotas_1x2": {
-        "local_1": 2.89,
-        "empate_x": 4.1,
-        "visitante_2": 1.94
+        "local_1": 2.87,
+        "empate_x": 4.54,
+        "visitante_2": 2.07
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2179,9 +2179,9 @@
       "equipo_local": "Manchester Utd Sub-19",
       "equipo_visitante": "RB Leipzig Sub-19",
       "cuotas_1x2": {
-        "local_1": 1.33,
-        "empate_x": 4.95,
-        "visitante_2": 6.58
+        "local_1": 1.56,
+        "empate_x": 5.03,
+        "visitante_2": 4.68
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2203,9 +2203,9 @@
       "equipo_local": "Bayern Múnich Sub-19",
       "equipo_visitante": "Slavia Praga Sub-19",
       "cuotas_1x2": {
-        "local_1": 1.46,
-        "empate_x": 4.8,
-        "visitante_2": 4.72
+        "local_1": 1.78,
+        "empate_x": 4.58,
+        "visitante_2": 3.67
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2227,9 +2227,9 @@
       "equipo_local": "AZ Alkmaar Sub-19",
       "equipo_visitante": "Rangers Sub-19",
       "cuotas_1x2": {
-        "local_1": 1.34,
-        "empate_x": 5.1,
-        "visitante_2": 6.04
+        "local_1": 1.5,
+        "empate_x": 4.5,
+        "visitante_2": 5.45
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2251,9 +2251,9 @@
       "equipo_local": "Everton Sub-21",
       "equipo_visitante": "Nordsjaelland Sub-21",
       "cuotas_1x2": {
-        "local_1": 2.33,
-        "empate_x": 3.55,
-        "visitante_2": 2.43
+        "local_1": 2.04,
+        "empate_x": 4.19,
+        "visitante_2": 2.93
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2275,9 +2275,9 @@
       "equipo_local": "Fulham Sub-21",
       "equipo_visitante": "Brondby Sub-21",
       "cuotas_1x2": {
-        "local_1": 2.47,
-        "empate_x": 3.72,
-        "visitante_2": 2.23
+        "local_1": 3.38,
+        "empate_x": 4.5,
+        "visitante_2": 1.82
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2300,8 +2300,8 @@
       "equipo_visitante": "Valencia B",
       "cuotas_1x2": {
         "local_1": 1.69,
-        "empate_x": 4.2,
-        "visitante_2": 3.58
+        "empate_x": 4.71,
+        "visitante_2": 3.77
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2371,9 +2371,9 @@
       "equipo_local": "Gagra",
       "equipo_visitante": "Shturmi",
       "cuotas_1x2": {
-        "local_1": 1.89,
-        "empate_x": 3.36,
-        "visitante_2": 3.54
+        "local_1": 1.94,
+        "empate_x": 3.25,
+        "visitante_2": 3.5
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2443,8 +2443,8 @@
       "equipo_local": "Dempo",
       "equipo_visitante": "Rajasthan United",
       "cuotas_1x2": {
-        "local_1": 2.33,
-        "empate_x": 3.22,
+        "local_1": 2.41,
+        "empate_x": 3.67,
         "visitante_2": 2.62
       },
       "estadisticas_complementarias": {
@@ -2467,9 +2467,9 @@
       "equipo_local": "Gokulam",
       "equipo_visitante": "Real Kashmir",
       "cuotas_1x2": {
-        "local_1": 1.85,
-        "empate_x": 3.54,
-        "visitante_2": 3.49
+        "local_1": 1.75,
+        "empate_x": 3.81,
+        "visitante_2": 4.23
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2510,8 +2510,8 @@
       "deporte": "Fútbol",
       "liga": "INDIA: I-League 3 - Grupo Ascenso",
       "fecha_local": "2026-12-08",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "04:30",
+      "estado": "Programado",
       "equipo_local": "Godavari",
       "equipo_visitante": "CD Salgaocar",
       "cuotas_1x2": {
@@ -2558,8 +2558,8 @@
       "deporte": "Fútbol",
       "liga": "INDONESIA: Super League",
       "fecha_local": "2026-12-08",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "04:30",
+      "estado": "Programado",
       "equipo_local": "PSM Makassar",
       "equipo_visitante": "Persik Kediri",
       "cuotas_1x2": {
@@ -2587,9 +2587,9 @@
       "equipo_local": "Isenmulang Kalteng",
       "equipo_visitante": "Persija Jakarta",
       "cuotas_1x2": {
-        "local_1": 10.9,
-        "empate_x": 5.65,
-        "visitante_2": 1.19
+        "local_1": 6.67,
+        "empate_x": 4.87,
+        "visitante_2": 1.4
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2611,9 +2611,9 @@
       "equipo_local": "Madura United",
       "equipo_visitante": "Bali United",
       "cuotas_1x2": {
-        "local_1": 3.08,
-        "empate_x": 3.52,
-        "visitante_2": 2
+        "local_1": 3.27,
+        "empate_x": 3.83,
+        "visitante_2": 1.99
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2630,8 +2630,8 @@
       "deporte": "Fútbol",
       "liga": "INDONESIA: Championship",
       "fecha_local": "2026-12-08",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "04:30",
+      "estado": "Programado",
       "equipo_local": "Balikpapan",
       "equipo_visitante": "Persis Solo",
       "cuotas_1x2": {
@@ -2654,8 +2654,8 @@
       "deporte": "Fútbol",
       "liga": "INDONESIA: Liga Nusantara - Primera fase",
       "fecha_local": "2026-12-08",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "04:00",
+      "estado": "Programado",
       "equipo_local": "Pesinga Ngawi",
       "equipo_visitante": "Gresik",
       "cuotas_1x2": {
@@ -2678,8 +2678,8 @@
       "deporte": "Fútbol",
       "liga": "INDONESIA: Liga Nusantara - Primera fase",
       "fecha_local": "2026-12-08",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "04:30",
+      "estado": "Programado",
       "equipo_local": "Batavia",
       "equipo_visitante": "Persekat",
       "cuotas_1x2": {
@@ -2702,8 +2702,8 @@
       "deporte": "Fútbol",
       "liga": "INDONESIA: Liga Nusantara - Primera fase",
       "fecha_local": "2026-12-08",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "04:30",
+      "estado": "Programado",
       "equipo_local": "Nusantara",
       "equipo_visitante": "Persikota Tangerang",
       "cuotas_1x2": {
@@ -2726,8 +2726,8 @@
       "deporte": "Fútbol",
       "liga": "INDONESIA: Liga Nusantara - Primera fase",
       "fecha_local": "2026-12-08",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "04:30",
+      "estado": "Programado",
       "equipo_local": "Persiba Bantul",
       "equipo_visitante": "Putra Sang Fajar",
       "cuotas_1x2": {
@@ -2750,8 +2750,8 @@
       "deporte": "Fútbol",
       "liga": "INDONESIA: Liga Nusantara - Primera fase",
       "fecha_local": "2026-12-08",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "04:30",
+      "estado": "Programado",
       "equipo_local": "Persibo Bojonegoro",
       "equipo_visitante": "Persika Karanganyar",
       "cuotas_1x2": {
@@ -2774,8 +2774,8 @@
       "deporte": "Fútbol",
       "liga": "INDONESIA: Liga Nusantara - Primera fase",
       "fecha_local": "2026-12-08",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "04:30",
+      "estado": "Programado",
       "equipo_local": "Persipa Pati",
       "equipo_visitante": "Purbalingga",
       "cuotas_1x2": {
@@ -2803,9 +2803,9 @@
       "equipo_local": "Blackburn",
       "equipo_visitante": "Norwich",
       "cuotas_1x2": {
-        "local_1": 3.4,
-        "empate_x": 3.5,
-        "visitante_2": 2.05
+        "local_1": 3.7,
+        "empate_x": 3.6,
+        "visitante_2": 1.91
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2827,9 +2827,9 @@
       "equipo_local": "Millwall",
       "equipo_visitante": "Sheffield Utd",
       "cuotas_1x2": {
-        "local_1": 2.55,
+        "local_1": 2.4,
         "empate_x": 3.25,
-        "visitante_2": 2.75
+        "visitante_2": 2.9
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2851,9 +2851,9 @@
       "equipo_local": "QPR",
       "equipo_visitante": "Wolves",
       "cuotas_1x2": {
-        "local_1": 3.3,
-        "empate_x": 3.25,
-        "visitante_2": 2.2
+        "local_1": 3.4,
+        "empate_x": 3.4,
+        "visitante_2": 2.1
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2876,7 +2876,7 @@
       "equipo_visitante": "Bolton",
       "cuotas_1x2": {
         "local_1": 1.6,
-        "empate_x": 4.2,
+        "empate_x": 4.1,
         "visitante_2": 5
       },
       "estadisticas_complementarias": {
@@ -2899,9 +2899,9 @@
       "equipo_local": "West Brom",
       "equipo_visitante": "Cardiff",
       "cuotas_1x2": {
-        "local_1": 1.62,
-        "empate_x": 4.1,
-        "visitante_2": 5
+        "local_1": 1.53,
+        "empate_x": 4.33,
+        "visitante_2": 5.75
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2923,9 +2923,9 @@
       "equipo_local": "Wrexham",
       "equipo_visitante": "Charlton",
       "cuotas_1x2": {
-        "local_1": 1.75,
-        "empate_x": 3.6,
-        "visitante_2": 4.5
+        "local_1": 1.67,
+        "empate_x": 3.5,
+        "visitante_2": 5.5
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -2947,8 +2947,8 @@
       "equipo_local": "Birmingham",
       "equipo_visitante": "Watford",
       "cuotas_1x2": {
-        "local_1": 1.45,
-        "empate_x": 4.5,
+        "local_1": 1.48,
+        "empate_x": 4.33,
         "visitante_2": 6.25
       },
       "estadisticas_complementarias": {
@@ -2971,9 +2971,9 @@
       "equipo_local": "West Ham",
       "equipo_visitante": "Middlesbrough",
       "cuotas_1x2": {
-        "local_1": 2.2,
+        "local_1": 2.4,
         "empate_x": 3.5,
-        "visitante_2": 3
+        "visitante_2": 2.75
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4075,9 +4075,9 @@
       "equipo_local": "Larne",
       "equipo_visitante": "Dungannon",
       "cuotas_1x2": {
-        "local_1": 1.45,
-        "empate_x": 4.2,
-        "visitante_2": 5.63
+        "local_1": 1.58,
+        "empate_x": 4.09,
+        "visitante_2": 5.25
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4099,9 +4099,9 @@
       "equipo_local": "Benevento",
       "equipo_visitante": "Padova",
       "cuotas_1x2": {
-        "local_1": 1.46,
-        "empate_x": 4.1,
-        "visitante_2": 6.5
+        "local_1": 1.49,
+        "empate_x": 4,
+        "visitante_2": 6.25
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4123,9 +4123,9 @@
       "equipo_local": "Carrarese",
       "equipo_visitante": "Pisa",
       "cuotas_1x2": {
-        "local_1": 2.45,
+        "local_1": 2.7,
         "empate_x": 3.1,
-        "visitante_2": 2.7
+        "visitante_2": 2.45
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4147,9 +4147,9 @@
       "equipo_local": "L.R. Vicenza",
       "equipo_visitante": "Mantova",
       "cuotas_1x2": {
-        "local_1": 3.5,
-        "empate_x": 3.3,
-        "visitante_2": 2
+        "local_1": 3.4,
+        "empate_x": 3.25,
+        "visitante_2": 2.05
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4171,9 +4171,9 @@
       "equipo_local": "Ascoli",
       "equipo_visitante": "Juve Stabia",
       "cuotas_1x2": {
-        "local_1": 1.76,
-        "empate_x": 3.3,
-        "visitante_2": 4.33
+        "local_1": 1.66,
+        "empate_x": 3.4,
+        "visitante_2": 5
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4196,8 +4196,8 @@
       "equipo_visitante": "Modena",
       "cuotas_1x2": {
         "local_1": 3.5,
-        "empate_x": 3.1,
-        "visitante_2": 2.1
+        "empate_x": 3,
+        "visitante_2": 2.15
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4411,9 +4411,9 @@
       "equipo_local": "Mladost DG",
       "equipo_visitante": "Otrant",
       "cuotas_1x2": {
-        "local_1": 2.61,
-        "empate_x": 3.1,
-        "visitante_2": 2.4
+        "local_1": 2.65,
+        "empate_x": 3.42,
+        "visitante_2": 2.44
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4474,38 +4474,14 @@
       "url": "http://m.flashscore.com.ve/partido/t0pEJWwq/?d=0"
     },
     {
-      "match_slug": "2026-12-08_dominica-sub-20-f_vs_antigua-barbuda-sub-20-f",
+      "match_slug": "2026-12-08_barbados-sub-20-f_vs_antigua-barbuda-sub-20-f",
       "deporte": "Fútbol",
       "liga": "MUNDIAL: Amistosos Internacionales Femeninos",
       "fecha_local": "2026-12-08",
       "hora_local": "17:00",
       "estado": "Programado",
-      "equipo_local": "Dominica Sub-20 F",
+      "equipo_local": "Barbados Sub-20 F",
       "equipo_visitante": "Antigua & Barbuda Sub-20 F",
-      "cuotas_1x2": {
-        "local_1": 1.82,
-        "empate_x": 4.43,
-        "visitante_2": 2.99
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "zXp4s2y0",
-      "url": "http://m.flashscore.com.ve/partido/zXp4s2y0/?d=0"
-    },
-    {
-      "match_slug": "2026-12-08_granada-sub-20_vs_barbados-sub-20-f",
-      "deporte": "Fútbol",
-      "liga": "MUNDIAL: Amistosos Internacionales Femeninos",
-      "fecha_local": "2026-12-08",
-      "hora_local": "19:00",
-      "estado": "Programado",
-      "equipo_local": "Granada Sub-20",
-      "equipo_visitante": "Barbados Sub-20 F",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -4518,8 +4494,32 @@
         "racha_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "rclCut6C",
-      "url": "http://m.flashscore.com.ve/partido/rclCut6C/?d=0"
+      "mid": "zFaA8ih5",
+      "url": "http://m.flashscore.com.ve/partido/zFaA8ih5/?d=0"
+    },
+    {
+      "match_slug": "2026-12-08_san-vicente-y-las-granadinas-sub-20_vs_dominica-sub-20-f",
+      "deporte": "Fútbol",
+      "liga": "MUNDIAL: Amistosos Internacionales Femeninos",
+      "fecha_local": "2026-12-08",
+      "hora_local": "19:00",
+      "estado": "Programado",
+      "equipo_local": "San Vicente y las Granadinas Sub-20",
+      "equipo_visitante": "Dominica Sub-20 F",
+      "cuotas_1x2": {
+        "local_1": 1.63,
+        "empate_x": 4.84,
+        "visitante_2": 3.45
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "xIIMczvm",
+      "url": "http://m.flashscore.com.ve/partido/xIIMczvm/?d=0"
     },
     {
       "match_slug": "2026-12-08_rivers_vs_doma",
@@ -4531,9 +4531,9 @@
       "equipo_local": "Rivers United",
       "equipo_visitante": "Doma United",
       "cuotas_1x2": {
-        "local_1": 1.3,
-        "empate_x": 4.5,
-        "visitante_2": 10.1
+        "local_1": 1.49,
+        "empate_x": 3.6,
+        "visitante_2": 7.71
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4579,9 +4579,9 @@
       "equipo_local": "Venlo",
       "equipo_visitante": "Waalwijk",
       "cuotas_1x2": {
-        "local_1": 2.5,
+        "local_1": 2.33,
         "empate_x": 3.7,
-        "visitante_2": 2.45
+        "visitante_2": 2.6
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4670,14 +4670,14 @@
       "deporte": "Fútbol",
       "liga": "PERÚ: Liga 1 - Playoffs",
       "fecha_local": "2026-12-08",
-      "hora_local": "19:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Universitario",
       "equipo_visitante": "Alianza Lima",
       "cuotas_1x2": {
-        "local_1": 2.2,
-        "empate_x": 3.2,
-        "visitante_2": 3.1
+        "local_1": 2.3,
+        "empate_x": 3.1,
+        "visitante_2": 3.3
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4694,7 +4694,7 @@
       "deporte": "Fútbol",
       "liga": "PERÚ: Liga 2 - Ascenso - Playoffs",
       "fecha_local": "2026-12-08",
-      "hora_local": "20:30",
+      "hora_local": "21:30",
       "estado": "Programado",
       "equipo_local": "Carlos Mannucci",
       "equipo_visitante": "Unión Comercio",
@@ -4723,9 +4723,9 @@
       "equipo_local": "Amarante",
       "equipo_visitante": "AFS",
       "cuotas_1x2": {
-        "local_1": 1.95,
+        "local_1": 1.9,
         "empate_x": 3.2,
-        "visitante_2": 3.6
+        "visitante_2": 3.75
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
@@ -4810,30 +4810,6 @@
       "url": "http://m.flashscore.com.ve/partido/6gl89PgD/?d=0"
     },
     {
-      "match_slug": "2026-12-08_don-bosco_vs_lubumbashi-sport",
-      "deporte": "Fútbol",
-      "liga": "RD CONGO: Ligue 1",
-      "fecha_local": "2026-12-08",
-      "hora_local": "06:00",
-      "estado": "Programado",
-      "equipo_local": "Don Bosco",
-      "equipo_visitante": "Lubumbashi Sport",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "vNSmrZgf",
-      "url": "http://m.flashscore.com.ve/partido/vNSmrZgf/?d=0"
-    },
-    {
       "match_slug": "2026-12-08_butras_vs_saint-luc",
       "deporte": "Fútbol",
       "liga": "RD CONGO: Ligue 1",
@@ -4856,6 +4832,30 @@
       },
       "mid": "ptoFo80n",
       "url": "http://m.flashscore.com.ve/partido/ptoFo80n/?d=0"
+    },
+    {
+      "match_slug": "2026-12-08_don-bosco_vs_lubumbashi-sport",
+      "deporte": "Fútbol",
+      "liga": "RD CONGO: Ligue 1",
+      "fecha_local": "2026-12-08",
+      "hora_local": null,
+      "estado": "En Vivo",
+      "equipo_local": "Don Bosco",
+      "equipo_visitante": "Lubumbashi Sport",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "vNSmrZgf",
+      "url": "http://m.flashscore.com.ve/partido/vNSmrZgf/?d=0"
     },
     {
       "match_slug": "2026-12-08_simba_vs_tanganyika",
@@ -4910,8 +4910,8 @@
       "deporte": "Fútbol",
       "liga": "RUANDA: Premier League",
       "fecha_local": "2026-12-08",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Al-Hilal Omdurman",
       "equipo_visitante": "Gicumbi",
       "cuotas_1x2": {
@@ -5026,102 +5026,6 @@
       "url": "http://m.flashscore.com.ve/partido/CA1jKcb7/?d=0"
     },
     {
-      "match_slug": "2026-12-08_al-ittihad-aleppo_vs_hottin",
-      "deporte": "Fútbol",
-      "liga": "SIRIA: Premier League",
-      "fecha_local": "2026-12-08",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Al Ittihad Aleppo",
-      "equipo_visitante": "Hottin",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "YsBbs30k",
-      "url": "http://m.flashscore.com.ve/partido/YsBbs30k/?d=0"
-    },
-    {
-      "match_slug": "2026-12-08_al-jaish_vs_damascus-al-ahli",
-      "deporte": "Fútbol",
-      "liga": "SIRIA: Premier League",
-      "fecha_local": "2026-12-08",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Al Jaish",
-      "equipo_visitante": "Damascus Al Ahli",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "xCPSnPxS",
-      "url": "http://m.flashscore.com.ve/partido/xCPSnPxS/?d=0"
-    },
-    {
-      "match_slug": "2026-12-08_al-nawaeir_vs_horriya",
-      "deporte": "Fútbol",
-      "liga": "SIRIA: Premier League",
-      "fecha_local": "2026-12-08",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Al Nawaeir",
-      "equipo_visitante": "Horriya",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "rVNCj7w3",
-      "url": "http://m.flashscore.com.ve/partido/rVNCj7w3/?d=0"
-    },
-    {
-      "match_slug": "2026-12-08_tishreen_vs_foutoua",
-      "deporte": "Fútbol",
-      "liga": "SIRIA: Premier League",
-      "fecha_local": "2026-12-08",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Tishreen",
-      "equipo_visitante": "Foutoua",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "UoMKlo8F",
-      "url": "http://m.flashscore.com.ve/partido/UoMKlo8F/?d=0"
-    },
-    {
       "match_slug": "2026-12-08_orlando_vs_stellenbosch",
       "deporte": "Fútbol",
       "liga": "SUDÁFRICA: Betway Premiership",
@@ -5155,9 +5059,9 @@
       "equipo_local": "Siwelele",
       "equipo_visitante": "Durban City",
       "cuotas_1x2": {
-        "local_1": 2.44,
-        "empate_x": 2.53,
-        "visitante_2": 3.32
+        "local_1": 2.59,
+        "empate_x": 2.59,
+        "visitante_2": 3.37
       },
       "estadisticas_complementarias": {
         "posicion_local": null,
