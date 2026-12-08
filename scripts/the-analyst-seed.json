@@ -2,10 +2,143 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-12-07",
+  "fecha_extraccion": "2026-12-08",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
+    {
+      "articulo_id": "258998",
+      "titulo": "UEFA Champions League Match Predictions: The Opta Supercomputer’s Picks for This Week",
+      "url": "https://theanalyst.com/articles/uefa-champions-league-match-predictions-2026-27",
+      "fecha_publicacion": "2026-12-08T07:30:20.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "With the help of the AI-powered Opta supercomputer, we provide our UEFA Champions League match predictions for every game across the 2026-27 competition.",
+      "insight": null,
+      "capturado_en": "2026-12-08T09:49:44.475Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "271721",
+      "titulo": "Man Utd vs RB Leipzig Prediction: Champions League Preview",
+      "url": "https://theanalyst.com/articles/man-utd-vs-rb-leipzig-prediction-champions-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-08T07:30:16.000Z",
+      "tipo": "match_preview",
+      "liga": "Champions League",
+      "equipo_local": "Man Utd",
+      "equipo_visitante": "RB Leipzig",
+      "resumen": "We look ahead to Tuesday’s Champions League clash at Old Trafford with our Man Utd vs RB Leipzig prediction and preview. Can Mauricio Pochettino oversee successive wins?",
+      "insight": {
+        "match_slug": "2026-12-08_man-utd_vs_rb-leipzig",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Champions League",
+        "equipo_local": "Man Utd",
+        "equipo_visitante": "RB Leipzig",
+        "probabilidades": {
+          "home": 0.456,
+          "draw": 0.231,
+          "away": 0.313,
+          "inferidas": [
+            "away"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Man Utd vs RB Leipzig Head-to-Head The two sides previously met in the group stage of the 2020-21 Champions League."
+        },
+        "resumen": "We look ahead to Tuesday’s Champions League clash at Old Trafford with our Man Utd vs RB Leipzig prediction and preview. Can Mauricio Pochettino oversee successive wins?",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-08T09:49:44.478Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "271736",
+      "titulo": "Barcelona vs Man City Prediction: UEFA Champions League Preview",
+      "url": "https://theanalyst.com/articles/barcelona-vs-manchester-city-prediction-champions-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-08T07:30:10.000Z",
+      "tipo": "match_preview",
+      "liga": "UEFA Champions League",
+      "equipo_local": "Barcelona",
+      "equipo_visitante": "Man City",
+      "resumen": "Can Enzo Maresca’s side hold off high-flying Barcelona? We look ahead to Tuesday’s UEFA Champions League game at Camp Nou with our Barcelona vs Man City prediction and preview.",
+      "insight": {
+        "match_slug": "2026-12-08_barcelona_vs_man-city",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "UEFA Champions League",
+        "equipo_local": "Barcelona",
+        "equipo_visitante": "Man City",
+        "probabilidades": {
+          "home": 0.475,
+          "draw": 0.221,
+          "away": 0.304,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "That result is unlikely to inspire much confidence for Maresca’s men, who travel to Spain looking to improve a dismal record of five defeats from six European meetings with Barcelona. In fact, City have consistently struggled when faced wit"
+        },
+        "resumen": "Can Enzo Maresca’s side hold off high-flying Barcelona? We look ahead to Tuesday’s UEFA Champions League game at Camp Nou with our Barcelona vs Man City prediction and preview.",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-08T09:49:44.478Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "271759",
+      "titulo": "Aston Villa vs PSG Prediction: Champions League Preview",
+      "url": "https://theanalyst.com/articles/aston-villa-vs-psg-prediction-champions-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-08T07:30:07.000Z",
+      "tipo": "match_preview",
+      "liga": "Champions League",
+      "equipo_local": "Aston Villa",
+      "equipo_visitante": "PSG",
+      "resumen": "We look ahead to this Champions League fixture with our Aston Villa vs Paris Saint-Germain prediction and preview. Can Unai Emery beat his former employers?",
+      "insight": {
+        "match_slug": "2026-12-08_aston-villa_vs_psg",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Champions League",
+        "equipo_local": "Aston Villa",
+        "equipo_visitante": "PSG",
+        "probabilidades": {
+          "home": 0.282,
+          "draw": 0.228,
+          "away": 0.49,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": "The draw ended a run of 12 consecutive wins in all competitions for PSG, but Luis Enrique’s side are now undefeated in their last 15 Champions League games, their longest-ever unbe",
+          "h2h_resumen": "Aston Villa vs PSG Head-to-Head This is the fourth meeting between Villa and PSG, and all have come since the start of 2025."
+        },
+        "resumen": "We look ahead to this Champions League fixture with our Aston Villa vs Paris Saint-Germain prediction and preview. Can Unai Emery beat his former employers?",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-08T09:49:44.479Z",
+      "notas": null
+    },
     {
       "articulo_id": "271734",
       "titulo": "2026 Celebration Bowl: South Carolina State vs. Prairie View A&M Preview & Prediction",
@@ -42,7 +175,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-07T22:29:53.742Z",
+      "capturado_en": "2026-12-08T09:49:44.479Z",
       "notas": null
     },
     {
@@ -56,140 +189,7 @@
       "equipo_visitante": null,
       "resumen": "You would have needed quite the crystal ball to predict what would occur when Atlético Madrid hosted Real Betis on Sunday. We look back at an amazing game of football.",
       "insight": null,
-      "capturado_en": "2026-12-07T22:29:53.743Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271721",
-      "titulo": "Man Utd vs RB Leipzig Prediction: Champions League Preview",
-      "url": "https://theanalyst.com/articles/man-utd-vs-rb-leipzig-prediction-champions-league-preview-12-2026",
-      "fecha_publicacion": "2026-12-07T11:21:57.000Z",
-      "tipo": "match_preview",
-      "liga": "Champions League",
-      "equipo_local": "Man Utd",
-      "equipo_visitante": "RB Leipzig",
-      "resumen": "We look ahead to Tuesday’s Champions League clash at Old Trafford with our Man Utd vs RB Leipzig prediction and preview. Can Mauricio Pochettino oversee successive wins?",
-      "insight": {
-        "match_slug": "2026-12-07_man-utd_vs_rb-leipzig",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Champions League",
-        "equipo_local": "Man Utd",
-        "equipo_visitante": "RB Leipzig",
-        "probabilidades": {
-          "home": 0.456,
-          "draw": 0.231,
-          "away": 0.313,
-          "inferidas": [
-            "away"
-          ]
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "Man Utd vs RB Leipzig Head-to-Head The two sides previously met in the group stage of the 2020-21 Champions League."
-        },
-        "resumen": "We look ahead to Tuesday’s Champions League clash at Old Trafford with our Man Utd vs RB Leipzig prediction and preview. Can Mauricio Pochettino oversee successive wins?",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-07T22:29:53.743Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "258998",
-      "titulo": "UEFA Champions League Match Predictions: The Opta Supercomputer’s Picks for This Week",
-      "url": "https://theanalyst.com/articles/uefa-champions-league-match-predictions-2026-27",
-      "fecha_publicacion": "2026-12-07T11:06:09.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "With the help of the AI-powered Opta supercomputer, we provide our UEFA Champions League match predictions for every game across the 2026-27 competition.",
-      "insight": null,
-      "capturado_en": "2026-12-07T22:29:53.744Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271736",
-      "titulo": "Barcelona vs Man City Prediction: UEFA Champions League Preview",
-      "url": "https://theanalyst.com/articles/barcelona-vs-manchester-city-prediction-champions-league-preview-12-2026",
-      "fecha_publicacion": "2026-12-07T08:32:44.000Z",
-      "tipo": "match_preview",
-      "liga": "UEFA Champions League",
-      "equipo_local": "Barcelona",
-      "equipo_visitante": "Man City",
-      "resumen": "Can Enzo Maresca’s side hold off high-flying Barcelona? We look ahead to Tuesday’s UEFA Champions League game at Camp Nou with our Barcelona vs Man City prediction and preview.",
-      "insight": {
-        "match_slug": "2026-12-07_barcelona_vs_man-city",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "UEFA Champions League",
-        "equipo_local": "Barcelona",
-        "equipo_visitante": "Man City",
-        "probabilidades": {
-          "home": 0.475,
-          "draw": 0.221,
-          "away": 0.304,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "That result is unlikely to inspire much confidence for Maresca’s men, who travel to Spain looking to improve a dismal record of five defeats from six European meetings with Barcelona. In fact, City have consistently struggled when faced wit"
-        },
-        "resumen": "Can Enzo Maresca’s side hold off high-flying Barcelona? We look ahead to Tuesday’s UEFA Champions League game at Camp Nou with our Barcelona vs Man City prediction and preview.",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-07T22:29:53.744Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271759",
-      "titulo": "Aston Villa vs PSG Prediction: Champions League Preview",
-      "url": "https://theanalyst.com/articles/aston-villa-vs-psg-prediction-champions-league-preview-12-2026",
-      "fecha_publicacion": "2026-12-07T08:11:31.000Z",
-      "tipo": "match_preview",
-      "liga": "Champions League",
-      "equipo_local": "Aston Villa",
-      "equipo_visitante": "PSG",
-      "resumen": "We look ahead to this Champions League fixture with our Aston Villa vs Paris Saint-Germain prediction and preview. Can Unai Emery beat his former employers?",
-      "insight": {
-        "match_slug": "2026-12-07_aston-villa_vs_psg",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Champions League",
-        "equipo_local": "Aston Villa",
-        "equipo_visitante": "PSG",
-        "probabilidades": {
-          "home": 0.282,
-          "draw": 0.228,
-          "away": 0.49,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": "The draw ended a run of 12 consecutive wins in all competitions for PSG, but Luis Enrique’s side are now undefeated in their last 15 Champions League games, their longest-ever unbe",
-          "h2h_resumen": "Aston Villa vs PSG Head-to-Head This is the fourth meeting between Villa and PSG, and all have come since the start of 2025."
-        },
-        "resumen": "We look ahead to this Champions League fixture with our Aston Villa vs Paris Saint-Germain prediction and preview. Can Unai Emery beat his former employers?",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-07T22:29:53.744Z",
+      "capturado_en": "2026-12-08T09:49:44.479Z",
       "notas": null
     },
     {
@@ -230,7 +230,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-07T22:29:53.745Z",
+      "capturado_en": "2026-12-08T09:49:44.479Z",
       "notas": null
     },
     {
@@ -271,7 +271,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-07T22:29:53.745Z",
+      "capturado_en": "2026-12-08T09:49:44.480Z",
       "notas": null
     },
     {
@@ -312,7 +312,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-07T22:29:53.745Z",
+      "capturado_en": "2026-12-08T09:49:44.480Z",
       "notas": null
     },
     {
@@ -353,7 +353,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-07T22:29:53.746Z",
+      "capturado_en": "2026-12-08T09:49:44.481Z",
       "notas": null
     },
     {
@@ -392,7 +392,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-07T22:29:53.746Z",
+      "capturado_en": "2026-12-08T09:49:44.481Z",
       "notas": null
     },
     {
@@ -433,7 +433,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-07T22:29:53.747Z",
+      "capturado_en": "2026-12-08T09:49:44.481Z",
       "notas": null
     },
     {
@@ -447,7 +447,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 14 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-07T22:29:53.747Z",
+      "capturado_en": "2026-12-08T09:49:44.481Z",
       "notas": null
     },
     {
@@ -486,7 +486,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-07T22:29:53.747Z",
+      "capturado_en": "2026-12-08T09:49:44.482Z",
       "notas": null
     },
     {
@@ -525,7 +525,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-07T22:29:53.747Z",
+      "capturado_en": "2026-12-08T09:49:44.482Z",
       "notas": null
     },
     {
@@ -564,7 +564,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-07T22:29:53.748Z",
+      "capturado_en": "2026-12-08T09:49:44.482Z",
       "notas": null
     },
     {
@@ -578,7 +578,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 13 games of the 2026 NFL season.",
       "insight": null,
-      "capturado_en": "2026-12-07T22:29:53.750Z",
+      "capturado_en": "2026-12-08T09:49:44.485Z",
       "notas": null
     },
     {
@@ -592,7 +592,7 @@
       "equipo_visitante": null,
       "resumen": "Your home for football predictions for various competitions in 2026-27 via the Opta supercomputer.",
       "insight": null,
-      "capturado_en": "2026-12-07T22:29:53.750Z",
+      "capturado_en": "2026-12-08T09:49:44.485Z",
       "notas": null
     },
     {
@@ -631,7 +631,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-07T22:29:53.750Z",
+      "capturado_en": "2026-12-08T09:49:44.485Z",
       "notas": null
     },
     {
@@ -672,7 +672,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-07T22:29:53.751Z",
+      "capturado_en": "2026-12-08T09:49:44.486Z",
       "notas": null
     }
   ],
