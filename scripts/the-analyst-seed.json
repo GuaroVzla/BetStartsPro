@@ -2,7 +2,7 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-12-08",
+  "fecha_extraccion": "2026-12-09",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
@@ -42,7 +42,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-08T23:06:41.204Z",
+      "capturado_en": "2026-12-09T09:39:38.064Z",
       "notas": null
     },
     {
@@ -56,7 +56,7 @@
       "equipo_visitante": "Stephen F. Austin",
       "resumen": "The FCS football playoffs have advanced quickly, with the original 24-team field down to eight teams. Stephen F. Austin will host upstart Austin Peay in the quarterfinals.",
       "insight": null,
-      "capturado_en": "2026-12-08T23:06:41.205Z",
+      "capturado_en": "2026-12-09T09:39:38.064Z",
       "notas": null
     },
     {
@@ -95,7 +95,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-08T23:06:41.205Z",
+      "capturado_en": "2026-12-09T09:39:38.064Z",
       "notas": null
     },
     {
@@ -134,7 +134,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-08T23:06:41.205Z",
+      "capturado_en": "2026-12-09T09:39:38.065Z",
       "notas": null
     },
     {
@@ -148,7 +148,7 @@
       "equipo_visitante": null,
       "resumen": "The 2026-27 WSL season is now 11 matchdays in, and the title picture is already looking very different to the one projected in pre-season. So how have the Opta supercomputer’s forecasts shifted?",
       "insight": null,
-      "capturado_en": "2026-12-08T23:06:41.205Z",
+      "capturado_en": "2026-12-09T09:39:38.065Z",
       "notas": null
     },
     {
@@ -189,7 +189,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-08T23:06:41.206Z",
+      "capturado_en": "2026-12-09T09:39:38.065Z",
       "notas": null
     },
     {
@@ -203,7 +203,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the AI-powered Opta supercomputer, we provide our UEFA Champions League match predictions for every game across the 2026-27 competition.",
       "insight": null,
-      "capturado_en": "2026-12-08T23:06:41.206Z",
+      "capturado_en": "2026-12-09T09:39:38.065Z",
       "notas": null
     },
     {
@@ -244,7 +244,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-08T23:06:41.206Z",
+      "capturado_en": "2026-12-09T09:39:38.065Z",
       "notas": null
     },
     {
@@ -283,7 +283,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-08T23:06:41.207Z",
+      "capturado_en": "2026-12-09T09:39:38.066Z",
       "notas": null
     },
     {
@@ -322,7 +322,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-08T23:06:41.207Z",
+      "capturado_en": "2026-12-09T09:39:38.066Z",
       "notas": null
     },
     {
@@ -361,7 +361,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-08T23:06:41.207Z",
+      "capturado_en": "2026-12-09T09:39:38.066Z",
       "notas": null
     },
     {
@@ -375,7 +375,7 @@
       "equipo_visitante": null,
       "resumen": "You would have needed quite the crystal ball to predict what would occur when Atlético Madrid hosted Real Betis on Sunday. We look back at an amazing game of football.",
       "insight": null,
-      "capturado_en": "2026-12-08T23:06:41.208Z",
+      "capturado_en": "2026-12-09T09:39:38.066Z",
       "notas": null
     },
     {
@@ -416,7 +416,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-08T23:06:41.208Z",
+      "capturado_en": "2026-12-09T09:39:38.067Z",
       "notas": null
     },
     {
@@ -457,7 +457,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-08T23:06:41.208Z",
+      "capturado_en": "2026-12-09T09:39:38.067Z",
       "notas": null
     },
     {
@@ -498,7 +498,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-08T23:06:41.208Z",
+      "capturado_en": "2026-12-09T09:39:38.067Z",
       "notas": null
     },
     {
@@ -539,7 +539,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-08T23:06:41.209Z",
+      "capturado_en": "2026-12-09T09:39:38.067Z",
       "notas": null
     },
     {
@@ -578,7 +578,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-08T23:06:41.209Z",
+      "capturado_en": "2026-12-09T09:39:38.068Z",
       "notas": null
     },
     {
@@ -619,7 +619,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-08T23:06:41.209Z",
+      "capturado_en": "2026-12-09T09:39:38.068Z",
       "notas": null
     },
     {
@@ -633,7 +633,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 14 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-08T23:06:41.209Z",
+      "capturado_en": "2026-12-09T09:39:38.068Z",
       "notas": null
     },
     {
@@ -672,7 +672,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-08T23:06:41.210Z",
+      "capturado_en": "2026-12-09T09:39:38.070Z",
       "notas": null
     }
   ],
