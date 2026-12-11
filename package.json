@@ -18,6 +18,8 @@
     "capture:royal": "node scripts/apuestas-royal-capture.mjs --write",
     "royal:login": "node scripts/royal-login-session.mjs",
     "royal:export": "node scripts/royal-export-cdp.mjs",
+    "cloudbet:export": "node scripts/cloudbet-export-session.mjs",
+    "cloudbet:parlay": "node scripts/cloudbet-place-parlay.mjs",
     "refresh:the-analyst": "node scripts/the-analyst-scrape.mjs scripts/the-analyst-payload.json 20 prediction",
     "refresh:scoutingstats": "node scripts/scoutingstats-scrape.mjs",
     "ingest:royal": "node scripts/ingest-apuestas-royal.mjs",

@@ -1,0 +1,15 @@
+{
+  "stake": 10,
+  "legs": [
+    {
+      "url": "https://www.cloudbet.com/es/sports/soccer/...",
+      "selection": "Real Madrid",
+      "odds": 2.1
+    },
+    {
+      "url": "https://www.cloudbet.com/es/sports/soccer/...",
+      "selection": "Empate",
+      "odds": 3.4
+    }
+  ]
+}

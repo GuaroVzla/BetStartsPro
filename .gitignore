@@ -48,6 +48,8 @@ scripts/ui-verification.png
 scripts/the-analyst-payload.json
 .royal-profile/
 .royal-storage-state.json
+.cloudbet-storage-state.json
+.cloudbet-parlay-*.png
 scripts/.royal-*
 
 # Snapshot local del dashboard generado por scripts/build-dashboard-snapshot.ts
