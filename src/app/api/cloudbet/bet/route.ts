@@ -16,7 +16,22 @@ interface BetRequest {
   stake: number;
   currency?: string;
   dryRun?: boolean;
+  marketUrl?: string;
   legs?: BetLeg[];
+}
+
+interface CloudbetBetResponse {
+  referenceId?: string;
+  price?: string;
+  eventId?: string;
+  status?: string;
+  returnAmount?: string;
+  error?: string;
+  message?: string;
+}
+
+function cleanEventId(value: string): string {
+  return value.replace(/^cloudbet:[^:]+:/, "").trim();
 }
 
 export async function POST(request: Request) {
@@ -26,12 +41,30 @@ export async function POST(request: Request) {
     const odds = Number(body.odds);
     const eventId = String(body.eventId || "");
     const selection = String(body.selection || "");
+    const marketUrl = String(body.marketUrl || "").trim();
     const currency = String(body.currency || "USDT");
     const dryRun = body.dryRun !== false;
+
+    const legs = Array.isArray(body.legs) ? body.legs : [];
+    const isParlay = legs.length > 1;
 
     if (!eventId || !selection || !Number.isFinite(stake) || stake <= 0 || !Number.isFinite(odds) || odds <= 1) {
       return NextResponse.json(
         { success: false, error: "Parámetros de apuesta inválidos (eventId, selection, stake > 0, odds > 1)." },
+        { status: 400 },
+      );
+    }
+
+    if (!isParlay && !marketUrl.includes("/")) {
+      return NextResponse.json(
+        { success: false, error: "marketUrl inválido. Formato esperado: deporte.mercado/resultado (p. ej. soccer.match_odds/home)." },
+        { status: 400 },
+      );
+    }
+
+    if (isParlay && legs.some((leg) => !leg.marketUrl || !leg.marketUrl.includes("/"))) {
+      return NextResponse.json(
+        { success: false, error: "Cada pierna del parlay requiere un marketUrl válido (deporte.mercado/resultado)." },
         { status: 400 },
       );
     }
@@ -43,7 +76,8 @@ export async function POST(request: Request) {
       return NextResponse.json({
         success: true,
         mode: "simulation",
-        referenceId: `sim-${Date.now()}`,
+        status: "SIMULATED",
+        referenceId: crypto.randomUUID(),
         stake,
         odds,
         potentialProfit,
@@ -60,27 +94,28 @@ export async function POST(request: Request) {
       );
     }
 
-    const payload =
-      Array.isArray(body.legs) && body.legs.length > 1
-        ? {
-            referenceId: `bs-${Date.now()}`,
-            stake: String(stake),
-            currency,
-            legs: body.legs.map((l) => ({
-              eventId: l.eventId.replace(/^cloudbet:[^:]+:/, ""),
-              marketUrl: l.marketUrl || "soccer.match_odds",
-              price: String(l.odds),
-              side: "BACK",
-            })),
-          }
-        : {
-            referenceId: `bs-${Date.now()}`,
-            stake: String(stake),
-            currency,
-            eventId: eventId.replace(/^cloudbet:[^:]+:/, ""),
-            price: String(odds),
+    // Cloudbet exige un referenceId en formato UUID; los timestamps no son válidos.
+    const payload = isParlay
+      ? {
+          referenceId: crypto.randomUUID(),
+          stake: String(stake),
+          currency,
+          legs: legs.map((l) => ({
+            eventId: cleanEventId(l.eventId),
+            marketUrl: l.marketUrl,
+            price: String(l.odds),
             side: "BACK",
-          };
+          })),
+        }
+      : {
+          referenceId: crypto.randomUUID(),
+          stake: String(stake),
+          currency,
+          eventId: cleanEventId(eventId),
+          marketUrl,
+          price: String(odds),
+          side: "BACK",
+        };
 
     const res = await fetch("https://sports-api.cloudbet.com/pub/v3/bets/place", {
       method: "POST",
@@ -92,22 +127,37 @@ export async function POST(request: Request) {
       signal: AbortSignal.timeout(10000),
     });
 
-    const data = (await res.json().catch(() => ({}))) as { message?: string; referenceId?: string };
-    if (!res.ok) {
+    const data = (await res.json().catch(() => ({}))) as CloudbetBetResponse;
+    const accepted = res.ok && data?.status === "ACCEPTED";
+
+    if (!accepted) {
+      const reason =
+        data?.error ||
+        data?.message ||
+        data?.status ||
+        `Cloudbet respondió HTTP ${res.status}`;
       return NextResponse.json(
-        { success: false, error: data?.message || `Cloudbet respondió HTTP ${res.status}` },
-        { status: res.status },
+        {
+          success: false,
+          mode: "live",
+          status: data?.status,
+          error: `Cloudbet rechazó la apuesta: ${reason}`,
+          raw: data,
+        },
+        { status: 200 },
       );
     }
 
+    const acceptedPrice = Number(data.price) || odds;
     return NextResponse.json({
       success: true,
       mode: "live",
-      referenceId: data?.referenceId || `cb-${Date.now()}`,
+      status: data.status,
+      referenceId: data.referenceId || crypto.randomUUID(),
       stake,
-      odds,
-      potentialProfit,
-      potentialReturn,
+      odds: acceptedPrice,
+      potentialProfit: Number((stake * (acceptedPrice - 1)).toFixed(2)),
+      potentialReturn: Number((stake * acceptedPrice).toFixed(2)),
       currency,
       raw: data,
     });

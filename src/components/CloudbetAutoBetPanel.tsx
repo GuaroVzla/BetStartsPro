@@ -1,16 +1,55 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Bot, CheckCircle2, DollarSign, Play, AlertTriangle } from "lucide-react";
 import type { CrossSourcePick } from "@/services/valueEngine";
-import type { SportsMatch } from "@/types/sports";
+import type { BookmakerQuote, OutcomeKey, SportKey, SportsMatch } from "@/types/sports";
 import { favoriteProbability } from "@/services/favoriteProbability";
-import { formatAmericanOdd, formatMatchTime, formatOdd, formatPercent, dateInVET } from "@/lib/format";
+import { formatAmericanOdd, formatMatchTime, formatOdd, formatPercent, dateInVET, isWithinMatchWindow } from "@/lib/format";
 import { namesLikelyMatch } from "@/lib/utils";
 
 interface Props {
   picks: CrossSourcePick[];
   matches?: SportsMatch[];
+}
+
+function findCloudbetQuote(match: SportsMatch): BookmakerQuote | undefined {
+  return match.odds?.bookmakers?.find(
+    (bookmaker) =>
+      bookmaker.id === "cloudbet" ||
+      bookmaker.canonicalName?.toLowerCase() === "cloudbet",
+  );
+}
+
+/** Un partido sirve para apostar si tiene cuota de Cloudbet o vino de esa fuente. */
+function isCloudbetMatch(match: SportsMatch): boolean {
+  return (
+    Boolean(match.cloudbetEventId) ||
+    match.id.startsWith("cloudbet:") ||
+    Boolean(findCloudbetQuote(match))
+  );
+}
+
+function cloudbetEventIdFor(match: SportsMatch): string {
+  return match.cloudbetEventId ?? match.id;
+}
+
+/** Mercado 1X2 que usa Cloudbet para cada deporte en la API de apuestas. */
+function cloudbetMarketFor(sport: SportKey): string {
+  switch (sport) {
+    case "basketball":
+      return "basketball.1x2";
+    case "hockey":
+      return "ice_hockey.1x2";
+    case "baseball":
+      return "baseball.moneyline";
+    default:
+      return "soccer.match_odds";
+  }
+}
+
+function cloudbetMarketUrl(marketKey: string, outcome: OutcomeKey): string {
+  return `${marketKey}/${outcome}`;
 }
 
 interface AutoBetCandidate {
@@ -21,66 +60,85 @@ interface AutoBetCandidate {
   homeShort: string;
   awayShort: string;
   selection: string;
+  outcome: OutcomeKey;
+  marketKey: string;
   bestOdds: number;
   probability: number;
   commenceTime: string;
 }
 
 export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
+  const [mounted, setMounted] = useState(false);
   const [stake, setStake] = useState<number>(10);
   const [maxMatches, setMaxMatches] = useState<number>(5);
   const [betMode, setBetMode] = useState<"single" | "parlay">("parlay");
+  const [sortBy, setSortBy] = useState<"time" | "best_day" | "positive_odds">("time");
   const [dryRun, setDryRun] = useState<boolean>(true);
   const [running, setRunning] = useState<boolean>(false);
   const [results, setResults] = useState<Record<string, { ok: boolean; msg: string }>>({});
 
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
   const candidates = useMemo<AutoBetCandidate[]>(() => {
+    if (!mounted) return [];
+    const requirePositive = sortBy === "positive_odds";
+
     const fromPicks: AutoBetCandidate[] = picks
-      .filter((p) => p.bestOdds >= 2.0)
-      .sort((a, b) => {
-        if (b.statisticalProbability !== a.statisticalProbability) {
-          return b.statisticalProbability - a.statisticalProbability;
-        }
-        return new Date(a.match.commenceTime).getTime() - new Date(b.match.commenceTime).getTime();
+      .filter(
+        (p) =>
+          isCloudbetMatch(p.match) &&
+          isWithinMatchWindow(p.match.commenceTime),
+      )
+      .map((p) => {
+        const cloudbetOdd = findCloudbetQuote(p.match)?.outcomes?.[p.outcome];
+        return {
+          id: p.id,
+          eventId: cloudbetEventIdFor(p.match),
+          homeName: p.match.home.name,
+          awayName: p.match.away.name,
+          homeShort: p.match.home.shortName,
+          awayShort: p.match.away.shortName,
+          selection: p.selection,
+          outcome: p.outcome,
+          marketKey: cloudbetMarketFor(p.match.sport),
+          bestOdds: Number(cloudbetOdd) || p.bestOdds,
+          probability: p.statisticalProbability,
+          commenceTime: p.match.commenceTime,
+        };
       })
-      .map((p) => ({
-        id: p.id,
-        eventId: p.match.id,
-        homeName: p.match.home.name,
-        awayName: p.match.away.name,
-        homeShort: p.match.home.shortName,
-        awayShort: p.match.away.shortName,
-        selection: p.selection,
-        bestOdds: p.bestOdds,
-        probability: p.statisticalProbability,
-        commenceTime: p.match.commenceTime,
-      }));
+      .filter((c) => (requirePositive ? c.bestOdds >= 2.0 : c.bestOdds > 1));
 
     const fromMatches: AutoBetCandidate[] = matches
-      .filter((m) => m.odds?.best)
+      .filter((m) => isCloudbetMatch(m) && isWithinMatchWindow(m.commenceTime) && m.odds?.best)
       .map((m) => {
         const fav = favoriteProbability(m);
         const side = fav.side === "home" ? m.home.shortName : fav.side === "away" ? m.away.shortName : "Empate";
+        const quote = findCloudbetQuote(m);
         const odd =
-          fav.side === "home"
+          quote?.outcomes?.[fav.side] ??
+          (fav.side === "home"
             ? m.odds.best.home
             : fav.side === "away"
               ? m.odds.best.away
-              : m.odds.best.draw;
+              : m.odds.best.draw);
         return {
           id: `match-${m.id}`,
-          eventId: m.id,
+          eventId: cloudbetEventIdFor(m),
           homeName: m.home.name,
           awayName: m.away.name,
           homeShort: m.home.shortName,
           awayShort: m.away.shortName,
           selection: side,
+          outcome: fav.side,
+          marketKey: cloudbetMarketFor(m.sport),
           bestOdds: Number(odd) || 0,
           probability: fav.probability,
           commenceTime: m.commenceTime,
         };
       })
-      .filter((c) => c.bestOdds >= 2.0);
+      .filter((c) => (requirePositive ? c.bestOdds >= 2.0 : c.bestOdds > 1));
 
     const deduped: AutoBetCandidate[] = [];
     for (const c of [...fromPicks, ...fromMatches]) {
@@ -101,11 +159,16 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
 
     return deduped
       .sort((a, b) => {
+        if (sortBy === "time") {
+          const timeDiff = new Date(a.commenceTime).getTime() - new Date(b.commenceTime).getTime();
+          if (timeDiff !== 0) return timeDiff;
+          return b.probability - a.probability;
+        }
         if (b.probability !== a.probability) return b.probability - a.probability;
         return new Date(a.commenceTime).getTime() - new Date(b.commenceTime).getTime();
       })
       .slice(0, maxMatches);
-  }, [picks, matches, maxMatches]);
+  }, [mounted, picks, matches, maxMatches, sortBy]);
 
   const combinedOdds = useMemo(
     () => candidates.reduce((acc, p) => acc * p.bestOdds, 1),
@@ -140,17 +203,20 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
               eventId: c.eventId,
               selection: c.selection,
               odds: c.bestOdds,
+              marketUrl: cloudbetMarketUrl(c.marketKey, c.outcome),
             })),
           }),
         });
         const data = (await res.json()) as {
           success?: boolean;
           mode?: string;
+          status?: string;
+          referenceId?: string;
           potentialProfit?: number;
           error?: string;
         };
         const msg = data?.success
-          ? `${data.mode === "simulation" ? "Parlay Simulado" : "Parlay Enviado"} • Ganancia: +$${(data.potentialProfit ?? 0).toFixed(2)}`
+          ? `${data.mode === "simulation" ? "Parlay Simulado" : "Parlay Enviado"} • Ref: ${data.referenceId?.slice(0, 8) ?? "—"} • Ganancia: +$${(data.potentialProfit ?? 0).toFixed(2)}`
           : data?.error || "Error al apostar";
         for (const c of candidates) {
           nextResults[c.id] = { ok: Boolean(data?.success), msg };
@@ -174,6 +240,7 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
             eventId: pick.eventId,
             selection: pick.selection,
             odds: pick.bestOdds,
+            marketUrl: cloudbetMarketUrl(pick.marketKey, pick.outcome),
             stake,
             currency: "USDT",
             dryRun,
@@ -182,13 +249,15 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
         const data = (await res.json()) as {
           success?: boolean;
           mode?: string;
+          status?: string;
+          referenceId?: string;
           potentialProfit?: number;
           error?: string;
         };
         nextResults[pick.id] = data?.success
           ? {
             ok: true,
-            msg: `${data.mode === "simulation" ? "Simulada" : "Enviada"} • Ganancia: +$${(data.potentialProfit ?? 0).toFixed(2)}`,
+            msg: `${data.mode === "simulation" ? "Simulada" : "Enviada"} • Ref: ${data.referenceId?.slice(0, 8) ?? "—"} • Ganancia: +$${(data.potentialProfit ?? 0).toFixed(2)}`,
           }
           : { ok: false, msg: data?.error || "Error al apostar" };
       } catch {
@@ -209,7 +278,7 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
           </div>
           <div>
             <h3 className="text-sm font-bold text-slate-100">
-              Auto-Apuestas Cloudbet (Cuota Positiva +EV)
+              Auto-Apuestas Cloudbet
             </h3>
             <p className="text-xs text-slate-400">
               {candidates.length} partido(s) •{" "}
@@ -243,6 +312,19 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
               Simples
             </button>
           </div>
+
+          <label className="flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5">
+            <span className="text-slate-400">Orden:</span>
+            <select
+              value={sortBy}
+              onChange={(e) => setSortBy(e.target.value as "time" | "best_day" | "positive_odds")}
+              className="bg-transparent font-bold text-slate-100 outline-none"
+            >
+              <option value="time" className="bg-slate-900">Por hora de inicio</option>
+              <option value="best_day" className="bg-slate-900">Mejores del día</option>
+              <option value="positive_odds" className="bg-slate-900">Cuotas positivas + Prob.</option>
+            </select>
+          </label>
 
           <label className="flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5">
             <span className="text-slate-400">Partidos:</span>
@@ -296,7 +378,7 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
 
       {candidates.length === 0 ? (
         <p className="text-xs text-slate-500 py-2">
-          No hay partidos con cuota positiva (+100 / ≥ 2.00) y valor esperado positivo en este momento.
+          No hay partidos de Cloudbet disponibles para hoy/mañana con la cuota solicitada. Prueba cambiando el orden a “Por hora de inicio” o “Mejores del día”.
         </p>
       ) : (
         <div className="overflow-x-auto">

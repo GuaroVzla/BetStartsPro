@@ -276,6 +276,8 @@ export interface MarketSummary {
 
 export interface SportsMatch {
   id: string;
+  /** Id del evento en Cloudbet, aunque el partido se fusione con otra fuente. */
+  cloudbetEventId?: string;
   sport: SportKey;
   league: LeagueInfo;
   commenceTime: string;

@@ -92,8 +92,8 @@ function distribucionMercado(match: SportsMatch, conEmpate: boolean): Distribuci
   return normalizar({ home, draw, away }, conEmpate);
 }
 
-function puntosPorPartido(form: readonly string[]): number | null {
-  if (form.length === 0) return null;
+function puntosPorPartido(form: readonly string[] | undefined | null): number | null {
+  if (!form || form.length === 0) return null;
   const recientes = form.slice(-VENTANA_FORMA);
   // Ponderación con decaimiento temporal exponencial para priorizar los partidos más recientes
   let ponderacionTotal = 0;
@@ -110,10 +110,10 @@ function puntosPorPartido(form: readonly string[]): number | null {
   return ponderacionTotal > 0 ? puntosPonderados / ponderacionTotal : null;
 }
 
-function puntosEnSede(split: VenueSplit): number | null {
-  const jugados = split.played;
+function puntosEnSede(split: VenueSplit | undefined | null): number | null {
+  const jugados = split?.played;
   if (!jugados || jugados <= 0) return null;
-  return (split.wins * 3 + split.draws) / (jugados * 3);
+  return ((split?.wins ?? 0) * 3 + (split?.draws ?? 0)) / (jugados * 3);
 }
 
 function eficiencia(stats: TeamAdvancedStats): number | null {
@@ -123,7 +123,8 @@ function eficiencia(stats: TeamAdvancedStats): number | null {
 }
 
 /** 2. Forma reciente + rendimiento por sede + métricas avanzadas (xG/xGA). */
-function fuerzaForma(match: SportsMatch, stats: TeamAdvancedStats, local: boolean): number | null {
+function fuerzaForma(match: SportsMatch, stats: TeamAdvancedStats | undefined | null, local: boolean): number | null {
+  if (!stats) return null;
   const form = puntosPorPartido(stats.form);
   const sede = puntosEnSede(local ? stats.home : stats.away);
   const eficienciaBruta = eficiencia(stats);
@@ -150,8 +151,11 @@ function fuerzaForma(match: SportsMatch, stats: TeamAdvancedStats, local: boolea
 }
 
 function distribucionForma(match: SportsMatch, conEmpate: boolean): Factor | null {
-  const casa = fuerzaForma(match, match.intel.stats.home, true);
-  const fuera = fuerzaForma(match, match.intel.stats.away, false);
+  const statsHome = match.intel?.stats?.home;
+  const statsAway = match.intel?.stats?.away;
+  if (!statsHome && !statsAway) return null;
+  const casa = fuerzaForma(match, statsHome as TeamAdvancedStats, true);
+  const fuera = fuerzaForma(match, statsAway as TeamAdvancedStats, false);
   if (casa == null && fuera == null) return null;
   const ventaja = (seguro(casa, 0.5) - seguro(fuera, 0.5)) + (conEmpate ? 0.04 : 0.02);
   return { distribucion: desdeVentaja(ventaja, conEmpate), imputado: casa == null || fuera == null };
@@ -165,13 +169,15 @@ function posicionScore(row: StandingRow, tamanoTabla: number): number | null {
 
 /** 3. Clasificación, puntos por partido, motivación y fatiga por calendario. */
 function distribucionContexto(match: SportsMatch, conEmpate: boolean): Factor | null {
-  const casa = match.intel.standings.home;
-  const fuera = match.intel.standings.away;
+  const casa = match.intel?.standings?.home;
+  const fuera = match.intel?.standings?.away;
+  if (!casa || !fuera) return null;
+  const table = match.intel?.standings?.table ?? [];
   const tamanoTabla = Math.max(
     4,
-    match.intel.standings.table.length,
-    casa.position,
-    fuera.position,
+    table.length,
+    casa.position ?? 0,
+    fuera.position ?? 0,
   );
   const posCasa = posicionScore(casa, tamanoTabla);
   const posFuera = posicionScore(fuera, tamanoTabla);
@@ -205,8 +211,8 @@ const PESO_BAJA: Record<string, number> = { high: 3, medium: 2, low: 1 };
 
 /** 4. Disponibilidad: bajas confirmadas y convocatorias (impacto ponderado). */
 function distribucionDisponibilidad(match: SportsMatch, conEmpate: boolean): Factor | null {
-  const bajasCasa = match.intel.injuries.home;
-  const bajasFuera = match.intel.injuries.away;
+  const bajasCasa = match.intel?.injuries?.home ?? [];
+  const bajasFuera = match.intel?.injuries?.away ?? [];
   if (bajasCasa.length === 0 && bajasFuera.length === 0) return null;
 
   const penalizacion = (lista: typeof bajasCasa) =>

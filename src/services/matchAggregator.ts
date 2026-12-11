@@ -1356,6 +1356,9 @@ async function buildDashboardData(): Promise<DashboardData> {
     if ((!existing.venue || existing.venue === "Sin especificar") && match.venue && match.venue !== "Sin especificar") {
       existing.venue = match.venue;
     }
+    if (!existing.cloudbetEventId && match.cloudbetEventId) {
+      existing.cloudbetEventId = match.cloudbetEventId;
+    }
     const incomingBookmakers = match.odds?.bookmakers ?? [];
     if (incomingBookmakers.length > 0) {
       const mergedBookmakers = dedupeBookmakers([

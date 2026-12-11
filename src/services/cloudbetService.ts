@@ -1,14 +1,39 @@
 import type { BookmakerQuote, SportKey, SportsMatch } from "@/types/sports";
-import { summarizeMarket, canonicalFavoriteFromSummary } from "@/lib/marketSummary";
+import { summarizeMarket } from "@/lib/marketSummary";
 import { isWithinMatchWindow, resolveMatchStatus } from "@/lib/format";
 
 const CLOUDBET_BASE = "https://sports-api.cloudbet.com/pub/v2/odds";
 
-const SPORT_MAP: Array<{ cloudbetKey: string; sport: SportKey }> = [
-  { cloudbetKey: "soccer", sport: "soccer" },
-  { cloudbetKey: "basketball", sport: "basketball" },
-  { cloudbetKey: "baseball", sport: "baseball" },
-  { cloudbetKey: "ice-hockey", sport: "hockey" },
+const SPORT_MAP: Array<{
+  cloudbetKey: string;
+  sport: SportKey;
+  marketKey: string;
+  marketCandidates: string[];
+}> = [
+  {
+    cloudbetKey: "soccer",
+    sport: "soccer",
+    marketKey: "soccer.match_odds",
+    marketCandidates: ["soccer.match_odds"],
+  },
+  {
+    cloudbetKey: "basketball",
+    sport: "basketball",
+    marketKey: "basketball.1x2",
+    marketCandidates: ["basketball.1x2", "basketball.moneyline", "basketball.match_odds", "basketball.winner"],
+  },
+  {
+    cloudbetKey: "baseball",
+    sport: "baseball",
+    marketKey: "baseball.moneyline",
+    marketCandidates: ["baseball.moneyline", "baseball.1x2", "baseball.match_odds"],
+  },
+  {
+    cloudbetKey: "ice-hockey",
+    sport: "hockey",
+    marketKey: "ice_hockey.1x2",
+    marketCandidates: ["ice_hockey.1x2", "ice_hockey.match_odds", "ice_hockey.winner"],
+  },
 ];
 
 interface CloudbetSelection {
@@ -36,19 +61,33 @@ interface CloudbetEvent {
   markets?: Record<string, CloudbetMarket>;
 }
 
+function pickMarket(event: CloudbetEvent, candidates: string[]): CloudbetMarket | null {
+  const markets = event.markets ?? {};
+  for (const key of candidates) {
+    const market = markets[key];
+    if (market) return market;
+  }
+  // Fallback: aceptar cualquier mercado cuyo nombre contenga un candidato.
+  const available = Object.keys(markets);
+  for (const candidate of candidates) {
+    const key = available.find((k) => k.includes(candidate.split(".")[1] ?? candidate));
+    if (key) return markets[key];
+  }
+  return null;
+}
+
 function extract1x2Odds(
   event: CloudbetEvent,
-  sport: SportKey,
+  candidates: string[],
 ): { home: number | null; draw: number | null; away: number | null } {
-  const markets = event.markets ?? {};
-  const marketKey =
-    sport === "soccer"
-      ? Object.keys(markets).find((k) => k.includes("1x2") || k.includes("match_odds"))
-      : Object.keys(markets).find((k) => k.includes("moneyline") || k.includes("winner"));
-  if (!marketKey) return { home: null, draw: null, away: null };
+  const market = pickMarket(event, candidates);
+  if (!market) return { home: null, draw: null, away: null };
 
-  const submarkets = Object.values(markets[marketKey]?.submarkets ?? {});
-  const selections = submarkets[0]?.selections ?? [];
+  const submarkets = market.submarkets ?? {};
+  const selections =
+    submarkets["period=ft"]?.selections ??
+    Object.values(submarkets)[0]?.selections ??
+    [];
 
   let home: number | null = null;
   let draw: number | null = null;
@@ -66,96 +105,145 @@ function extract1x2Odds(
   return { home, draw, away };
 }
 
+interface CloudbetEventListResponse {
+  competitions?: Array<{
+    key?: string;
+    name?: string;
+    events?: CloudbetEvent[];
+  }>;
+}
+
 export async function fetchCloudbetMatches(): Promise<SportsMatch[]> {
   const apiKey = process.env.CLOUDBET_API_KEY?.trim();
   if (!apiKey) return [];
 
   const now = new Date();
-  const fromIso = now.toISOString();
-  const toIso = new Date(now.getTime() + 48 * 3600_000).toISOString();
+  const from = Math.floor(now.getTime() / 1000);
+  const to = from + 48 * 3600;
   const results: SportsMatch[] = [];
 
-  for (const { cloudbetKey, sport } of SPORT_MAP) {
+  for (const { cloudbetKey, sport, marketKey, marketCandidates } of SPORT_MAP) {
     try {
-      const url = `${CLOUDBET_BASE}/sports/${cloudbetKey}/events?from=${encodeURIComponent(fromIso)}&to=${encodeURIComponent(toIso)}&limit=40`;
+      const url =
+        `${CLOUDBET_BASE}/events?sport=${encodeURIComponent(cloudbetKey)}` +
+        `&from=${from}&to=${to}&markets=${encodeURIComponent(marketKey)}`;
       const res = await fetch(url, {
-        headers: {
-          "X-API-Key": apiKey,
-          Accept: "application/json",
-        },
-        signal: AbortSignal.timeout(8000),
+        headers: { "X-API-Key": apiKey, Accept: "application/json" },
+        signal: AbortSignal.timeout(10000),
       });
       if (!res.ok) continue;
 
-      const data = (await res.json()) as { events?: CloudbetEvent[] };
-      const events = Array.isArray(data?.events) ? data.events : [];
+      const data = (await res.json()) as CloudbetEventListResponse;
+      const competitions = Array.isArray(data?.competitions) ? data.competitions : [];
 
-      for (const ev of events) {
-        const homeName = ev.home?.name?.trim();
-        const awayName = ev.away?.name?.trim();
-        const commenceTime = ev.cutoffTime;
-        if (!homeName || !awayName || !commenceTime) continue;
-        if (!isWithinMatchWindow(commenceTime, now)) continue;
+      for (const comp of competitions) {
+        const compKey = comp.key ?? `cloudbet-${cloudbetKey}`;
+        const compName = comp.name ?? cloudbetKey;
+        const events = Array.isArray(comp.events) ? comp.events : [];
 
-        const odds = extract1x2Odds(ev, sport);
-        const quotes: BookmakerQuote[] =
-          odds.home && odds.away
-            ? [
-                {
-                  id: "cloudbet",
-                  name: "Cloudbet",
-                  canonicalName: "Cloudbet",
-                  source: "api-sports",
-                  outcomes: {
-                    home: odds.home,
-                    draw: odds.draw,
-                    away: odds.away,
-                  },
-                  updatedAt: now.toISOString(),
-                },
-              ]
-            : [];
+        for (const ev of events) {
+          const homeName = ev.home?.name?.trim();
+          const awayName = ev.away?.name?.trim();
+          const commenceTime = ev.cutoffTime;
+          if (!homeName || !awayName || !commenceTime) continue;
+          if (!isWithinMatchWindow(commenceTime, now)) continue;
 
-        const marketSummary = summarizeMarket(quotes);
-        const favorite = canonicalFavoriteFromSummary(marketSummary);
+          const odds = extract1x2Odds(ev, marketCandidates);
+          // Solo publicamos partidos con cuota real 1X2; un evento sin precio
+          // no sirve para el panel de auto-apuestas.
+          if (!odds.home || !odds.away) continue;
 
-        results.push({
-          id: `cloudbet:${cloudbetKey}:${ev.id ?? `${homeName}-${awayName}`}`,
-          sport,
-          league: {
-            id: `cloudbet:${ev.competition?.key ?? cloudbetKey}`,
-            name: ev.competition?.name ?? cloudbetKey,
-            shortName: (ev.competition?.name ?? cloudbetKey).slice(0, 12),
-            country: "Internacional",
+          const quotes: BookmakerQuote[] = [
+            {
+              id: "cloudbet",
+              name: "Cloudbet",
+              canonicalName: "Cloudbet",
+              source: "api-sports",
+              outcomes: {
+                home: odds.home,
+                draw: odds.draw,
+                away: odds.away,
+              },
+              updatedAt: now.toISOString(),
+            },
+          ];
+
+          const marketSummary = summarizeMarket(quotes);
+
+          const homeId = `cb-h-${homeName.toLowerCase().replace(/\W+/g, "-")}`;
+          const awayId = `cb-a-${awayName.toLowerCase().replace(/\W+/g, "-")}`;
+          const homeShort = ev.home?.abbreviation ?? homeName.slice(0, 3).toUpperCase();
+          const awayShort = ev.away?.abbreviation ?? awayName.slice(0, 3).toUpperCase();
+          const emptySplit = { played: 0, wins: 0, draws: 0, losses: 0, scored: 0, conceded: 0 };
+          const emptyStats = (teamId: string) => ({
+            teamId,
+            form: [] as ("W" | "D" | "L")[],
+            avgScored: 0,
+            avgConceded: 0,
+            home: { ...emptySplit },
+            away: { ...emptySplit },
+            streak: "",
+          });
+          const emptyStanding = (teamId: string, teamName: string, teamShortName: string) => ({
+            position: 0,
+            teamId,
+            teamName,
+            teamShortName,
+            played: 0,
+            wins: 0,
+            draws: 0,
+            losses: 0,
+            points: 0,
+            winPercentage: 0,
+            scored: 0,
+            conceded: 0,
+            difference: 0,
+            form: [] as ("W" | "D" | "L")[],
+          });
+
+          results.push({
+            id: `cloudbet:${cloudbetKey}:${ev.id ?? `${homeName}-${awayName}`}`,
+            cloudbetEventId: ev.id != null ? String(ev.id) : undefined,
             sport,
-            apiSportsId: 0,
-            season: String(now.getUTCFullYear()),
-          },
-          commenceTime,
-          status: resolveMatchStatus({ commenceTime, status: "scheduled" }, now),
-          home: {
-            id: `cb-h-${homeName.toLowerCase().replace(/\W+/g, "-")}`,
-            name: homeName,
-            shortName: ev.home?.abbreviation ?? homeName.slice(0, 3).toUpperCase(),
-            color: "#0ea5e9",
-            secondaryColor: "#bae6fd",
-          },
-          away: {
-            id: `cb-a-${awayName.toLowerCase().replace(/\W+/g, "-")}`,
-            name: awayName,
-            shortName: ev.away?.abbreviation ?? awayName.slice(0, 3).toUpperCase(),
-            color: "#f59e0b",
-            secondaryColor: "#fde68a",
-          },
-          venue: "",
-          odds: marketSummary,
-          intel: {
-            stats: { home: {} as never, away: {} as never },
-            injuries: { home: [], away: [] },
-            standings: { home: {} as never, away: {} as never, table: [] },
-          },
-          sourceTags: ["therundown"],
-        });
+            league: {
+              id: `cloudbet:${compKey}`,
+              name: compName,
+              shortName: compName.slice(0, 12),
+              country: "Internacional",
+              sport,
+              apiSportsId: 0,
+              season: String(now.getUTCFullYear()),
+            },
+            commenceTime,
+            status: resolveMatchStatus({ commenceTime, status: "scheduled" }, now),
+            home: {
+              id: homeId,
+              name: homeName,
+              shortName: homeShort,
+              color: "#0ea5e9",
+              secondaryColor: "#bae6fd",
+            },
+            away: {
+              id: awayId,
+              name: awayName,
+              shortName: awayShort,
+              color: "#f59e0b",
+              secondaryColor: "#fde68a",
+            },
+            venue: "",
+            odds: marketSummary,
+            intel: {
+              stats: { home: emptyStats(homeId), away: emptyStats(awayId) },
+              injuries: { home: [], away: [] },
+              standings: {
+                home: emptyStanding(homeId, homeName, homeShort),
+                away: emptyStanding(awayId, awayName, awayShort),
+                table: [],
+              },
+            },
+            sourceTags: ["therundown"],
+          });
+        }
       }
     } catch {
       // Continúa con el siguiente deporte si uno falla

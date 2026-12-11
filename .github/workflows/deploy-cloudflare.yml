@@ -52,6 +52,7 @@ jobs:
           THERUNDOWN_API_KEY: ${{ secrets.THERUNDOWN_API_KEY }}
           THESPORTSDB_KEY: ${{ secrets.THESPORTSDB_KEY }}
           SITE_URL: ${{ secrets.SITE_URL }}
+          CLOUDBET_API_KEY: ${{ secrets.CLOUDBET_API_KEY }}
         run: |
           node -e '
           const fs = require("fs");
@@ -63,6 +64,7 @@ jobs:
             "THERUNDOWN_API_KEY",
             "THESPORTSDB_KEY",
             "SITE_URL",
+            "CLOUDBET_API_KEY",
           ];
           const secrets = {};
           for (const name of names) {
