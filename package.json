@@ -28,6 +28,8 @@
     "refresh:all": "node scripts/ingest-payload.mjs --dry-run && node scripts/ingest-apuestas-royal.mjs --dry-run",
     "backtest": "node --experimental-strip-types scripts/backtest.ts",
     "artifact:build": "node --experimental-strip-types scripts/build-model-artifact.ts",
+    "snapshot:build": "tsx --env-file=.env.local scripts/build-dashboard-snapshot.ts --out .snapshot",
+    "snapshot:publish": "tsx --env-file=.env.local scripts/build-dashboard-snapshot.ts --publish",
     "dev:vinext": "vite dev --port 3001",
     "build:vinext": "vite build",
     "postbuild:vinext": "next typegen",
@@ -55,6 +57,7 @@
     "playwright": "^1.65.1",
     "postcss": "8.5.33",
     "tailwindcss": "3.4.19",
+    "tsx": "^4.23.15",
     "typescript": "^5.8.3",
     "vite": "8.3.8"
   },

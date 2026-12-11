@@ -1,9 +1,7 @@
-import { Dashboard } from "@/components/Dashboard";
-import { getDashboardData } from "@/services/matchAggregator";
+import { DashboardLoader } from "@/components/DashboardLoader";
 
-export const dynamic = "force-dynamic";
-
-export default async function HomePage() {
-  const data = await getDashboardData();
-  return <Dashboard initialData={data} renderedAt={new Date().toISOString()} />;
+// Página estática: el tablero se hidrata en el navegador desde /api/matches.
+// En el plan Free del Worker no hay CPU para hacer SSR del tablero completo.
+export default function HomePage() {
+  return <DashboardLoader />;
 }

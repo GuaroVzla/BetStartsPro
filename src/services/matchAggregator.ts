@@ -44,6 +44,12 @@ import { enrichWithSoccerStats } from "@/services/soccerStatsService";
 import { enrichWithFootballData } from "@/services/footballDataService";
 import { fetchTheRundownMatches } from "@/services/theRundownService";
 import { fetchCloudbetMatches } from "@/services/cloudbetService";
+import {
+  DASHBOARD_SNAPSHOT_KEY,
+  getDashboardKv,
+  readDashboardKvRaw,
+  writeDashboardKvRaw,
+} from "@/services/dashboardKv";
 import { buildRankedFavorites } from "@/services/favoriteRankingService";
 import {
   failedSourceResult,
@@ -897,8 +903,10 @@ const DASHBOARD_CACHE_MS = 60_000;
  * Snapshot compartido en KV. El cache en memoria solo vive dentro de un isolate:
  * con varios isolates (o tras un despliegue) cada uno repetía el fanout completo
  * y terminaba en error 1102. KV guarda el último snapshot bueno para todos.
+ *
+ * En producción este snapshot lo escribe CI (ver
+ * scripts/build-dashboard-snapshot.ts) y el Worker no construye nada.
  */
-const DASHBOARD_KV_KEY = "dashboard:snapshot:v1";
 const DASHBOARD_KV_FRESH_MS = 5 * 60_000;
 const DASHBOARD_KV_EXPIRATION_SECONDS = 60 * 60;
 const DASHBOARD_KV_MAX_STALE_MS = 24 * 60 * 60_000;
@@ -908,39 +916,12 @@ let dashboardCache: { value: DashboardData; expiresAt: number } | null = null;
 let dashboardInFlight: Promise<DashboardData> | null = null;
 let lastDashboardBuildAt = 0;
 
-interface DashboardKv {
-  get(key: string): Promise<string | null>;
-  put(
-    key: string,
-    value: string,
-    options?: { expirationTtl?: number },
-  ): Promise<void>;
-}
-
-/**
- * Obtiene el binding KV del Worker sin romper `next dev` (donde
- * `cloudflare:workers` no existe). En Workers devuelve el namespace cache.
- */
-async function getDashboardKv(): Promise<DashboardKv | null> {
-  try {
-    // Nombre en variable + @vite-ignore: el módulo nativo solo existe en workerd.
-    const moduleName = "cloudflare:workers";
-    const mod = (await import(/* webpackIgnore: true */ /* @vite-ignore */ moduleName)) as {
-      env?: { VINEXT_KV_CACHE?: DashboardKv };
-    };
-    return mod?.env?.VINEXT_KV_CACHE ?? null;
-  } catch {
-    return null;
-  }
-}
-
 async function readDashboardSnapshot(
-  kv: DashboardKv,
   maxAgeMs: number,
 ): Promise<DashboardData | null> {
+  const raw = await readDashboardKvRaw(DASHBOARD_SNAPSHOT_KEY);
+  if (!raw) return null;
   try {
-    const raw = await kv.get(DASHBOARD_KV_KEY);
-    if (!raw) return null;
     const parsed = JSON.parse(raw) as { savedAt?: number; data?: DashboardData };
     if (!parsed?.data || !Number.isFinite(parsed.savedAt)) return null;
     if (Date.now() - Number(parsed.savedAt) > maxAgeMs) return null;
@@ -950,19 +931,13 @@ async function readDashboardSnapshot(
   }
 }
 
-async function writeDashboardSnapshot(
-  kv: DashboardKv,
-  value: DashboardData,
-): Promise<void> {
-  try {
-    await kv.put(
-      DASHBOARD_KV_KEY,
-      JSON.stringify({ savedAt: Date.now(), data: value }),
-      { expirationTtl: DASHBOARD_KV_EXPIRATION_SECONDS },
-    );
-  } catch {
-    // Si KV falla, el cache en memoria sigue funcionando.
-  }
+async function writeDashboardSnapshot(value: DashboardData): Promise<void> {
+  // Si KV falla, el cache en memoria sigue funcionando.
+  await writeDashboardKvRaw(
+    DASHBOARD_SNAPSHOT_KEY,
+    JSON.stringify({ savedAt: Date.now(), data: value }),
+    DASHBOARD_KV_EXPIRATION_SECONDS,
+  );
 }
 
 /**
@@ -1045,7 +1020,7 @@ export async function getDashboardData(
   const kv = await getDashboardKv();
 
   if (!forceRefresh && kv) {
-    const shared = await readDashboardSnapshot(kv, DASHBOARD_KV_FRESH_MS);
+    const shared = await readDashboardSnapshot(DASHBOARD_KV_FRESH_MS);
     if (shared) {
       dashboardCache = { value: shared, expiresAt: now + DASHBOARD_CACHE_MS };
       return shared;
@@ -1055,7 +1030,7 @@ export async function getDashboardData(
   // Refrescos seguidos: reutilizar el último snapshot bueno en vez de reconstruir.
   if (forceRefresh) {
     if (kv) {
-      const recent = await readDashboardSnapshot(kv, FORCE_REFRESH_COOLDOWN_MS);
+      const recent = await readDashboardSnapshot(FORCE_REFRESH_COOLDOWN_MS);
       if (recent) {
         dashboardCache = { value: recent, expiresAt: now + DASHBOARD_CACHE_MS };
         return recent;
@@ -1075,13 +1050,13 @@ export async function getDashboardData(
         value,
         expiresAt: lastDashboardBuildAt + DASHBOARD_CACHE_MS,
       };
-      if (kv) await writeDashboardSnapshot(kv, value);
+      if (kv) await writeDashboardSnapshot(value);
       return value;
     })
     .catch(async (error) => {
       // Ante un fallo de fuentes, servir el último snapshot disponible.
       if (kv) {
-        const shared = await readDashboardSnapshot(kv, DASHBOARD_KV_MAX_STALE_MS);
+        const shared = await readDashboardSnapshot(DASHBOARD_KV_MAX_STALE_MS);
         if (shared) return shared;
       }
       if (dashboardCache) return dashboardCache.value;

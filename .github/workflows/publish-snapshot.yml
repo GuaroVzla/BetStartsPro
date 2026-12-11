@@ -1,0 +1,45 @@
+name: Publicar snapshot del dashboard
+
+# El Worker (plan Free) no puede construir el dashboard: este job lo hace en
+# Node y deja el JSON ya serializado en el KV que lee /api/matches.
+# Se ejecuta cada hora; baja la frecuencia si necesitas cuidar minutos de Actions.
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: publish-snapshot
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      ALLSPORTSAPI_KEY: ${{ secrets.ALLSPORTSAPI_KEY }}
+      APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
+      FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+      SPORTMONKS_KEY: ${{ secrets.SPORTMONKS_KEY }}
+      THERUNDOWN_API_KEY: ${{ secrets.THERUNDOWN_API_KEY }}
+      THESPORTSDB_KEY: ${{ secrets.THESPORTSDB_KEY || '123' }}
+      CLOUDBET_API_KEY: ${{ secrets.CLOUDBET_API_KEY }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Construir y publicar snapshot
+        run: npx tsx scripts/build-dashboard-snapshot.ts --publish

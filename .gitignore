@@ -50,6 +50,9 @@ scripts/the-analyst-payload.json
 .royal-storage-state.json
 scripts/.royal-*
 
+# Snapshot local del dashboard generado por scripts/build-dashboard-snapshot.ts
+.snapshot/
+
 # ETL runtime artifacts
 data/raw/
 data/curated/

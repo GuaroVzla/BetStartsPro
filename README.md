@@ -203,6 +203,19 @@ npm run deploy:vinext
 
 El deploy usa el Worker `betstatspro` y publica el subdominio gratuito `*.workers.dev` asignado a la cuenta de Cloudflare. Para usar un dominio propio, el dominio debe estar agregado y verificado en la cuenta.
 
+### Dashboard en el plan Free (snapshot en KV)
+
+El plan Free de Workers da ~10 ms de CPU por petición: construir el dashboard dentro del Worker (fanout de fuentes, cruces y SSR de cientos de partidos) provoca el **error 1102**. Por eso:
+
+- `/` es una página estática que pinta el tablero en el navegador.
+- `/api/matches` solo devuelve el JSON ya serializado desde KV (`dashboard:api:v2:<deporte>`).
+- El snapshot lo construye **GitHub Actions** en Node y lo publica en KV: `.github/workflows/publish-snapshot.yml` (cada hora o manual). También en local:
+  ```bash
+  npm run snapshot:build     # genera .snapshot/*.json
+  npm run snapshot:publish   # publica en KV (requiere CLOUDFLARE_API_TOKEN y CLOUDFLARE_ACCOUNT_ID)
+  ```
+- Si el KV está vacío, el API responde un dashboard vacío inmediato en vez de intentar construirlo. El secret `CLOUDBET_API_KEY` debe existir en GitHub para que el snapshot incluya los partidos de Cloudbet.
+
 > Los stores combinan memoria con semillas importadas desde `scripts/*-quotes.json`
 > y `scripts/the-analyst-seed.json`. Así, aunque cada isolate de Workers arranque
 > vacío, la web muestra las últimas cuotas e insights confirmados por el workflow
