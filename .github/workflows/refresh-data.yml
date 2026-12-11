@@ -38,7 +38,7 @@ jobs:
 
       - name: Capturar partidos de Flashscore (hoy y mañana VET)
         continue-on-error: true
-        run: node scripts/flashscore-scrape.mjs
+        run: node scripts/flashscore-scrape.mjs --details 40
 
       - name: Capturar Apuestas Royal con sesión exportada
         if: env.ROYAL_STORAGE_STATE != ''

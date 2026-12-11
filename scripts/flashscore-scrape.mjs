@@ -112,7 +112,7 @@ async function fetchMobileDay(day) {
   const url = `${MOBILE_BASE}/?d=${day}`;
   const response = await fetch(url, {
     headers: { "User-Agent": MOBILE_UA, "Accept-Language": "es-VE,es;q=0.9" },
-    signal: AbortSignal.timeout(12000),
+    signal: AbortSignal.timeout(20000),
   });
   if (!response.ok) throw new Error(`HTTP ${response.status} en ${url}`);
   const html = await response.text();
@@ -319,12 +319,21 @@ async function captureDesktopDay(browser, day) {
 // ---------------------------------------------------------------------------
 async function fetchDetailHtml(mid, day, tab) {
   const url = `${MOBILE_BASE}/partido/${mid}/?d=${day}&t=${tab}`;
-  const response = await fetch(url, {
-    headers: { "User-Agent": MOBILE_UA, "Accept-Language": "es-VE,es;q=0.9" },
-    signal: AbortSignal.timeout(9000),
-  });
-  if (!response.ok) throw new Error(`HTTP ${response.status} en ${url}`);
-  return response.text();
+  let lastError;
+  // El móvil a veces tarda más de 9 s: dos intentos de 15 s antes de descartar.
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    try {
+      const response = await fetch(url, {
+        headers: { "User-Agent": MOBILE_UA, "Accept-Language": "es-VE,es;q=0.9" },
+        signal: AbortSignal.timeout(15000),
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status} en ${url}`);
+      return await response.text();
+    } catch (error) {
+      lastError = error;
+    }
+  }
+  throw lastError;
 }
 
 function tableRows(html, className) {
@@ -338,15 +347,36 @@ function tableRows(html, className) {
   );
 }
 
+/**
+ * Lee la tabla de clasificación completa: además de la posición, conserva el
+ * récord del equipo (PJ, G, E, P, goles a favor/contra y puntos). Antes solo se
+ * guardaba la posición y el resto se descartaba.
+ */
 function parseStandings(html, home, away) {
   const positions = new Map();
+  const records = new Map();
   for (const cells of tableRows(html, "standings")) {
     const match = cells[0]?.match(/^(\d+)\.$/);
-    if (match && cells[1]) positions.set(normalizeName(cells[1]), Number(match[1]));
+    if (!match || !cells[1]) continue;
+    const team = normalizeName(cells[1]);
+    positions.set(team, Number(match[1]));
+    const goals = (cells[6] ?? "").split(":");
+    const record = {
+      jugados: Number(cells[2]) || 0,
+      ganados: Number(cells[3]) || 0,
+      empates: Number(cells[4]) || 0,
+      perdidos: Number(cells[5]) || 0,
+      goles_favor: Number(goals[0]) || 0,
+      goles_contra: Number(goals[1]) || 0,
+      puntos: Number(cells[7]) || 0,
+    };
+    if (record.jugados > 0) records.set(team, record);
   }
   return {
     posicion_local: positions.get(normalizeName(home)) ?? null,
     posicion_visitante: positions.get(normalizeName(away)) ?? null,
+    tabla_local: records.get(normalizeName(home)) ?? null,
+    tabla_visitante: records.get(normalizeName(away)) ?? null,
   };
 }
 
@@ -364,6 +394,8 @@ function parseH2H(html, home, away) {
   const result = {
     racha_local_ultimos_5: null,
     racha_visitante_ultimos_5: null,
+    goles_local_ultimos_5: null,
+    goles_visitante_ultimos_5: null,
     h2h_resumen: null,
   };
   const sectionStart = html.indexOf('id="detail-tab-content"');
@@ -393,14 +425,33 @@ function parseH2H(html, home, away) {
     }
     if (/^últimos partidos:/i.test(title)) {
       const team = title.replace(/^últimos partidos:\s*/i, "").trim();
-      const form = matches
+      const recent = matches.slice(0, 5);
+      const form = recent
         .map((match) => resultFor(team, match.home, match.away, match.homeGoals, match.awayGoals))
-        .filter(Boolean)
-        .slice(0, 5);
-      if (/^últimos partidos:/i.test(title) && normalizeName(team) === normalizeName(home)) {
+        .filter(Boolean);
+      // Goles reales a favor/contra en esos mismos partidos: es la única
+      // estadística de anotación que expone la página móvil sin cuenta.
+      let favor = 0;
+      let contra = 0;
+      let counted = 0;
+      for (const match of recent) {
+        if (normalizeName(team) === normalizeName(match.home)) {
+          favor += match.homeGoals;
+          contra += match.awayGoals;
+          counted += 1;
+        } else if (normalizeName(team) === normalizeName(match.away)) {
+          favor += match.awayGoals;
+          contra += match.homeGoals;
+          counted += 1;
+        }
+      }
+      const goals = counted > 0 ? { favor, contra, partidos: counted } : null;
+      if (normalizeName(team) === normalizeName(home)) {
         if (form.length) result.racha_local_ultimos_5 = form;
-      } else if (normalizeName(team) === normalizeName(away) && form.length) {
-        result.racha_visitante_ultimos_5 = form;
+        if (goals) result.goles_local_ultimos_5 = goals;
+      } else if (normalizeName(team) === normalizeName(away)) {
+        if (form.length) result.racha_visitante_ultimos_5 = form;
+        if (goals) result.goles_visitante_ultimos_5 = goals;
       }
     } else if (/enfrentamientos/i.test(title) && matches.length) {
       result.h2h_resumen =
@@ -513,8 +564,12 @@ for (const day of days) {
         estadisticas_complementarias: {
           posicion_local: row.posicion_local ?? null,
           posicion_visitante: row.posicion_visitante ?? null,
+          tabla_local: row.tabla_local ?? null,
+          tabla_visitante: row.tabla_visitante ?? null,
           racha_local_ultimos_5: row.racha_local_ultimos_5 ?? null,
           racha_visitante_ultimos_5: row.racha_visitante_ultimos_5 ?? null,
+          goles_local_ultimos_5: row.goles_local_ultimos_5 ?? null,
+          goles_visitante_ultimos_5: row.goles_visitante_ultimos_5 ?? null,
           h2h_resumen: row.h2h_resumen ?? null,
         },
         mid: row.mid ?? null,

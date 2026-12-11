@@ -5,8 +5,10 @@ import {
   clearMatches,
   listMatches,
   upsertMatches,
+  type FlashscoreGoalSplit,
   type FlashscoreMatch,
   type FlashscorePayload,
+  type FlashscoreTableRecord,
 } from "@/services/flashscoreIngestStore";
 
 export const runtime = "nodejs";
@@ -40,6 +42,38 @@ function optionalForm(value: unknown): Array<"V" | "E" | "D"> | null {
   return cleaned.length > 0 ? cleaned : null;
 }
 
+function optionalCount(value: unknown): number {
+  return typeof value === "number" && Number.isFinite(value) && value >= 0
+    ? Math.round(value)
+    : 0;
+}
+
+/** Récord de la tabla de clasificación; se descarta si no hay partidos jugados. */
+function optionalTableRecord(value: unknown): FlashscoreTableRecord | null {
+  if (!isRecord(value)) return null;
+  const record = {
+    jugados: optionalCount(value.jugados),
+    ganados: optionalCount(value.ganados),
+    empates: optionalCount(value.empates),
+    perdidos: optionalCount(value.perdidos),
+    goles_favor: optionalCount(value.goles_favor),
+    goles_contra: optionalCount(value.goles_contra),
+    puntos: optionalCount(value.puntos),
+  };
+  return record.jugados > 0 ? record : null;
+}
+
+/** Goles a favor/contra de los últimos partidos; se descarta sin muestra. */
+function optionalGoalSplit(value: unknown): FlashscoreGoalSplit | null {
+  if (!isRecord(value)) return null;
+  const split = {
+    favor: optionalCount(value.favor),
+    contra: optionalCount(value.contra),
+    partidos: optionalCount(value.partidos),
+  };
+  return split.partidos > 0 ? split : null;
+}
+
 function validateMatch(value: unknown, index: number): { match?: FlashscoreMatch; error?: string } {
   if (!isRecord(value)) return { error: `partidos[${index}] no es un objeto` };
 
@@ -70,8 +104,12 @@ function validateMatch(value: unknown, index: number): { match?: FlashscoreMatch
       estadisticas_complementarias: {
         posicion_local: optionalInt(rawStats.posicion_local),
         posicion_visitante: optionalInt(rawStats.posicion_visitante),
+        tabla_local: optionalTableRecord(rawStats.tabla_local),
+        tabla_visitante: optionalTableRecord(rawStats.tabla_visitante),
         racha_local_ultimos_5: optionalForm(rawStats.racha_local_ultimos_5),
         racha_visitante_ultimos_5: optionalForm(rawStats.racha_visitante_ultimos_5),
+        goles_local_ultimos_5: optionalGoalSplit(rawStats.goles_local_ultimos_5),
+        goles_visitante_ultimos_5: optionalGoalSplit(rawStats.goles_visitante_ultimos_5),
         h2h_resumen: optionalString(rawStats.h2h_resumen),
       },
     },

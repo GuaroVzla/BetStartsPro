@@ -1,9 +1,10 @@
 import { dateInVET, isWithinMatchWindow, normalizeCommenceTime } from "@/lib/format";
 import { canonicalFavoriteFromSummary, summarizeMarket } from "@/lib/marketSummary";
 import { normalizeName } from "@/lib/utils";
-import type { StoredRecord } from "@/services/flashscoreIngestStore";
+import type { StoredRecord, FlashscoreGoalSplit, FlashscoreTableRecord } from "@/services/flashscoreIngestStore";
 import type {
   BookmakerQuote,
+  DataProvenance,
   FormResult,
   LeagueInfo,
   MatchIntel,
@@ -69,7 +70,28 @@ function buildStanding(
   teamId: string,
   position: number | null,
   form: FormResult[],
+  table?: FlashscoreTableRecord | null,
 ): StandingRow {
+  // La tabla de clasificación móvil trae el récord completo (PJ, G, E, P,
+  // goles y puntos); antes solo se aprovechaba la posición.
+  if (table && table.jugados > 0) {
+    return {
+      teamId,
+      teamName: name,
+      teamShortName: name,
+      position: position ?? 0,
+      played: table.jugados,
+      wins: table.ganados,
+      draws: table.empates,
+      losses: table.perdidos,
+      points: table.puntos,
+      winPercentage: table.puntos / (table.jugados * 3),
+      scored: table.goles_favor,
+      conceded: table.goles_contra,
+      difference: table.goles_favor - table.goles_contra,
+      form,
+    };
+  }
   const hasTable = position !== null && position > 0;
   return {
     teamId,
@@ -89,15 +111,36 @@ function buildStanding(
   };
 }
 
-function buildStats(teamId: string, form: FormResult[]): TeamAdvancedStats {
+function buildStats(
+  teamId: string,
+  form: FormResult[],
+  table?: FlashscoreTableRecord | null,
+  goals?: FlashscoreGoalSplit | null,
+): TeamAdvancedStats {
+  let avgScored = 0;
+  let avgConceded = 0;
+  let provenance: DataProvenance = "none";
+
+  if (goals && goals.partidos > 0) {
+    // Marcadores reales de los últimos partidos: señal más fina que la tabla.
+    avgScored = goals.favor / goals.partidos;
+    avgConceded = goals.contra / goals.partidos;
+    provenance = "editorial";
+  } else if (table && table.jugados > 0) {
+    avgScored = table.goles_favor / table.jugados;
+    avgConceded = table.goles_contra / table.jugados;
+    provenance = "table-derived";
+  }
+
   return {
     teamId,
     form,
-    avgScored: 0,
-    avgConceded: 0,
+    avgScored,
+    avgConceded,
     home: { played: 0, wins: 0, draws: 0, losses: 0, scored: 0, conceded: 0 },
     away: { played: 0, wins: 0, draws: 0, losses: 0, scored: 0, conceded: 0 },
     streak: "Sin datos",
+    provenance,
   };
 }
 
@@ -205,13 +248,13 @@ function toSportsMatch(record: StoredRecord, now: Date = new Date()): SportsMatc
 
   const intel: MatchIntel = {
     standings: {
-      home: buildStanding(home.name, home.id, stats.posicion_local, homeForm),
-      away: buildStanding(away.name, away.id, stats.posicion_visitante, awayForm),
+      home: buildStanding(home.name, home.id, stats.posicion_local, homeForm, stats.tabla_local),
+      away: buildStanding(away.name, away.id, stats.posicion_visitante, awayForm, stats.tabla_visitante),
       table: [],
     },
     stats: {
-      home: buildStats(home.id, homeForm),
-      away: buildStats(away.id, awayForm),
+      home: buildStats(home.id, homeForm, stats.tabla_local, stats.goles_local_ultimos_5),
+      away: buildStats(away.id, awayForm, stats.tabla_visitante, stats.goles_visitante_ultimos_5),
     },
     injuries: { home: [], away: [] },
     note: stats.h2h_resumen ?? undefined,

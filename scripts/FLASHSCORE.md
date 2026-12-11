@@ -32,7 +32,13 @@ calculan con `Intl.DateTimeFormat(..., timeZone: "America/Caracas")`, nunca con
    (`XA/XB/XC` = apertura). El `-4` del path confirma el offset VET.
 4. **Detalle móvil** `/partido/{mid}/?t=clasificacion` y
    `?t=enfrentamiento-directo`: tablas `.standings` y `.h2h` para posiciones,
-   rachas (V/E/D) y resumen H2H.
+   récord completo (PJ, G, E, P, goles y puntos), rachas (V/E/D), goles a
+   favor/contra de los últimos partidos y resumen H2H.
+
+El adaptador (`src/services/flashscoreAdapter.ts`) convierte ese récord en
+`intel.standings` y `intel.stats` (promedios de goles anotados/recibidos), así
+que el motor probabilístico ya no ve a Flashscore como un partido sin
+estadísticas.
 
 ## Comandos
 
@@ -97,11 +103,15 @@ push resultante dispara el deploy para que el Worker incluya los partidos nuevos
       "equipo_visitante": "Borussia Dortmund",
       "cuotas_1x2": { "local_1": 2.1, "empate_x": 3.7, "visitante_2": 3.4 },
       "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "h2h_resumen": null
+        "posicion_local": 1,
+        "posicion_visitante": 7,
+        "tabla_local": { "jugados": 12, "ganados": 8, "empates": 3, "perdidos": 1, "goles_favor": 19, "goles_contra": 9, "puntos": 27 },
+        "tabla_visitante": { "jugados": 12, "ganados": 5, "empates": 3, "perdidos": 4, "goles_favor": 29, "goles_contra": 21, "puntos": 18 },
+        "racha_local_ultimos_5": ["V", "V", "D", "D", "E"],
+        "racha_visitante_ultimos_5": ["V", "V", "V", "V", "D"],
+        "goles_local_ultimos_5": { "favor": 7, "contra": 9, "partidos": 5 },
+        "goles_visitante_ultimos_5": { "favor": 13, "contra": 7, "partidos": 5 },
+        "h2h_resumen": "Últimos 3 H2H: ..."
       }
     }
   ]
