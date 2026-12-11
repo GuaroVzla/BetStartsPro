@@ -1,0 +1,392 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import { Bot, CheckCircle2, DollarSign, Play, AlertTriangle } from "lucide-react";
+import type { CrossSourcePick } from "@/services/valueEngine";
+import type { SportsMatch } from "@/types/sports";
+import { favoriteProbability } from "@/services/favoriteProbability";
+import { formatAmericanOdd, formatMatchTime, formatOdd, formatPercent, dateInVET } from "@/lib/format";
+import { namesLikelyMatch } from "@/lib/utils";
+
+interface Props {
+  picks: CrossSourcePick[];
+  matches?: SportsMatch[];
+}
+
+interface AutoBetCandidate {
+  id: string;
+  eventId: string;
+  homeName: string;
+  awayName: string;
+  homeShort: string;
+  awayShort: string;
+  selection: string;
+  bestOdds: number;
+  probability: number;
+  commenceTime: string;
+}
+
+export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
+  const [stake, setStake] = useState<number>(10);
+  const [maxMatches, setMaxMatches] = useState<number>(5);
+  const [betMode, setBetMode] = useState<"single" | "parlay">("parlay");
+  const [dryRun, setDryRun] = useState<boolean>(true);
+  const [running, setRunning] = useState<boolean>(false);
+  const [results, setResults] = useState<Record<string, { ok: boolean; msg: string }>>({});
+
+  const candidates = useMemo<AutoBetCandidate[]>(() => {
+    const fromPicks: AutoBetCandidate[] = picks
+      .filter((p) => p.bestOdds >= 2.0)
+      .sort((a, b) => {
+        if (b.statisticalProbability !== a.statisticalProbability) {
+          return b.statisticalProbability - a.statisticalProbability;
+        }
+        return new Date(a.match.commenceTime).getTime() - new Date(b.match.commenceTime).getTime();
+      })
+      .map((p) => ({
+        id: p.id,
+        eventId: p.match.id,
+        homeName: p.match.home.name,
+        awayName: p.match.away.name,
+        homeShort: p.match.home.shortName,
+        awayShort: p.match.away.shortName,
+        selection: p.selection,
+        bestOdds: p.bestOdds,
+        probability: p.statisticalProbability,
+        commenceTime: p.match.commenceTime,
+      }));
+
+    const fromMatches: AutoBetCandidate[] = matches
+      .filter((m) => m.odds?.best)
+      .map((m) => {
+        const fav = favoriteProbability(m);
+        const side = fav.side === "home" ? m.home.shortName : fav.side === "away" ? m.away.shortName : "Empate";
+        const odd =
+          fav.side === "home"
+            ? m.odds.best.home
+            : fav.side === "away"
+              ? m.odds.best.away
+              : m.odds.best.draw;
+        return {
+          id: `match-${m.id}`,
+          eventId: m.id,
+          homeName: m.home.name,
+          awayName: m.away.name,
+          homeShort: m.home.shortName,
+          awayShort: m.away.shortName,
+          selection: side,
+          bestOdds: Number(odd) || 0,
+          probability: fav.probability,
+          commenceTime: m.commenceTime,
+        };
+      })
+      .filter((c) => c.bestOdds >= 2.0);
+
+    const deduped: AutoBetCandidate[] = [];
+    for (const c of [...fromPicks, ...fromMatches]) {
+      const cDay = dateInVET(c.commenceTime);
+      const idx = deduped.findIndex(
+        (d) =>
+          d.eventId === c.eventId ||
+          (dateInVET(d.commenceTime) === cDay &&
+            namesLikelyMatch(d.homeName, c.homeName) &&
+            namesLikelyMatch(d.awayName, c.awayName)),
+      );
+      if (idx === -1) {
+        deduped.push(c);
+      } else if (c.probability > deduped[idx].probability) {
+        deduped[idx] = c;
+      }
+    }
+
+    return deduped
+      .sort((a, b) => {
+        if (b.probability !== a.probability) return b.probability - a.probability;
+        return new Date(a.commenceTime).getTime() - new Date(b.commenceTime).getTime();
+      })
+      .slice(0, maxMatches);
+  }, [picks, matches, maxMatches]);
+
+  const combinedOdds = useMemo(
+    () => candidates.reduce((acc, p) => acc * p.bestOdds, 1),
+    [candidates],
+  );
+  const totalStake = betMode === "parlay" ? (candidates.length > 0 ? stake : 0) : candidates.length * stake;
+  const totalProfit =
+    betMode === "parlay"
+      ? candidates.length > 0
+        ? stake * (combinedOdds - 1)
+        : 0
+      : candidates.reduce((sum, p) => sum + stake * (p.bestOdds - 1), 0);
+
+  const handleExecuteAll = async () => {
+    if (candidates.length === 0 || stake <= 0) return;
+    setRunning(true);
+    const nextResults: Record<string, { ok: boolean; msg: string }> = {};
+
+    if (betMode === "parlay") {
+      try {
+        const res = await fetch("/api/cloudbet/bet", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            eventId: candidates.map((c) => c.eventId).join("|"),
+            selection: `PARLAY (${candidates.map((c) => c.selection).join(" + ")})`,
+            odds: Number(combinedOdds.toFixed(2)),
+            stake,
+            currency: "USDT",
+            dryRun,
+            legs: candidates.map((c) => ({
+              eventId: c.eventId,
+              selection: c.selection,
+              odds: c.bestOdds,
+            })),
+          }),
+        });
+        const data = (await res.json()) as {
+          success?: boolean;
+          mode?: string;
+          potentialProfit?: number;
+          error?: string;
+        };
+        const msg = data?.success
+          ? `${data.mode === "simulation" ? "Parlay Simulado" : "Parlay Enviado"} • Ganancia: +$${(data.potentialProfit ?? 0).toFixed(2)}`
+          : data?.error || "Error al apostar";
+        for (const c of candidates) {
+          nextResults[c.id] = { ok: Boolean(data?.success), msg };
+        }
+      } catch {
+        for (const c of candidates) {
+          nextResults[c.id] = { ok: false, msg: "Error de red" };
+        }
+      }
+      setResults(nextResults);
+      setRunning(false);
+      return;
+    }
+
+    for (const pick of candidates) {
+      try {
+        const res = await fetch("/api/cloudbet/bet", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            eventId: pick.eventId,
+            selection: pick.selection,
+            odds: pick.bestOdds,
+            stake,
+            currency: "USDT",
+            dryRun,
+          }),
+        });
+        const data = (await res.json()) as {
+          success?: boolean;
+          mode?: string;
+          potentialProfit?: number;
+          error?: string;
+        };
+        nextResults[pick.id] = data?.success
+          ? {
+            ok: true,
+            msg: `${data.mode === "simulation" ? "Simulada" : "Enviada"} • Ganancia: +$${(data.potentialProfit ?? 0).toFixed(2)}`,
+          }
+          : { ok: false, msg: data?.error || "Error al apostar" };
+      } catch {
+        nextResults[pick.id] = { ok: false, msg: "Error de red" };
+      }
+    }
+
+    setResults(nextResults);
+    setRunning(false);
+  };
+
+  return (
+    <section className="rounded-2xl border border-sky-500/25 bg-slate-900/70 p-4 space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex items-center gap-2">
+          <div className="p-2 rounded-lg bg-sky-500/15 text-sky-400">
+            <Bot className="w-4 h-4" />
+          </div>
+          <div>
+            <h3 className="text-sm font-bold text-slate-100">
+              Auto-Apuestas Cloudbet (Cuota Positiva +EV)
+            </h3>
+            <p className="text-xs text-slate-400">
+              {candidates.length} partido(s) •{" "}
+              {betMode === "parlay" && candidates.length > 0 && (
+                <>
+                  Cuota combinada: <span className="text-sky-400 font-bold">{combinedOdds.toFixed(2)}</span> •{" "}
+                </>
+              )}
+              Ganancia neta:{" "}
+              <span className="text-emerald-400 font-bold">+${totalProfit.toFixed(2)}</span>
+            </p>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          <div className="flex rounded-lg border border-slate-700 bg-slate-950 p-0.5">
+            <button
+              type="button"
+              onClick={() => setBetMode("parlay")}
+              className={`px-2 py-1 rounded-md font-semibold ${betMode === "parlay" ? "bg-sky-600 text-white" : "text-slate-400"
+                }`}
+            >
+              Múltiple (Parlay)
+            </button>
+            <button
+              type="button"
+              onClick={() => setBetMode("single")}
+              className={`px-2 py-1 rounded-md font-semibold ${betMode === "single" ? "bg-sky-600 text-white" : "text-slate-400"
+                }`}
+            >
+              Simples
+            </button>
+          </div>
+
+          <label className="flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5">
+            <span className="text-slate-400">Partidos:</span>
+            <select
+              value={maxMatches}
+              onChange={(e) => setMaxMatches(Number(e.target.value))}
+              className="bg-transparent font-bold text-slate-100 outline-none"
+            >
+              {[1, 2, 3, 5, 8, 10].map((n) => (
+                <option key={n} value={n} className="bg-slate-900">
+                  {n}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          <label className="flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5">
+            <DollarSign className="w-3.5 h-3.5 text-emerald-400" />
+            <span className="text-slate-400">Monto:</span>
+            <input
+              type="number"
+              min={1}
+              step={1}
+              value={stake}
+              onChange={(e) => setStake(Math.max(1, Number(e.target.value) || 1))}
+              className="w-16 bg-transparent font-bold text-slate-100 outline-none"
+            />
+          </label>
+
+          <label className="flex items-center gap-1.5 cursor-pointer rounded-lg border border-slate-700 px-2.5 py-1.5">
+            <input
+              type="checkbox"
+              checked={dryRun}
+              onChange={(e) => setDryRun(e.target.checked)}
+              className="accent-sky-500"
+            />
+            <span className="text-slate-300 font-semibold">Modo Simulación</span>
+          </label>
+
+          <button
+            type="button"
+            disabled={running || candidates.length === 0}
+            onClick={handleExecuteAll}
+            className="inline-flex items-center gap-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 disabled:opacity-50 px-3.5 py-1.5 font-bold text-white"
+          >
+            <Play className="w-3.5 h-3.5" />
+            {running ? "Ejecutando..." : `Apostar ($${totalStake.toFixed(0)})`}
+          </button>
+        </div>
+      </div>
+
+      {candidates.length === 0 ? (
+        <p className="text-xs text-slate-500 py-2">
+          No hay partidos con cuota positiva (+100 / ≥ 2.00) y valor esperado positivo en este momento.
+        </p>
+      ) : (
+        <div className="overflow-x-auto">
+          <table className="w-full text-left text-xs">
+            <thead className="border-b border-slate-800 text-slate-400">
+              <tr>
+                <th className="py-2 px-2">Fecha / Hora</th>
+                <th className="py-2 px-2">Equipos</th>
+                <th className="py-2 px-2">Apuesta</th>
+                <th className="py-2 px-2 text-right">Cuota</th>
+                <th className="py-2 px-2 text-right">Prob. Modelo</th>
+                {betMode === "single" && (
+                  <>
+                    <th className="py-2 px-2 text-right">Monto</th>
+                    <th className="py-2 px-2 text-right">Ganancia Neta</th>
+                  </>
+                )}
+                <th className="py-2 px-2 text-right">Estado</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-800/70">
+              {candidates.map((p) => {
+                const netProfit = stake * (p.bestOdds - 1);
+                const status = results[p.id];
+                return (
+                  <tr key={p.id} className="hover:bg-slate-800/30">
+                    <td className="py-2 px-2 font-mono text-slate-400 whitespace-nowrap">
+                      {formatMatchTime(p.commenceTime)}
+                    </td>
+                    <td className="py-2 px-2 font-medium text-slate-200">
+                      {p.homeShort} vs {p.awayShort}
+                    </td>
+                    <td className="py-2 px-2 font-bold text-sky-400">{p.selection}</td>
+                    <td className="py-2 px-2 text-right font-mono">
+                      {formatOdd(p.bestOdds)} ({formatAmericanOdd(p.bestOdds)})
+                    </td>
+                    <td className="py-2 px-2 text-right tabular-nums">{formatPercent(p.probability)}</td>
+                    {betMode === "single" && (
+                      <>
+                        <td className="py-2 px-2 text-right tabular-nums">${stake.toFixed(2)}</td>
+                        <td className="py-2 px-2 text-right tabular-nums font-bold text-emerald-400">
+                          +${netProfit.toFixed(2)}
+                        </td>
+                      </>
+                    )}
+                    <td className="py-2 px-2 text-right">
+                      {!status ? (
+                        <span className="text-slate-500">Listo</span>
+                      ) : status.ok ? (
+                        <span className="inline-flex items-center gap-1 text-emerald-400 font-semibold">
+                          <CheckCircle2 className="w-3.5 h-3.5" /> {status.msg}
+                        </span>
+                      ) : (
+                        <span className="inline-flex items-center gap-1 text-amber-400 font-semibold">
+                          <AlertTriangle className="w-3.5 h-3.5" /> {status.msg}
+                        </span>
+                      )}
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+
+          {betMode === "parlay" && (
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-2.5 text-xs">
+              <div className="flex flex-wrap items-center gap-4">
+                <span>
+                  <span className="text-slate-400">Monto único:</span>{" "}
+                  <strong className="text-slate-100">${stake.toFixed(2)}</strong>
+                </span>
+                <span>
+                  <span className="text-slate-400">Cuota combinada ({candidates.length} partidos):</span>{" "}
+                  <strong className="text-sky-400">{combinedOdds.toFixed(2)}</strong>
+                </span>
+              </div>
+              <div className="flex items-center gap-4">
+                <span>
+                  <span className="text-slate-400">Ganancia Neta Total:</span>{" "}
+                  <strong className="text-sm text-emerald-400">+${totalProfit.toFixed(2)}</strong>
+                </span>
+                <span>
+                  <span className="text-slate-400">Retorno Total:</span>{" "}
+                  <strong className="text-sm text-white">${(stake + totalProfit).toFixed(2)}</strong>
+                </span>
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+    </section>
+  );
+}

@@ -15,6 +15,7 @@ import { cn } from "@/lib/utils";
 import { Navbar } from "@/components/Navbar";
 import { QuickFilters } from "@/components/QuickFilters";
 import { TopPicks } from "@/components/TopPicks";
+import { CloudbetAutoBetPanel } from "@/components/CloudbetAutoBetPanel";
 import { MatchesBoard } from "@/components/MatchesBoard";
 import { MatchIntelDrawer } from "@/components/MatchIntelDrawer";
 import { Footer } from "@/components/Footer";
@@ -301,6 +302,7 @@ export function Dashboard({ initialData, renderedAt }: DashboardProps) {
 
         <div className="mt-3">
           <TopPicks picks={crossPicks} matches={filteredMatches} onOpenMatch={openMatch} />
+          <CloudbetAutoBetPanel picks={crossPicks} matches={filteredMatches} />
         </div>
 
         <div className="mt-3">
