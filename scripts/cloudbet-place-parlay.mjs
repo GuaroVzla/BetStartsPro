@@ -93,38 +93,43 @@ async function addLeg(leg, index) {
   await dismissOverlays();
   await page.waitForTimeout(1500);
 
+  const escaped = String(leg.selection).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  // Los botones de cuota muestran "EQUIPO 1.22" o "Empate 4.55": se exige el
+  // texto de la selección seguido de un número decimal.
   const candidates = page
-    .locator('button, [role="button"], [data-testid*="odd"], a')
-    .filter({ hasText: leg.selection });
+    .locator("button")
+    .filter({ hasText: new RegExp(`${escaped}\\s*\\d+[.,]\\d+`, "i") });
+  await candidates
+    .first()
+    .waitFor({ state: "visible", timeout: 20000 })
+    .catch(() => {});
+
   const count = await candidates.count();
   if (count === 0) {
     throw new Error(
-      `Pierna ${index + 1}: no encontré un control con "${leg.selection}" en ${leg.url}`,
+      `Pierna ${index + 1}: no encontré un botón de cuota con "${leg.selection}" en ${leg.url}. ` +
+        "Puede que el mercado esté cerrado o que el texto no coincida.",
     );
   }
 
-  // Preferir el control que además muestre una cuota decimal.
-  for (let i = 0; i < count; i += 1) {
-    const candidate = candidates.nth(i);
-    const text = (await candidate.innerText().catch(() => "")) ?? "";
-    const odds = Number((text.match(/\d+[.,]\d+/) ?? [])[0]?.replace(",", ".")) || 0;
-    if (odds > 1) {
-      await candidate.click({ timeout: 5000 });
-      console.log(`Pierna ${index + 1}: añadida "${leg.selection}" @ ${odds.toFixed(2)}`);
-      return odds;
-    }
-  }
-  throw new Error(
-    `Pierna ${index + 1}: encontré "${leg.selection}" pero sin cuota visible. Revisa el screenshot.`,
-  );
+  const candidate = candidates.first();
+  const text = (await candidate.innerText().catch(() => "")) ?? "";
+  const odds = Number((text.match(/\d+[.,]\d+/) ?? [])[0]?.replace(",", ".")) || 0;
+  await candidate.click({ timeout: 5000 });
+  console.log(`Pierna ${index + 1}: añadida "${text.replace(/\s+/g, " ").trim()}"`);
+  return odds;
 }
 
 /** Lee el boletín: número de piernas y cuota combinada. */
 async function readSlip() {
-  const slip = page
-    .locator('[data-testid*="betslip"], [class*="betslip"], [class*="BetSlip"], [class*="bet-slip"]')
-    .first();
-  const text = (await slip.innerText({ timeout: 5000 }).catch(() => "")) ?? "";
+  // #stake-input es el ancla estable del boletín en la web de Cloudbet.
+  const stakeInput = page.locator("#stake-input");
+  await stakeInput.waitFor({ timeout: 10000 });
+  const text = await stakeInput.evaluate((node) => {
+    let parent = node;
+    for (let i = 0; i < 8 && parent.parentElement; i += 1) parent = parent.parentElement;
+    return (parent.innerText || "").replace(/\s+/g, " ").trim();
+  });
   const numbers = [...text.matchAll(/(\d+(?:[.,]\d+)?)/g)]
     .map((match) => Number(match[1].replace(",", ".")))
     .filter((number) => number > 1);
@@ -167,12 +172,12 @@ try {
   }
 
   const stakeInput = page
-    .locator('input[inputmode="decimal"], input[type="number"], input[name*="stake" i]')
+    .locator('#stake-input, input[inputmode="decimal"], input[type="number"], input[name*="stake" i]')
     .first();
   await stakeInput.fill(String(stake), { timeout: 5000 });
 
   const placeButton = page
-    .getByRole("button", { name: /apostar|place bet|colocar/i })
+    .getByRole("button", { name: /^(apostar|place bet|colocar|realizar apuesta)/i })
     .first();
   await placeButton.click({ timeout: 8000 });
 
