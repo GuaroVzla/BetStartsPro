@@ -43,6 +43,7 @@ import { enrichWithClubElo } from "@/services/clubEloService";
 import { enrichWithSoccerStats } from "@/services/soccerStatsService";
 import { enrichWithFootballData } from "@/services/footballDataService";
 import { fetchTheRundownMatches } from "@/services/theRundownService";
+import { fetchCloudbetMatches } from "@/services/cloudbetService";
 import { buildRankedFavorites } from "@/services/favoriteRankingService";
 import {
   failedSourceResult,
@@ -1223,6 +1224,7 @@ async function buildDashboardData(): Promise<DashboardData> {
     (taggedAllSports.length - upcomingAllSports.length) +
     (taggedRundown.length - upcomingRundown.length);
 
+  const cloudbetMatches = await fetchCloudbetMatches().catch(() => []);
   const ingested = [
     ...upcomingFlashscore,
     ...upcomingAllSports,
@@ -1308,7 +1310,7 @@ async function buildDashboardData(): Promise<DashboardData> {
   // superando el límite de CPU del Worker al haber cientos de partidos.
   const mergedByKey = new Map<string, SportsMatch>();
   const byDateBucket = new Map<string, SportsMatch[]>();
-  for (const match of [...ingested, ...baseUpcoming]) {
+  for (const match of [...ingested, ...cloudbetMatches, ...baseUpcoming]) {
     const key = keyOf(match);
     let existing = mergedByKey.get(key);
     if (!existing) {
