@@ -238,25 +238,32 @@ function positionFactor(position: number, tableSize: number): number {
   return 0.94 + normalized * 0.12;
 }
 
-function poissonPmf(k: number, lambda: number): number {
-  let factorial = 1;
-  for (let index = 2; index <= k; index += 1) factorial *= index;
-  return Math.exp(-lambda) * lambda ** k / factorial;
+/**
+ * PMF de Poisson para k=0..max. Se calcula una vez por lambda (recurrencia
+ * `p(k) = p(k-1)·λ/k`) en lugar de recalcular factoriales en cada celda de la
+ * matriz de marcadores.
+ */
+function poissonPmfSeries(lambda: number, max: number): number[] {
+  const pmf = new Array<number>(max + 1);
+  pmf[0] = Math.exp(-lambda);
+  for (let k = 1; k <= max; k += 1) pmf[k] = (pmf[k - 1] * lambda) / k;
+  return pmf;
 }
 
 function soccerProbabilities(
   homeLambda: number,
   awayLambda: number,
 ): Record<OutcomeKey, number> {
+  const maxGoals = 10;
+  const homePmf = poissonPmfSeries(homeLambda, maxGoals);
+  const awayPmf = poissonPmfSeries(awayLambda, maxGoals);
   let home = 0;
   let draw = 0;
   let away = 0;
 
-  for (let homeGoals = 0; homeGoals <= 10; homeGoals += 1) {
-    for (let awayGoals = 0; awayGoals <= 10; awayGoals += 1) {
-      const probability =
-        poissonPmf(homeGoals, homeLambda) *
-        poissonPmf(awayGoals, awayLambda);
+  for (let homeGoals = 0; homeGoals <= maxGoals; homeGoals += 1) {
+    for (let awayGoals = 0; awayGoals <= maxGoals; awayGoals += 1) {
+      const probability = homePmf[homeGoals] * awayPmf[awayGoals];
       if (homeGoals > awayGoals) home += probability;
       else if (homeGoals === awayGoals) draw += probability;
       else away += probability;
@@ -270,14 +277,15 @@ function poissonWinProbabilities(
   homeLambda: number,
   awayLambda: number,
 ): Record<OutcomeKey, number> {
+  const maxGoals = 14;
+  const homePmf = poissonPmfSeries(homeLambda, maxGoals);
+  const awayPmf = poissonPmfSeries(awayLambda, maxGoals);
   let home = 0;
   let away = 0;
 
-  for (let homeGoals = 0; homeGoals <= 14; homeGoals += 1) {
-    for (let awayGoals = 0; awayGoals <= 14; awayGoals += 1) {
-      const probability =
-        poissonPmf(homeGoals, homeLambda) *
-        poissonPmf(awayGoals, awayLambda);
+  for (let homeGoals = 0; homeGoals <= maxGoals; homeGoals += 1) {
+    for (let awayGoals = 0; awayGoals <= maxGoals; awayGoals += 1) {
+      const probability = homePmf[homeGoals] * awayPmf[awayGoals];
       if (homeGoals > awayGoals) home += probability;
       else if (homeGoals < awayGoals) away += probability;
       else {
@@ -610,15 +618,10 @@ function evaluateValueFavorite(
 }
 
 function blendDescription(
-  match: SportsMatch,
   baseModelWeight: number,
   baseMarketWeight: number,
+  analystWeight: number,
 ): OutcomeAnalysis["blend"] {
-  const hasAnalyst =
-    match.analyst?.winProbabilities &&
-    (match.analyst.confidence ?? 1) > 0 &&
-    Object.values(match.analyst.winProbabilities).some((value) => value > 0);
-  const analystWeight = hasAnalyst ? clamp((match.analyst?.confidence ?? 1) * 0.45, 0, 0.8) : 0;
   const nonAnalystWeight = 1 - analystWeight;
   const totalBase = Math.max(0, baseModelWeight) + Math.max(0, baseMarketWeight);
   const safeModel = totalBase > 0 ? Math.max(0, baseModelWeight) / totalBase : 0;
@@ -699,11 +702,15 @@ function buildOutcomeAnalyses(
             : "Empate",
       selectionName: pickLabel(match, outcome),
       modelProbability: probability,
-      probabilitySource: blend.analyst > blend.market && blend.analyst > blend.model
-        ? "analista"
-        : blend.model > 0
-          ? "modelo"
-          : "mercado",
+      // Etiqueta según los pesos efectivos, no según "hay algo de modelo":
+      // antes casi todo se etiquetaba como modelo aunque el mercado pesara 85%.
+      probabilitySource:
+        blend.analyst > 0 &&
+        blend.analyst >= Math.max(blend.model, blend.market)
+          ? "analista"
+          : blend.market >= blend.model
+            ? "mercado"
+            : "modelo",
       blend,
       impliedProbability,
       impliedDevig,
@@ -755,6 +762,8 @@ export function analyzeMatch(
   const hasGoals = hasGoalStatistics(match);
   const historicalModel = modelProbabilities(match);
   const consensus = marketProbabilities(match, true);
+  // Se desviga una sola vez: la misma distribución se reutiliza en todas las ramas.
+  const bestMarket = marketProbabilities(match);
   let confidence = 0.2;
   let modelBlendWeight = hasGoals ? 1 - VALUE_FAVORITE_MARKET_WEIGHT : 0;
   let marketBlendWeight = hasGoals ? VALUE_FAVORITE_MARKET_WEIGHT : 1;
@@ -764,15 +773,14 @@ export function analyzeMatch(
     confidence = historicalModel.confidence;
     modelBlendWeight = 1;
     marketBlendWeight = 0;
-    const market = marketProbabilities(match);
-    if (market) {
+    if (bestMarket) {
       // Historical model is currently weaker than market baseline; keep it as a small signal.
       const marketWeight = 0.85;
       probabilities = normalizeProbabilities(
         {
-          home: probabilities.home * (1 - marketWeight) + market.home * marketWeight,
-          draw: probabilities.draw * (1 - marketWeight) + market.draw * marketWeight,
-          away: probabilities.away * (1 - marketWeight) + market.away * marketWeight,
+          home: probabilities.home * (1 - marketWeight) + bestMarket.home * marketWeight,
+          draw: probabilities.draw * (1 - marketWeight) + bestMarket.draw * marketWeight,
+          away: probabilities.away * (1 - marketWeight) + bestMarket.away * marketWeight,
         },
         hasDraw,
       );
@@ -786,14 +794,13 @@ export function analyzeMatch(
     modelBlendWeight = 0;
     marketBlendWeight = 1;
   } else {
-    const market = marketProbabilities(match);
-    if (market) {
+    if (bestMarket) {
       const marketWeight = VALUE_FAVORITE_MARKET_WEIGHT;
       probabilities = normalizeProbabilities(
         {
-          home: probabilities.home * (1 - marketWeight) + market.home * marketWeight,
-          draw: probabilities.draw * (1 - marketWeight) + market.draw * marketWeight,
-          away: probabilities.away * (1 - marketWeight) + market.away * marketWeight,
+          home: probabilities.home * (1 - marketWeight) + bestMarket.home * marketWeight,
+          draw: probabilities.draw * (1 - marketWeight) + bestMarket.draw * marketWeight,
+          away: probabilities.away * (1 - marketWeight) + bestMarket.away * marketWeight,
         },
         hasDraw,
       );
@@ -809,6 +816,7 @@ export function analyzeMatch(
 
   const analystProbabilities = match.analyst?.winProbabilities;
   const analystConfidence = clamp(match.analyst?.confidence ?? 1, 0, 1);
+  let appliedAnalystWeight = 0;
   if (
     analystProbabilities &&
     Object.values(analystProbabilities).some((value) => value > 0) &&
@@ -816,6 +824,7 @@ export function analyzeMatch(
     analystConfidence > 0
   ) {
     const weight = clamp(resolvedOptions.analystWeight * analystConfidence, 0, 0.8);
+    appliedAnalystWeight = weight;
     probabilities = normalizeProbabilities(
       {
         home:
@@ -829,7 +838,7 @@ export function analyzeMatch(
     );
     confidence = Math.max(confidence, 0.35 + weight * 0.6);
   }
-  const blend = blendDescription(match, modelBlendWeight, marketBlendWeight);
+  const blend = blendDescription(modelBlendWeight, marketBlendWeight, appliedAnalystWeight);
 
   const picks = buildOutcomeAnalyses(match, probabilities, resolvedOptions, blend);
   const topPick = [...picks].sort(

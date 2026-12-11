@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Bot, CheckCircle2, DollarSign, Play, AlertTriangle } from "lucide-react";
 import type { CrossSourcePick } from "@/services/valueEngine";
-import type { BookmakerQuote, OutcomeKey, SportKey, SportsMatch } from "@/types/sports";
+import type { AnalyticsSource, BookmakerQuote, DataSourceId, OutcomeKey, SportKey, SportsMatch } from "@/types/sports";
 import { favoriteProbability } from "@/services/favoriteProbability";
 import { formatAmericanOdd, formatMatchTime, formatOdd, formatPercent, dateInVET, isWithinMatchWindow } from "@/lib/format";
 import { namesLikelyMatch } from "@/lib/utils";
@@ -19,6 +19,56 @@ function findCloudbetQuote(match: SportsMatch): BookmakerQuote | undefined {
       bookmaker.id === "cloudbet" ||
       bookmaker.canonicalName?.toLowerCase() === "cloudbet",
   );
+}
+
+const SOURCE_LABEL: Record<DataSourceId, string> = {
+  "api-sports": "API-Sports",
+  sportmonks: "SportMonks",
+  espn: "ESPN",
+  sportsdb: "TheSportsDB",
+  openligadb: "OpenLigaDB",
+  allsportsapi: "AllSportsAPI",
+  therundown: "TheRundown",
+  flashscore: "Flashscore",
+  curated: "Curado",
+  "apuestas-royal": "Apuestas Royal",
+  "the-analyst": "The Analyst",
+  clubelo: "ClubElo",
+  soccerstats: "SoccerStats",
+  footballdata: "Football-Data",
+  modelo: "Modelo",
+};
+
+const ANALYST_LABEL: Record<AnalyticsSource, string> = {
+  "the-analyst": "The Analyst",
+  sportmonks: "SportMonks",
+  "api-sports": "API-Sports",
+  scoutingstats: "ScoutingStats",
+  modelo: "Modelo",
+};
+
+/**
+ * Fuentes que alimentaron las métricas del partido: procedencia de la fusión,
+ * casas con cuotas válidas, insights editoriales y fuentes extra del pick.
+ * Se deduplica y se recorta en la tabla para mantener la columna compacta.
+ */
+function sourcesFor(match: SportsMatch, extra: string[] = []): string[] {
+  const labels = new Set<string>();
+  for (const tag of match.sourceTags ?? []) {
+    labels.add(SOURCE_LABEL[tag] ?? tag);
+  }
+  for (const bookmaker of match.odds?.bookmakers ?? []) {
+    if (Object.values(bookmaker.outcomes).some((price) => (price ?? 0) > 1)) {
+      labels.add(bookmaker.canonicalName ?? bookmaker.name);
+    }
+  }
+  if (match.analyst?.source) {
+    labels.add(ANALYST_LABEL[match.analyst.source] ?? match.analyst.source);
+  }
+  for (const item of extra) {
+    if (item) labels.add(item);
+  }
+  return Array.from(labels);
 }
 
 /** Un partido sirve para apostar si tiene cuota de Cloudbet o vino de esa fuente. */
@@ -72,6 +122,8 @@ interface AutoBetCandidate {
   marketUrl: string;
   bestOdds: number;
   probability: number;
+  /** Fuentes/APIs que aportaron datos a este partido. */
+  sources: string[];
   commenceTime: string;
 }
 
@@ -116,6 +168,7 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
           marketUrl: cloudbetMarketUrl(marketKey, p.outcome, quote),
           bestOdds: Number(cloudbetOdd) || p.bestOdds,
           probability: p.statisticalProbability,
+          sources: sourcesFor(p.match, p.supportingSources),
           commenceTime: p.match.commenceTime,
         };
       })
@@ -148,6 +201,7 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
           marketUrl: cloudbetMarketUrl(marketKey, fav.side, quote),
           bestOdds: Number(odd) || 0,
           probability: fav.probability,
+          sources: sourcesFor(m),
           commenceTime: m.commenceTime,
         };
       })
@@ -401,6 +455,7 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
                 <th className="py-2 px-2">Fecha / Hora</th>
                 <th className="py-2 px-2">Equipos</th>
                 <th className="py-2 px-2">Apuesta</th>
+                <th className="py-2 px-2">Fuentes / APIs</th>
                 <th className="py-2 px-2 text-right">Cuota</th>
                 <th className="py-2 px-2 text-right">Prob. Modelo</th>
                 {betMode === "single" && (
@@ -430,6 +485,31 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
                       </span>
                     </td>
                     <td className="py-2 px-2 font-bold text-sky-400">{p.selection}</td>
+                    <td className="py-2 px-2">
+                      {p.sources.length === 0 ? (
+                        <span className="text-slate-600">—</span>
+                      ) : (
+                        <div className="flex max-w-[220px] flex-wrap gap-1">
+                          {p.sources.slice(0, 3).map((source) => (
+                            <span
+                              key={source}
+                              title={source}
+                              className="rounded bg-slate-800/80 px-1.5 py-0.5 text-[10px] font-semibold text-slate-300"
+                            >
+                              {source}
+                            </span>
+                          ))}
+                          {p.sources.length > 3 && (
+                            <span
+                              title={p.sources.slice(3).join(", ")}
+                              className="rounded bg-slate-800/80 px-1.5 py-0.5 text-[10px] font-semibold text-slate-400"
+                            >
+                              +{p.sources.length - 3}
+                            </span>
+                          )}
+                        </div>
+                      )}
+                    </td>
                     <td className="py-2 px-2 text-right font-mono">
                       {formatOdd(p.bestOdds)} ({formatAmericanOdd(p.bestOdds)})
                     </td>

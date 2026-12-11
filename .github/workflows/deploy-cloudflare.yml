@@ -37,6 +37,9 @@ jobs:
       - name: Tests de modelo
         run: npm run test:model
 
+      - name: Tests del motor de probabilidades
+        run: npm run test:engine
+
       - name: Tests de fusión y circuit breaker
         run: npm run test:fusion
 
