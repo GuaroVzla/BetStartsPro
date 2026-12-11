@@ -364,11 +364,11 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
           <div className="flex rounded-lg border border-slate-700 bg-slate-950 p-0.5">
             <button
               type="button"
-              onClick={() => setBetMode("parlay")}
-              className={`px-2 py-1 rounded-md font-semibold ${betMode === "parlay" ? "bg-sky-600 text-white" : "text-slate-400"
-                }`}
+              disabled
+              title="La API pública de Cloudbet solo admite apuestas simples. Para múltiples, hazlo en cloudbet.com."
+              className="cursor-not-allowed px-2 py-1 rounded-md font-semibold text-slate-600"
             >
-              Múltiple (Parlay)
+              Múltiple (no disponible)
             </button>
             <button
               type="button"
@@ -379,6 +379,15 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
               Simples
             </button>
           </div>
+
+          <a
+            href="https://www.cloudbet.com/"
+            target="_blank"
+            rel="noreferrer"
+            className="font-semibold text-sky-400 underline-offset-2 hover:underline"
+          >
+            Múltiples en Cloudbet ↗
+          </a>
 
           <label className="flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5">
             <span className="text-slate-400">Orden:</span>
