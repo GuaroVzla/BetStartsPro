@@ -422,7 +422,12 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
                       {formatMatchTime(p.commenceTime)}
                     </td>
                     <td className="py-2 px-2 font-medium text-slate-200">
-                      {p.homeShort} vs {p.awayShort}
+                      <span className="block">
+                        {p.homeName} vs {p.awayName}
+                      </span>
+                      <span className="block text-[10px] text-slate-500">
+                        {p.homeShort} vs {p.awayShort}
+                      </span>
                     </td>
                     <td className="py-2 px-2 font-bold text-sky-400">{p.selection}</td>
                     <td className="py-2 px-2 text-right font-mono">
