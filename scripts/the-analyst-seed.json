@@ -2,7 +2,7 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-12-10",
+  "fecha_extraccion": "2026-12-11",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
@@ -42,7 +42,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-10T17:44:43.684Z",
+      "capturado_en": "2026-12-11T08:54:16.580Z",
       "notas": null
     },
     {
@@ -56,7 +56,7 @@
       "equipo_visitante": null,
       "resumen": "The WSL is back after the international break.. With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 12 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-10T17:44:43.684Z",
+      "capturado_en": "2026-12-11T08:54:16.580Z",
       "notas": null
     },
     {
@@ -70,7 +70,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 15 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-10T17:44:43.685Z",
+      "capturado_en": "2026-12-11T08:54:16.580Z",
       "notas": null
     },
     {
@@ -109,7 +109,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-10T17:44:43.686Z",
+      "capturado_en": "2026-12-11T08:54:16.580Z",
       "notas": null
     },
     {
@@ -123,7 +123,7 @@
       "equipo_visitante": null,
       "resumen": "Everywhere you look in the Champions League at the moment, there are surprises and shocks. What is going on, and can we expect this level of entertainment to continue?",
       "insight": null,
-      "capturado_en": "2026-12-10T17:44:43.686Z",
+      "capturado_en": "2026-12-11T08:54:16.581Z",
       "notas": null
     },
     {
@@ -137,7 +137,7 @@
       "equipo_visitante": null,
       "resumen": "The 2026-27 Premier League season has thrown up plenty of surprises; all you need to do is look at the table. It might be the least predictable it’s ever been.",
       "insight": null,
-      "capturado_en": "2026-12-10T17:44:43.686Z",
+      "capturado_en": "2026-12-11T08:54:16.581Z",
       "notas": null
     },
     {
@@ -176,7 +176,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-10T17:44:43.686Z",
+      "capturado_en": "2026-12-11T08:54:16.581Z",
       "notas": null
     },
     {
@@ -190,7 +190,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 14 games of the 2026 NFL season.",
       "insight": null,
-      "capturado_en": "2026-12-10T17:44:43.687Z",
+      "capturado_en": "2026-12-11T08:54:16.581Z",
       "notas": null
     },
     {
@@ -229,7 +229,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-10T17:44:43.687Z",
+      "capturado_en": "2026-12-11T08:54:16.582Z",
       "notas": null
     },
     {
@@ -243,7 +243,7 @@
       "equipo_visitante": "Stephen F. Austin",
       "resumen": "The FCS football playoffs have advanced quickly, with the original 24-team field down to eight teams. Stephen F. Austin will host upstart Austin Peay in the quarterfinals.",
       "insight": null,
-      "capturado_en": "2026-12-10T17:44:43.688Z",
+      "capturado_en": "2026-12-11T08:54:16.582Z",
       "notas": null
     },
     {
@@ -282,7 +282,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-10T17:44:43.688Z",
+      "capturado_en": "2026-12-11T08:54:16.582Z",
       "notas": null
     },
     {
@@ -321,7 +321,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-10T17:44:43.688Z",
+      "capturado_en": "2026-12-11T08:54:16.582Z",
       "notas": null
     },
     {
@@ -335,7 +335,7 @@
       "equipo_visitante": null,
       "resumen": "The 2026-27 WSL season is now 11 matchdays in, and the title picture is already looking very different to the one projected in pre-season. So how have the Opta supercomputer’s forecasts shifted?",
       "insight": null,
-      "capturado_en": "2026-12-10T17:44:43.688Z",
+      "capturado_en": "2026-12-11T08:54:16.582Z",
       "notas": null
     },
     {
@@ -376,7 +376,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-10T17:44:43.689Z",
+      "capturado_en": "2026-12-11T08:54:16.582Z",
       "notas": null
     },
     {
@@ -390,7 +390,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the AI-powered Opta supercomputer, we provide our UEFA Champions League match predictions for every game across the 2026-27 competition.",
       "insight": null,
-      "capturado_en": "2026-12-10T17:44:43.689Z",
+      "capturado_en": "2026-12-11T08:54:16.583Z",
       "notas": null
     },
     {
@@ -431,7 +431,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-10T17:44:43.689Z",
+      "capturado_en": "2026-12-11T08:54:16.583Z",
       "notas": null
     },
     {
@@ -470,7 +470,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-10T17:44:43.690Z",
+      "capturado_en": "2026-12-11T08:54:16.583Z",
       "notas": null
     },
     {
@@ -509,7 +509,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-10T17:44:43.690Z",
+      "capturado_en": "2026-12-11T08:54:16.583Z",
       "notas": null
     },
     {
@@ -548,7 +548,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-10T17:44:43.693Z",
+      "capturado_en": "2026-12-11T08:54:16.585Z",
       "notas": null
     },
     {
@@ -562,7 +562,7 @@
       "equipo_visitante": null,
       "resumen": "You would have needed quite the crystal ball to predict what would occur when Atlético Madrid hosted Real Betis on Sunday. We look back at an amazing game of football.",
       "insight": null,
-      "capturado_en": "2026-12-10T17:44:43.693Z",
+      "capturado_en": "2026-12-11T08:54:16.585Z",
       "notas": null
     }
   ],
