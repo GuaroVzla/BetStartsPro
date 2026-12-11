@@ -40,6 +40,7 @@ interface CloudbetSelection {
   outcome?: string;
   price?: number;
   status?: string;
+  marketUrl?: string;
 }
 
 interface CloudbetMarket {
@@ -79,9 +80,20 @@ function pickMarket(event: CloudbetEvent, candidates: string[]): CloudbetMarket 
 function extract1x2Odds(
   event: CloudbetEvent,
   candidates: string[],
-): { home: number | null; draw: number | null; away: number | null } {
+): {
+  home: number | null;
+  draw: number | null;
+  away: number | null;
+  marketUrls: Partial<Record<"home" | "draw" | "away", string>>;
+} {
+  const empty = {
+    home: null,
+    draw: null,
+    away: null,
+    marketUrls: {},
+  };
   const market = pickMarket(event, candidates);
-  if (!market) return { home: null, draw: null, away: null };
+  if (!market) return empty;
 
   const submarkets = market.submarkets ?? {};
   const selections =
@@ -92,17 +104,26 @@ function extract1x2Odds(
   let home: number | null = null;
   let draw: number | null = null;
   let away: number | null = null;
+  const marketUrls: Partial<Record<"home" | "draw" | "away", string>> = {};
 
   for (const sel of selections) {
     if (sel.status && sel.status !== "SELECTION_ENABLED") continue;
     const price = Number(sel.price);
     if (!Number.isFinite(price) || price <= 1) continue;
     const out = String(sel.outcome || "").toLowerCase();
-    if (out === "home" || out === "1") home = price;
-    else if (out === "draw" || out === "x") draw = price;
-    else if (out === "away" || out === "2") away = price;
+    const marketUrl = typeof sel.marketUrl === "string" ? sel.marketUrl.trim() : "";
+    if (out === "home" || out === "1") {
+      home = price;
+      if (marketUrl) marketUrls.home = marketUrl;
+    } else if (out === "draw" || out === "x") {
+      draw = price;
+      if (marketUrl) marketUrls.draw = marketUrl;
+    } else if (out === "away" || out === "2") {
+      away = price;
+      if (marketUrl) marketUrls.away = marketUrl;
+    }
   }
-  return { home, draw, away };
+  return { home, draw, away, marketUrls };
 }
 
 interface CloudbetEventListResponse {
@@ -165,6 +186,7 @@ export async function fetchCloudbetMatches(): Promise<SportsMatch[]> {
                 away: odds.away,
               },
               updatedAt: now.toISOString(),
+              marketUrls: odds.marketUrls,
             },
           ];
 

@@ -247,6 +247,8 @@ export interface BookmakerQuote {
   canonicalName?: string;
   asOf?: string;
   overround?: number;
+  /** URLs exactas del mercado por resultado cuando la casa las publica (Cloudbet). */
+  marketUrls?: Partial<Record<OutcomeKey, string>>;
 }
 
 /** Evento de cuotas normalizado (1X2) para cruzar con fixtures de cualquier fuente. */

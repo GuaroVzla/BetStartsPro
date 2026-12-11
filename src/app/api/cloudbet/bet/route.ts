@@ -55,6 +55,20 @@ export async function POST(request: Request) {
       );
     }
 
+    // Cloudbet v3 /bets/place (usado aquí) acepta apuestas simples con marketUrl por resultado.
+    // El formato de parlay no está soportado por este endpoint; evitamos enviar un payload
+    // inválido y pedimos apostar en modo Individuales.
+    if (isParlay) {
+      return NextResponse.json(
+        {
+          success: false,
+          error:
+            "El parlay no está disponible por API en Cloudbet con este endpoint. Cambia a modo Individuales para apostar cada partido.",
+        },
+        { status: 400 },
+      );
+    }
+
     if (!isParlay && !marketUrl.includes("/")) {
       return NextResponse.json(
         { success: false, error: "marketUrl inválido. Formato esperado: deporte.mercado/resultado (p. ej. soccer.match_odds/home)." },

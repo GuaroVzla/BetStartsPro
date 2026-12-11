@@ -48,7 +48,13 @@ function cloudbetMarketFor(sport: SportKey): string {
   }
 }
 
-function cloudbetMarketUrl(marketKey: string, outcome: OutcomeKey): string {
+function cloudbetMarketUrl(
+  marketKey: string,
+  outcome: OutcomeKey,
+  quote?: BookmakerQuote,
+): string {
+  const exact = quote?.marketUrls?.[outcome];
+  if (exact) return exact;
   return `${marketKey}/${outcome}`;
 }
 
@@ -62,6 +68,8 @@ interface AutoBetCandidate {
   selection: string;
   outcome: OutcomeKey;
   marketKey: string;
+  /** URL exacta publicada por Cloudbet para este resultado. */
+  marketUrl: string;
   bestOdds: number;
   probability: number;
   commenceTime: string;
@@ -71,7 +79,7 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
   const [mounted, setMounted] = useState(false);
   const [stake, setStake] = useState<number>(10);
   const [maxMatches, setMaxMatches] = useState<number>(5);
-  const [betMode, setBetMode] = useState<"single" | "parlay">("parlay");
+  const [betMode, setBetMode] = useState<"single" | "parlay">("single");
   const [sortBy, setSortBy] = useState<"time" | "best_day" | "positive_odds">("time");
   const [dryRun, setDryRun] = useState<boolean>(true);
   const [running, setRunning] = useState<boolean>(false);
@@ -92,7 +100,9 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
           isWithinMatchWindow(p.match.commenceTime),
       )
       .map((p) => {
-        const cloudbetOdd = findCloudbetQuote(p.match)?.outcomes?.[p.outcome];
+        const quote = findCloudbetQuote(p.match);
+        const cloudbetOdd = quote?.outcomes?.[p.outcome];
+        const marketKey = cloudbetMarketFor(p.match.sport);
         return {
           id: p.id,
           eventId: cloudbetEventIdFor(p.match),
@@ -102,7 +112,8 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
           awayShort: p.match.away.shortName,
           selection: p.selection,
           outcome: p.outcome,
-          marketKey: cloudbetMarketFor(p.match.sport),
+          marketKey,
+          marketUrl: cloudbetMarketUrl(marketKey, p.outcome, quote),
           bestOdds: Number(cloudbetOdd) || p.bestOdds,
           probability: p.statisticalProbability,
           commenceTime: p.match.commenceTime,
@@ -116,6 +127,7 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
         const fav = favoriteProbability(m);
         const side = fav.side === "home" ? m.home.shortName : fav.side === "away" ? m.away.shortName : "Empate";
         const quote = findCloudbetQuote(m);
+        const marketKey = cloudbetMarketFor(m.sport);
         const odd =
           quote?.outcomes?.[fav.side] ??
           (fav.side === "home"
@@ -132,7 +144,8 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
           awayShort: m.away.shortName,
           selection: side,
           outcome: fav.side,
-          marketKey: cloudbetMarketFor(m.sport),
+          marketKey,
+          marketUrl: cloudbetMarketUrl(marketKey, fav.side, quote),
           bestOdds: Number(odd) || 0,
           probability: fav.probability,
           commenceTime: m.commenceTime,
@@ -203,7 +216,7 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
               eventId: c.eventId,
               selection: c.selection,
               odds: c.bestOdds,
-              marketUrl: cloudbetMarketUrl(c.marketKey, c.outcome),
+              marketUrl: c.marketUrl,
             })),
           }),
         });
@@ -240,7 +253,7 @@ export function CloudbetAutoBetPanel({ picks, matches = [] }: Props) {
             eventId: pick.eventId,
             selection: pick.selection,
             odds: pick.bestOdds,
-            marketUrl: cloudbetMarketUrl(pick.marketKey, pick.outcome),
+            marketUrl: pick.marketUrl,
             stake,
             currency: "USDT",
             dryRun,
