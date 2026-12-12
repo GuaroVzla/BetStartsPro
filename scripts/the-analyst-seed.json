@@ -7,6 +7,201 @@
   "total_registros": 20,
   "registros": [
     {
+      "articulo_id": "272739",
+      "titulo": "Crystal Palace vs Man Utd Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/crystal-palace-vs-man-utd-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-11T15:13:41.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Crystal Palace",
+      "equipo_visitante": "Man Utd",
+      "resumen": "Crystal Palace are considered the narrow favourites by the Opta supercomputer when they host Manchester United in a crucial Premier League encounter on Sunday. Look ahead to the game at Selhurst Park with our Crystal Palace vs Man Utd prediction and preview.",
+      "insight": {
+        "match_slug": "2026-12-11_crystal-palace_vs_man-utd",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Crystal Palace",
+        "equipo_visitante": "Man Utd",
+        "probabilidades": {
+          "home": null,
+          "draw": 0.266,
+          "away": null,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "The former Tottenham and Chelsea boss has won 13 of his 15 Premier League meetings with the Eagles (D1, L1), more than against any other opponent. Indeed, his 87% win rate against Palace is the sixth highest of any manager against an oppone"
+        },
+        "resumen": "Crystal Palace are considered the narrow favourites by the Opta supercomputer when they host Manchester United in a crucial Premier League encounter on Sunday. Look ahead to the game at Selhurst Park with our Crystal Palace vs Man Utd prediction and preview.",
+        "metodo": "articulo",
+        "confianza": "baja"
+      },
+      "capturado_en": "2026-12-12T02:10:50.724Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "272463",
+      "titulo": "New England Revolution vs Charlotte FC: MLS Cup Playoffs Preview",
+      "url": "https://theanalyst.com/articles/new-england-revolution-vs-charlotte-fc-prediction-mls-cup-playoffs-preview-12-2026",
+      "fecha_publicacion": "2026-12-11T13:35:16.000Z",
+      "tipo": "stats",
+      "liga": "MLS Cup Playoffs",
+      "equipo_local": "New England Revolution",
+      "equipo_visitante": "Charlotte FC: MLS Cup Playoffs",
+      "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at Gillette Stadium with our New England Revolution vs Charlotte FC prediction and preview. Which team will prevail in their quest for MLS Cup glory?",
+      "insight": {
+        "match_slug": "2026-12-11_new-england-revolution_vs_charlotte-fc-mls-cup-playoffs",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "MLS Cup Playoffs",
+        "equipo_local": "New England Revolution",
+        "equipo_visitante": "Charlotte FC: MLS Cup Playoffs",
+        "probabilidades": {
+          "home": null,
+          "draw": 0.246,
+          "away": null,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "New England Revolution vs Charlotte FC Head-to-Head New England and Charlotte each won at home against the other by a 1-0 scoreline during the 2026 regular season, making this one extremely difficult to call."
+        },
+        "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at Gillette Stadium with our New England Revolution vs Charlotte FC prediction and preview. Which team will prevail in their quest for MLS Cup glory?",
+        "metodo": "articulo",
+        "confianza": "baja"
+      },
+      "capturado_en": "2026-12-12T02:10:50.725Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "272519",
+      "titulo": "Vancouver Whitecaps vs St. Louis City SC: MLS Cup Playoffs Preview",
+      "url": "https://theanalyst.com/articles/vancouver-whitecaps-vs-st-louis-city-sc-prediction-mls-cup-playoffs-preview-12-2026",
+      "fecha_publicacion": "2026-12-11T13:34:59.000Z",
+      "tipo": "stats",
+      "liga": "MLS Cup Playoffs",
+      "equipo_local": "Vancouver Whitecaps",
+      "equipo_visitante": "St. Louis City SC: MLS Cup Playoffs",
+      "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at BC Place with our Vancouver Whitecaps vs St. Louis City SC prediction and preview. Can the Whitecaps reach back-to-back MLS Cup finals?",
+      "insight": {
+        "match_slug": "2026-12-11_vancouver-whitecaps_vs_st-louis-city-sc-mls-cup-playoffs",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "MLS Cup Playoffs",
+        "equipo_local": "Vancouver Whitecaps",
+        "equipo_visitante": "St. Louis City SC: MLS Cup Playoffs",
+        "probabilidades": {
+          "home": null,
+          "draw": 0.245,
+          "away": null,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Louis Head-to-Head St."
+        },
+        "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at BC Place with our Vancouver Whitecaps vs St. Louis City SC prediction and preview. Can the Whitecaps reach back-to-back MLS Cup finals?",
+        "metodo": "articulo",
+        "confianza": "baja"
+      },
+      "capturado_en": "2026-12-12T02:10:50.725Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "272554",
+      "titulo": "Arsenal vs Bournemouth Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/arsenal-vs-bournemouth-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-11T10:42:43.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Arsenal",
+      "equipo_visitante": "Bournemouth",
+      "resumen": "The Gunners are winless in four Premier League games, but can they bounce back here? We look ahead to Sunday’s clash with our Arsenal vs Bournemouth prediction and preview.",
+      "insight": {
+        "match_slug": "2026-12-11_arsenal_vs_bournemouth",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Arsenal",
+        "equipo_visitante": "Bournemouth",
+        "probabilidades": {
+          "home": 0.216,
+          "draw": 0.216,
+          "away": 0.585,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "The Cherries also downed Arsenal 2-1 back in May 2025, and they will now aim to become just the second away team to win 3+ consecutive Premier League games at the Emirates after Ma",
+          "racha_visitante": "Stretching further back, Arsenal have lost three of their last four against Bournemouth (W1), having lost just one of their first 14 Premier League meetings before that (W11 D2).",
+          "h2h_resumen": "Arsenal vs Bournemouth Head-to-Head Bournemouth temporarily dented Arsenal’s title charge with a 2-1 victory at the Emirates in April."
+        },
+        "resumen": "The Gunners are winless in four Premier League games, but can they bounce back here? We look ahead to Sunday’s clash with our Arsenal vs Bournemouth prediction and preview.",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-12T02:10:50.726Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "272484",
+      "titulo": "Coventry vs Aston Villa Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/coventry-vs-aston-villa-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-11T10:15:40.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Coventry",
+      "equipo_visitante": "Aston Villa",
+      "resumen": "We preview this Premier League game as Aston Villa look to celebrate Unai Emery’s new contract by defeating Coventry City.",
+      "insight": {
+        "match_slug": "2026-12-11_coventry_vs_aston-villa",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Coventry",
+        "equipo_visitante": "Aston Villa",
+        "probabilidades": {
+          "home": 0.32,
+          "draw": null,
+          "away": null,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Coventry vs Aston Villa Head-to-Head Villa have already beaten their neighbours in the EFL Cup this season, with Tammy Abraham at the double in a 3-1 success at the Coventry Building Society Arena."
+        },
+        "resumen": "We preview this Premier League game as Aston Villa look to celebrate Unai Emery’s new contract by defeating Coventry City.",
+        "metodo": "articulo",
+        "confianza": "baja"
+      },
+      "capturado_en": "2026-12-12T02:10:50.726Z",
+      "notas": null
+    },
+    {
       "articulo_id": "272377",
       "titulo": "Lazio vs Roma Prediction: Serie A Derby della Capitale Preview",
       "url": "https://theanalyst.com/articles/lazio-vs-roma-prediction-serie-a-derby-della-capitale-preview-december-2026",
@@ -42,7 +237,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-11T08:54:16.580Z",
+      "capturado_en": "2026-12-12T02:10:50.727Z",
       "notas": null
     },
     {
@@ -56,7 +251,7 @@
       "equipo_visitante": null,
       "resumen": "The WSL is back after the international break.. With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 12 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-11T08:54:16.580Z",
+      "capturado_en": "2026-12-12T02:10:50.727Z",
       "notas": null
     },
     {
@@ -70,7 +265,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 15 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-11T08:54:16.580Z",
+      "capturado_en": "2026-12-12T02:10:50.727Z",
       "notas": null
     },
     {
@@ -109,7 +304,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-11T08:54:16.580Z",
+      "capturado_en": "2026-12-12T02:10:50.728Z",
       "notas": null
     },
     {
@@ -123,7 +318,7 @@
       "equipo_visitante": null,
       "resumen": "Everywhere you look in the Champions League at the moment, there are surprises and shocks. What is going on, and can we expect this level of entertainment to continue?",
       "insight": null,
-      "capturado_en": "2026-12-11T08:54:16.581Z",
+      "capturado_en": "2026-12-12T02:10:50.728Z",
       "notas": null
     },
     {
@@ -137,7 +332,7 @@
       "equipo_visitante": null,
       "resumen": "The 2026-27 Premier League season has thrown up plenty of surprises; all you need to do is look at the table. It might be the least predictable it’s ever been.",
       "insight": null,
-      "capturado_en": "2026-12-11T08:54:16.581Z",
+      "capturado_en": "2026-12-12T02:10:50.728Z",
       "notas": null
     },
     {
@@ -176,7 +371,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-11T08:54:16.581Z",
+      "capturado_en": "2026-12-12T02:10:50.728Z",
       "notas": null
     },
     {
@@ -190,7 +385,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 14 games of the 2026 NFL season.",
       "insight": null,
-      "capturado_en": "2026-12-11T08:54:16.581Z",
+      "capturado_en": "2026-12-12T02:10:50.729Z",
       "notas": null
     },
     {
@@ -229,7 +424,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-11T08:54:16.582Z",
+      "capturado_en": "2026-12-12T02:10:50.729Z",
       "notas": null
     },
     {
@@ -243,7 +438,7 @@
       "equipo_visitante": "Stephen F. Austin",
       "resumen": "The FCS football playoffs have advanced quickly, with the original 24-team field down to eight teams. Stephen F. Austin will host upstart Austin Peay in the quarterfinals.",
       "insight": null,
-      "capturado_en": "2026-12-11T08:54:16.582Z",
+      "capturado_en": "2026-12-12T02:10:50.729Z",
       "notas": null
     },
     {
@@ -282,7 +477,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-11T08:54:16.582Z",
+      "capturado_en": "2026-12-12T02:10:50.730Z",
       "notas": null
     },
     {
@@ -321,7 +516,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-11T08:54:16.582Z",
+      "capturado_en": "2026-12-12T02:10:50.730Z",
       "notas": null
     },
     {
@@ -335,7 +530,7 @@
       "equipo_visitante": null,
       "resumen": "The 2026-27 WSL season is now 11 matchdays in, and the title picture is already looking very different to the one projected in pre-season. So how have the Opta supercomputer’s forecasts shifted?",
       "insight": null,
-      "capturado_en": "2026-12-11T08:54:16.582Z",
+      "capturado_en": "2026-12-12T02:10:50.730Z",
       "notas": null
     },
     {
@@ -376,7 +571,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-11T08:54:16.582Z",
+      "capturado_en": "2026-12-12T02:10:50.733Z",
       "notas": null
     },
     {
@@ -390,179 +585,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the AI-powered Opta supercomputer, we provide our UEFA Champions League match predictions for every game across the 2026-27 competition.",
       "insight": null,
-      "capturado_en": "2026-12-11T08:54:16.583Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271721",
-      "titulo": "Man Utd vs RB Leipzig Prediction: Champions League Preview",
-      "url": "https://theanalyst.com/articles/man-utd-vs-rb-leipzig-prediction-champions-league-preview-12-2026",
-      "fecha_publicacion": "2026-12-08T07:30:16.000Z",
-      "tipo": "match_preview",
-      "liga": "Champions League",
-      "equipo_local": "Man Utd",
-      "equipo_visitante": "RB Leipzig",
-      "resumen": "We look ahead to Tuesday’s Champions League clash at Old Trafford with our Man Utd vs RB Leipzig prediction and preview. Can Mauricio Pochettino oversee successive wins?",
-      "insight": {
-        "match_slug": "2026-12-08_man-utd_vs_rb-leipzig",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Champions League",
-        "equipo_local": "Man Utd",
-        "equipo_visitante": "RB Leipzig",
-        "probabilidades": {
-          "home": 0.456,
-          "draw": 0.231,
-          "away": 0.313,
-          "inferidas": [
-            "away"
-          ]
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "Man Utd vs RB Leipzig Head-to-Head The two sides previously met in the group stage of the 2020-21 Champions League."
-        },
-        "resumen": "We look ahead to Tuesday’s Champions League clash at Old Trafford with our Man Utd vs RB Leipzig prediction and preview. Can Mauricio Pochettino oversee successive wins?",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-11T08:54:16.583Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271736",
-      "titulo": "Barcelona vs Man City Prediction: UEFA Champions League Preview",
-      "url": "https://theanalyst.com/articles/barcelona-vs-manchester-city-prediction-champions-league-preview-12-2026",
-      "fecha_publicacion": "2026-12-08T07:30:10.000Z",
-      "tipo": "match_preview",
-      "liga": "UEFA Champions League",
-      "equipo_local": "Barcelona",
-      "equipo_visitante": "Man City",
-      "resumen": "Can Enzo Maresca’s side hold off high-flying Barcelona? We look ahead to Tuesday’s UEFA Champions League game at Camp Nou with our Barcelona vs Man City prediction and preview.",
-      "insight": {
-        "match_slug": "2026-12-08_barcelona_vs_man-city",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "UEFA Champions League",
-        "equipo_local": "Barcelona",
-        "equipo_visitante": "Man City",
-        "probabilidades": {
-          "home": 0.475,
-          "draw": 0.221,
-          "away": 0.304,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "That result is unlikely to inspire much confidence for Maresca’s men, who travel to Spain looking to improve a dismal record of five defeats from six European meetings with Barcelona. In fact, City have consistently struggled when faced wit"
-        },
-        "resumen": "Can Enzo Maresca’s side hold off high-flying Barcelona? We look ahead to Tuesday’s UEFA Champions League game at Camp Nou with our Barcelona vs Man City prediction and preview.",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-11T08:54:16.583Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271759",
-      "titulo": "Aston Villa vs PSG Prediction: Champions League Preview",
-      "url": "https://theanalyst.com/articles/aston-villa-vs-psg-prediction-champions-league-preview-12-2026",
-      "fecha_publicacion": "2026-12-08T07:30:07.000Z",
-      "tipo": "match_preview",
-      "liga": "Champions League",
-      "equipo_local": "Aston Villa",
-      "equipo_visitante": "PSG",
-      "resumen": "We look ahead to this Champions League fixture with our Aston Villa vs Paris Saint-Germain prediction and preview. Can Unai Emery beat his former employers?",
-      "insight": {
-        "match_slug": "2026-12-08_aston-villa_vs_psg",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Champions League",
-        "equipo_local": "Aston Villa",
-        "equipo_visitante": "PSG",
-        "probabilidades": {
-          "home": 0.282,
-          "draw": 0.228,
-          "away": 0.49,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": "The draw ended a run of 12 consecutive wins in all competitions for PSG, but Luis Enrique’s side are now undefeated in their last 15 Champions League games, their longest-ever unbe",
-          "h2h_resumen": "Aston Villa vs PSG Head-to-Head This is the fourth meeting between Villa and PSG, and all have come since the start of 2025."
-        },
-        "resumen": "We look ahead to this Champions League fixture with our Aston Villa vs Paris Saint-Germain prediction and preview. Can Unai Emery beat his former employers?",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-11T08:54:16.583Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271734",
-      "titulo": "2026 Celebration Bowl: South Carolina State vs. Prairie View A&M Preview & Prediction",
-      "url": "https://theanalyst.com/articles/celebration-bowl-south-carolina-state-vs-prairie-view-prediction",
-      "fecha_publicacion": "2026-12-07T16:48:44.000Z",
-      "tipo": "match_preview",
-      "liga": "South Carolina State vs. Prairie View A&M  &",
-      "equipo_local": "2026 Celebration Bowl: South Carolina State",
-      "equipo_visitante": "Prairie View A&M",
-      "resumen": "MEAC champ South Carolina State edged SWAC champ Prairie View A&M in last year’s Celebration Bowl. Their 2026 rematch is highly anticipated and basically even going in.",
-      "insight": {
-        "match_slug": "2026-12-07_2026-celebration-bowl-south-carolina-state_vs_prairie-view-a-m",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "South Carolina State vs. Prairie View A&M  &",
-        "equipo_local": "2026 Celebration Bowl: South Carolina State",
-        "equipo_visitante": "Prairie View A&M",
-        "probabilidades": {
-          "home": null,
-          "draw": null,
-          "away": 0.5,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": null
-        },
-        "resumen": "MEAC champ South Carolina State edged SWAC champ Prairie View A&M in last year’s Celebration Bowl. Their 2026 rematch is highly anticipated and basically even going in.",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-11T08:54:16.585Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271885",
-      "titulo": "Ten Goalscorers, Five Saves, and a Scoreline You’ve Probably Never Seen: Real Betis’ Crazy 6-5 Win Over Atlético Madrid",
-      "url": "https://theanalyst.com/articles/atletico-madrid-vs-real-betis-stats-la-liga-12-2026",
-      "fecha_publicacion": "2026-12-07T14:47:36.000Z",
-      "tipo": "otro",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "You would have needed quite the crystal ball to predict what would occur when Atlético Madrid hosted Real Betis on Sunday. We look back at an amazing game of football.",
-      "insight": null,
-      "capturado_en": "2026-12-11T08:54:16.585Z",
+      "capturado_en": "2026-12-12T02:10:50.733Z",
       "notas": null
     }
   ],
