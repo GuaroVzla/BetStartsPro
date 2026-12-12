@@ -2,10 +2,127 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-12-11",
+  "fecha_extraccion": "2026-12-12",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
+    {
+      "articulo_id": "272463",
+      "titulo": "New England Revolution vs Charlotte FC: MLS Cup Playoffs Preview",
+      "url": "https://theanalyst.com/articles/new-england-revolution-vs-charlotte-fc-prediction-mls-cup-playoffs-preview-12-2026",
+      "fecha_publicacion": "2026-12-12T17:35:17.000Z",
+      "tipo": "stats",
+      "liga": "MLS Cup Playoffs",
+      "equipo_local": "New England Revolution",
+      "equipo_visitante": "Charlotte FC: MLS Cup Playoffs",
+      "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at Gillette Stadium with our New England Revolution vs Charlotte FC prediction and preview. Which team will prevail in their quest for MLS Cup glory?",
+      "insight": {
+        "match_slug": "2026-12-12_new-england-revolution_vs_charlotte-fc-mls-cup-playoffs",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "MLS Cup Playoffs",
+        "equipo_local": "New England Revolution",
+        "equipo_visitante": "Charlotte FC: MLS Cup Playoffs",
+        "probabilidades": {
+          "home": null,
+          "draw": 0.246,
+          "away": null,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "New England Revolution vs Charlotte FC Head-to-Head New England and Charlotte each won at home against the other by a 1-0 scoreline during the 2026 regular season, making this one extremely difficult to call."
+        },
+        "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at Gillette Stadium with our New England Revolution vs Charlotte FC prediction and preview. Which team will prevail in their quest for MLS Cup glory?",
+        "metodo": "articulo",
+        "confianza": "baja"
+      },
+      "capturado_en": "2026-12-12T17:45:28.911Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "272519",
+      "titulo": "Vancouver Whitecaps vs St. Louis City SC: MLS Cup Playoffs Preview",
+      "url": "https://theanalyst.com/articles/vancouver-whitecaps-vs-st-louis-city-sc-prediction-mls-cup-playoffs-preview-12-2026",
+      "fecha_publicacion": "2026-12-12T17:35:14.000Z",
+      "tipo": "stats",
+      "liga": "MLS Cup Playoffs",
+      "equipo_local": "Vancouver Whitecaps",
+      "equipo_visitante": "St. Louis City SC: MLS Cup Playoffs",
+      "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at BC Place with our Vancouver Whitecaps vs St. Louis City SC prediction and preview. Can the Whitecaps reach back-to-back MLS Cup finals?",
+      "insight": {
+        "match_slug": "2026-12-12_vancouver-whitecaps_vs_st-louis-city-sc-mls-cup-playoffs",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "MLS Cup Playoffs",
+        "equipo_local": "Vancouver Whitecaps",
+        "equipo_visitante": "St. Louis City SC: MLS Cup Playoffs",
+        "probabilidades": {
+          "home": null,
+          "draw": 0.245,
+          "away": null,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Louis Head-to-Head St."
+        },
+        "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at BC Place with our Vancouver Whitecaps vs St. Louis City SC prediction and preview. Can the Whitecaps reach back-to-back MLS Cup finals?",
+        "metodo": "articulo",
+        "confianza": "baja"
+      },
+      "capturado_en": "2026-12-12T17:45:28.912Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "272283",
+      "titulo": "Man City vs Chelsea Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/man-city-vs-chelsea-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-12T11:10:01.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Man City",
+      "equipo_visitante": "Chelsea",
+      "resumen": "We look ahead to Saturday’s Premier League game at Etihad Stadium with our Man City vs Chelsea prediction and preview. Can Enzo Maresca get his team back on track against his former side?",
+      "insight": {
+        "match_slug": "2026-12-12_man-city_vs_chelsea",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Man City",
+        "equipo_visitante": "Chelsea",
+        "probabilidades": {
+          "home": 0.566,
+          "draw": 0.225,
+          "away": 0.209,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": "City are unbeaten in their last 10 Premier League games against Chelsea (W7 D3) since a 2-1 home loss in May 2021.",
+          "h2h_resumen": "Man City vs Chelsea Head-to-Head City are unbeaten in their last 10 Premier League games against Chelsea (W7 D3) since a 2-1 home loss in May 2021."
+        },
+        "resumen": "We look ahead to Saturday’s Premier League game at Etihad Stadium with our Man City vs Chelsea prediction and preview. Can Enzo Maresca get his team back on track against his former side?",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-12T17:45:28.912Z",
+      "notas": null
+    },
     {
       "articulo_id": "272739",
       "titulo": "Crystal Palace vs Man Utd Prediction: Premier League Preview",
@@ -42,85 +159,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-12T02:10:50.724Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272463",
-      "titulo": "New England Revolution vs Charlotte FC: MLS Cup Playoffs Preview",
-      "url": "https://theanalyst.com/articles/new-england-revolution-vs-charlotte-fc-prediction-mls-cup-playoffs-preview-12-2026",
-      "fecha_publicacion": "2026-12-11T13:35:16.000Z",
-      "tipo": "stats",
-      "liga": "MLS Cup Playoffs",
-      "equipo_local": "New England Revolution",
-      "equipo_visitante": "Charlotte FC: MLS Cup Playoffs",
-      "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at Gillette Stadium with our New England Revolution vs Charlotte FC prediction and preview. Which team will prevail in their quest for MLS Cup glory?",
-      "insight": {
-        "match_slug": "2026-12-11_new-england-revolution_vs_charlotte-fc-mls-cup-playoffs",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "MLS Cup Playoffs",
-        "equipo_local": "New England Revolution",
-        "equipo_visitante": "Charlotte FC: MLS Cup Playoffs",
-        "probabilidades": {
-          "home": null,
-          "draw": 0.246,
-          "away": null,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "New England Revolution vs Charlotte FC Head-to-Head New England and Charlotte each won at home against the other by a 1-0 scoreline during the 2026 regular season, making this one extremely difficult to call."
-        },
-        "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at Gillette Stadium with our New England Revolution vs Charlotte FC prediction and preview. Which team will prevail in their quest for MLS Cup glory?",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-12T02:10:50.725Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272519",
-      "titulo": "Vancouver Whitecaps vs St. Louis City SC: MLS Cup Playoffs Preview",
-      "url": "https://theanalyst.com/articles/vancouver-whitecaps-vs-st-louis-city-sc-prediction-mls-cup-playoffs-preview-12-2026",
-      "fecha_publicacion": "2026-12-11T13:34:59.000Z",
-      "tipo": "stats",
-      "liga": "MLS Cup Playoffs",
-      "equipo_local": "Vancouver Whitecaps",
-      "equipo_visitante": "St. Louis City SC: MLS Cup Playoffs",
-      "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at BC Place with our Vancouver Whitecaps vs St. Louis City SC prediction and preview. Can the Whitecaps reach back-to-back MLS Cup finals?",
-      "insight": {
-        "match_slug": "2026-12-11_vancouver-whitecaps_vs_st-louis-city-sc-mls-cup-playoffs",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "MLS Cup Playoffs",
-        "equipo_local": "Vancouver Whitecaps",
-        "equipo_visitante": "St. Louis City SC: MLS Cup Playoffs",
-        "probabilidades": {
-          "home": null,
-          "draw": 0.245,
-          "away": null,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "Louis Head-to-Head St."
-        },
-        "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at BC Place with our Vancouver Whitecaps vs St. Louis City SC prediction and preview. Can the Whitecaps reach back-to-back MLS Cup finals?",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-12T02:10:50.725Z",
+      "capturado_en": "2026-12-12T17:45:28.913Z",
       "notas": null
     },
     {
@@ -159,7 +198,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-12T02:10:50.726Z",
+      "capturado_en": "2026-12-12T17:45:28.913Z",
       "notas": null
     },
     {
@@ -198,7 +237,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-12T02:10:50.726Z",
+      "capturado_en": "2026-12-12T17:45:28.913Z",
       "notas": null
     },
     {
@@ -237,7 +276,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-12T02:10:50.727Z",
+      "capturado_en": "2026-12-12T17:45:28.914Z",
       "notas": null
     },
     {
@@ -251,7 +290,7 @@
       "equipo_visitante": null,
       "resumen": "The WSL is back after the international break.. With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 12 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-12T02:10:50.727Z",
+      "capturado_en": "2026-12-12T17:45:28.914Z",
       "notas": null
     },
     {
@@ -265,46 +304,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 15 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-12T02:10:50.727Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272283",
-      "titulo": "Man City vs Chelsea Prediction: Premier League Preview",
-      "url": "https://theanalyst.com/articles/man-city-vs-chelsea-prediction-premier-league-preview-12-2026",
-      "fecha_publicacion": "2026-12-10T13:09:56.000Z",
-      "tipo": "match_preview",
-      "liga": "Premier League",
-      "equipo_local": "Man City",
-      "equipo_visitante": "Chelsea",
-      "resumen": "We look ahead to Saturday’s Premier League game at Etihad Stadium with our Man City vs Chelsea prediction and preview. Can Enzo Maresca get his team back on track against his former side?",
-      "insight": {
-        "match_slug": "2026-12-10_man-city_vs_chelsea",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Premier League",
-        "equipo_local": "Man City",
-        "equipo_visitante": "Chelsea",
-        "probabilidades": {
-          "home": 0.566,
-          "draw": 0.225,
-          "away": 0.209,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": "City are unbeaten in their last 10 Premier League games against Chelsea (W7 D3) since a 2-1 home loss in May 2021.",
-          "h2h_resumen": "Man City vs Chelsea Head-to-Head City are unbeaten in their last 10 Premier League games against Chelsea (W7 D3) since a 2-1 home loss in May 2021."
-        },
-        "resumen": "We look ahead to Saturday’s Premier League game at Etihad Stadium with our Man City vs Chelsea prediction and preview. Can Enzo Maresca get his team back on track against his former side?",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-12T02:10:50.728Z",
+      "capturado_en": "2026-12-12T17:45:28.914Z",
       "notas": null
     },
     {
@@ -318,7 +318,7 @@
       "equipo_visitante": null,
       "resumen": "Everywhere you look in the Champions League at the moment, there are surprises and shocks. What is going on, and can we expect this level of entertainment to continue?",
       "insight": null,
-      "capturado_en": "2026-12-12T02:10:50.728Z",
+      "capturado_en": "2026-12-12T17:45:28.914Z",
       "notas": null
     },
     {
@@ -332,7 +332,7 @@
       "equipo_visitante": null,
       "resumen": "The 2026-27 Premier League season has thrown up plenty of surprises; all you need to do is look at the table. It might be the least predictable it’s ever been.",
       "insight": null,
-      "capturado_en": "2026-12-12T02:10:50.728Z",
+      "capturado_en": "2026-12-12T17:45:28.914Z",
       "notas": null
     },
     {
@@ -371,7 +371,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-12T02:10:50.728Z",
+      "capturado_en": "2026-12-12T17:45:28.914Z",
       "notas": null
     },
     {
@@ -385,7 +385,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 14 games of the 2026 NFL season.",
       "insight": null,
-      "capturado_en": "2026-12-12T02:10:50.729Z",
+      "capturado_en": "2026-12-12T17:45:28.915Z",
       "notas": null
     },
     {
@@ -424,7 +424,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-12T02:10:50.729Z",
+      "capturado_en": "2026-12-12T17:45:28.915Z",
       "notas": null
     },
     {
@@ -438,7 +438,7 @@
       "equipo_visitante": "Stephen F. Austin",
       "resumen": "The FCS football playoffs have advanced quickly, with the original 24-team field down to eight teams. Stephen F. Austin will host upstart Austin Peay in the quarterfinals.",
       "insight": null,
-      "capturado_en": "2026-12-12T02:10:50.729Z",
+      "capturado_en": "2026-12-12T17:45:28.915Z",
       "notas": null
     },
     {
@@ -477,7 +477,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-12T02:10:50.730Z",
+      "capturado_en": "2026-12-12T17:45:28.915Z",
       "notas": null
     },
     {
@@ -516,7 +516,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-12T02:10:50.730Z",
+      "capturado_en": "2026-12-12T17:45:28.915Z",
       "notas": null
     },
     {
@@ -530,7 +530,7 @@
       "equipo_visitante": null,
       "resumen": "The 2026-27 WSL season is now 11 matchdays in, and the title picture is already looking very different to the one projected in pre-season. So how have the Opta supercomputer’s forecasts shifted?",
       "insight": null,
-      "capturado_en": "2026-12-12T02:10:50.730Z",
+      "capturado_en": "2026-12-12T17:45:28.915Z",
       "notas": null
     },
     {
@@ -571,7 +571,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-12T02:10:50.733Z",
+      "capturado_en": "2026-12-12T17:45:28.918Z",
       "notas": null
     },
     {
@@ -585,7 +585,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the AI-powered Opta supercomputer, we provide our UEFA Champions League match predictions for every game across the 2026-27 competition.",
       "insight": null,
-      "capturado_en": "2026-12-12T02:10:50.733Z",
+      "capturado_en": "2026-12-12T17:45:28.918Z",
       "notas": null
     }
   ],
