@@ -2,10 +2,77 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-12-14",
+  "fecha_extraccion": "2026-12-15",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
+    {
+      "articulo_id": "273247",
+      "titulo": "League Cup Predictions: Opta Supercomputer Projections Ahead of 2026-27 Quarter-Finals",
+      "url": "https://theanalyst.com/articles/league-cup-predictions-2026-27-quarter-finals-opta-supercomputer",
+      "fecha_publicacion": "2026-12-15T15:11:30.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "Who will make it through to the semi-finals of the 2026-27 League Cup, and which team does the Opta supercomputer fancy to go all the way?",
+      "insight": null,
+      "capturado_en": "2026-12-15T15:17:49.675Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "273082",
+      "titulo": "UEFA Women’s Champions League: Opta Supercomputer Matchday 6 Predictions",
+      "url": "https://theanalyst.com/articles/womens-champions-league-predictions-matchday-6",
+      "fecha_publicacion": "2026-12-15T14:56:43.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "With the help of the Opta supercomputer, we provide our UEFA Women’s Champions League match predictions for Matchday 6 of 2026-27.",
+      "insight": null,
+      "capturado_en": "2026-12-15T15:17:49.675Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "273135",
+      "titulo": "PSG vs Mamelodi Sundowns: Intercontinental Cup Final Preview",
+      "url": "https://theanalyst.com/articles/psg-vs-mamelodi-sundowns-prediction-intercontinental-cup-final-preview",
+      "fecha_publicacion": "2026-12-15T12:30:40.000Z",
+      "tipo": "stats",
+      "liga": "Intercontinental Cup Final",
+      "equipo_local": "PSG",
+      "equipo_visitante": "Mamelodi Sundowns: Intercontinental Cup Final",
+      "resumen": "We look ahead to this Intercontinental Cup final at Ahmad Bin Ali Stadium with our PSG vs Mamelodi Sundowns prediction and preview.",
+      "insight": {
+        "match_slug": "2026-12-15_psg_vs_mamelodi-sundowns-intercontinental-cup-final",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Intercontinental Cup Final",
+        "equipo_local": "PSG",
+        "equipo_visitante": "Mamelodi Sundowns: Intercontinental Cup Final",
+        "probabilidades": {
+          "home": null,
+          "draw": 0.103,
+          "away": null,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "But they come up against a PSG team who are unbeaten in their last 17 matches across all competitions (W15 D2), with their last defeat coming against Monaco in Ligue 1 in September",
+          "racha_visitante": null,
+          "h2h_resumen": "PSG vs Mamelodi Sundowns Head-to-Head This will, of course, be the first meeting between PSG and Mamelodi, but the South African giants have played a top team from Europe before."
+        },
+        "resumen": "We look ahead to this Intercontinental Cup final at Ahmad Bin Ali Stadium with our PSG vs Mamelodi Sundowns prediction and preview.",
+        "metodo": "articulo",
+        "confianza": "baja"
+      },
+      "capturado_en": "2026-12-15T15:17:49.678Z",
+      "notas": null
+    },
     {
       "articulo_id": "264049",
       "titulo": "Who Will Be Relegated From the Premier League in 2026-27?",
@@ -17,7 +84,7 @@
       "equipo_visitante": null,
       "resumen": "Which teams will be relegated from the Premier League this season? Stay up to date with our live Opta supercomputer predictions for the 2026-27 Premier League relegation battle.",
       "insight": null,
-      "capturado_en": "2026-12-14T18:43:07.871Z",
+      "capturado_en": "2026-12-15T15:17:49.679Z",
       "notas": null
     },
     {
@@ -56,7 +123,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-14T18:43:07.874Z",
+      "capturado_en": "2026-12-15T15:17:49.679Z",
       "notas": null
     },
     {
@@ -95,7 +162,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-14T18:43:07.875Z",
+      "capturado_en": "2026-12-15T15:17:49.680Z",
       "notas": null
     },
     {
@@ -134,7 +201,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-14T18:43:07.876Z",
+      "capturado_en": "2026-12-15T15:17:49.681Z",
       "notas": null
     },
     {
@@ -173,7 +240,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-14T18:43:07.876Z",
+      "capturado_en": "2026-12-15T15:17:49.681Z",
       "notas": null
     },
     {
@@ -212,7 +279,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-14T18:43:07.877Z",
+      "capturado_en": "2026-12-15T15:17:49.681Z",
       "notas": null
     },
     {
@@ -251,7 +318,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-14T18:43:07.877Z",
+      "capturado_en": "2026-12-15T15:17:49.682Z",
       "notas": null
     },
     {
@@ -290,7 +357,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-14T18:43:07.878Z",
+      "capturado_en": "2026-12-15T15:17:49.682Z",
       "notas": null
     },
     {
@@ -304,7 +371,7 @@
       "equipo_visitante": null,
       "resumen": "The WSL is back after the international break.. With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 12 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-14T18:43:07.878Z",
+      "capturado_en": "2026-12-15T15:17:49.683Z",
       "notas": null
     },
     {
@@ -318,7 +385,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 15 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-14T18:43:07.878Z",
+      "capturado_en": "2026-12-15T15:17:49.683Z",
       "notas": null
     },
     {
@@ -332,7 +399,7 @@
       "equipo_visitante": null,
       "resumen": "Everywhere you look in the Champions League at the moment, there are surprises and shocks. What is going on, and can we expect this level of entertainment to continue?",
       "insight": null,
-      "capturado_en": "2026-12-14T18:43:07.878Z",
+      "capturado_en": "2026-12-15T15:17:49.683Z",
       "notas": null
     },
     {
@@ -346,7 +413,7 @@
       "equipo_visitante": null,
       "resumen": "The 2026-27 Premier League season has thrown up plenty of surprises; all you need to do is look at the table. It might be the least predictable it’s ever been.",
       "insight": null,
-      "capturado_en": "2026-12-14T18:43:07.878Z",
+      "capturado_en": "2026-12-15T15:17:49.683Z",
       "notas": null
     },
     {
@@ -385,7 +452,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-14T18:43:07.879Z",
+      "capturado_en": "2026-12-15T15:17:49.683Z",
       "notas": null
     },
     {
@@ -399,7 +466,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 14 games of the 2026 NFL season.",
       "insight": null,
-      "capturado_en": "2026-12-14T18:43:07.879Z",
+      "capturado_en": "2026-12-15T15:17:49.684Z",
       "notas": null
     },
     {
@@ -438,7 +505,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-14T18:43:07.879Z",
+      "capturado_en": "2026-12-15T15:17:49.684Z",
       "notas": null
     },
     {
@@ -452,7 +519,7 @@
       "equipo_visitante": "Stephen F. Austin",
       "resumen": "The FCS football playoffs have advanced quickly, with the original 24-team field down to eight teams. Stephen F. Austin will host upstart Austin Peay in the quarterfinals.",
       "insight": null,
-      "capturado_en": "2026-12-14T18:43:07.880Z",
+      "capturado_en": "2026-12-15T15:17:49.684Z",
       "notas": null
     },
     {
@@ -491,101 +558,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-14T18:43:07.880Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271928",
-      "titulo": "FCS Playoffs Quarterfinal: Mercer vs Montana State Preview & Prediction",
-      "url": "https://theanalyst.com/articles/montana-state-vs-mercer-fcs-playoffs-quarterfinal-preview-prediction",
-      "fecha_publicacion": "2026-12-08T14:28:56.000Z",
-      "tipo": "match_preview",
-      "liga": "Mercer vs Montana State  &",
-      "equipo_local": "FCS Playoffs Quarterfinal: Mercer",
-      "equipo_visitante": "Montana State",
-      "resumen": "The FCS football playoffs have advanced quickly, with the original 24-team field down to eight teams. Defending national champ Montana State and Mercer will get the quarterfinals started.",
-      "insight": {
-        "match_slug": "2026-12-08_fcs-playoffs-quarterfinal-mercer_vs_montana-state",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Mercer vs Montana State  &",
-        "equipo_local": "FCS Playoffs Quarterfinal: Mercer",
-        "equipo_visitante": "Montana State",
-        "probabilidades": {
-          "home": null,
-          "draw": null,
-          "away": 0.809,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": null
-        },
-        "resumen": "The FCS football playoffs have advanced quickly, with the original 24-team field down to eight teams. Defending national champ Montana State and Mercer will get the quarterfinals started.",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-14T18:43:07.880Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271994",
-      "titulo": "Chaos Before Christmas: The WSL Title Battle Tightens",
-      "url": "https://theanalyst.com/articles/chaos-before-christmas-the-wsl-title-battle-tightens",
-      "fecha_publicacion": "2026-12-08T10:24:50.000Z",
-      "tipo": "otro",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "The 2026-27 WSL season is now 11 matchdays in, and the title picture is already looking very different to the one projected in pre-season. So how have the Opta supercomputer’s forecasts shifted?",
-      "insight": null,
-      "capturado_en": "2026-12-14T18:43:07.883Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271879",
-      "titulo": "Arsenal vs Real Madrid Prediction: UEFA Champions League Preview",
-      "url": "https://theanalyst.com/articles/arsenal-vs-real-madrid-prediction-uefa-champions-league-preview-12-2026",
-      "fecha_publicacion": "2026-12-08T09:51:20.000Z",
-      "tipo": "match_preview",
-      "liga": "UEFA Champions League",
-      "equipo_local": "Arsenal",
-      "equipo_visitante": "Real Madrid",
-      "resumen": "Real Madrid boast the only perfect record in the UEFA Champions League this season, but will they keep that going against Mikel Arteta’s Gunners? We look ahead to Wednesday’s game with our Arsenal vs Real Madrid prediction and preview.",
-      "insight": {
-        "match_slug": "2026-12-08_arsenal_vs_real-madrid",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "UEFA Champions League",
-        "equipo_local": "Arsenal",
-        "equipo_visitante": "Real Madrid",
-        "probabilidades": {
-          "home": 0.436,
-          "draw": 0.128,
-          "away": 0.436,
-          "inferidas": [
-            "draw"
-          ]
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": "Arsenal could become just the second team to go unbeaten through their first five European Cup or Champions League games against Real Madrid.",
-          "racha_visitante": "Arsenal could become just the second team to go unbeaten through their first five European Cup or Champions League games against Real Madrid.",
-          "h2h_resumen": "Mourinho has only suffered three defeats in 23 career meetings with Arsenal (W12 D8), including four wins in his last six games against them while in charge of Man Utd and Spurs (D1 L1). All three of his managerial defeats to Arsenal did co"
-        },
-        "resumen": "Real Madrid boast the only perfect record in the UEFA Champions League this season, but will they keep that going against Mikel Arteta’s Gunners? We look ahead to Wednesday’s game with our Arsenal vs Real Madrid prediction and preview.",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-14T18:43:07.883Z",
+      "capturado_en": "2026-12-15T15:17:49.688Z",
       "notas": null
     }
   ],
