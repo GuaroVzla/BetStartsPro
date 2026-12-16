@@ -2,50 +2,22 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-12-15",
+  "fecha_extraccion": "2026-12-16",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
     {
-      "articulo_id": "273247",
-      "titulo": "League Cup Predictions: Opta Supercomputer Projections Ahead of 2026-27 Quarter-Finals",
-      "url": "https://theanalyst.com/articles/league-cup-predictions-2026-27-quarter-finals-opta-supercomputer",
-      "fecha_publicacion": "2026-12-15T15:11:30.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "Who will make it through to the semi-finals of the 2026-27 League Cup, and which team does the Opta supercomputer fancy to go all the way?",
-      "insight": null,
-      "capturado_en": "2026-12-15T15:17:49.675Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "273082",
-      "titulo": "UEFA Women’s Champions League: Opta Supercomputer Matchday 6 Predictions",
-      "url": "https://theanalyst.com/articles/womens-champions-league-predictions-matchday-6",
-      "fecha_publicacion": "2026-12-15T14:56:43.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "With the help of the Opta supercomputer, we provide our UEFA Women’s Champions League match predictions for Matchday 6 of 2026-27.",
-      "insight": null,
-      "capturado_en": "2026-12-15T15:17:49.675Z",
-      "notas": null
-    },
-    {
       "articulo_id": "273135",
       "titulo": "PSG vs Mamelodi Sundowns: Intercontinental Cup Final Preview",
       "url": "https://theanalyst.com/articles/psg-vs-mamelodi-sundowns-prediction-intercontinental-cup-final-preview",
-      "fecha_publicacion": "2026-12-15T12:30:40.000Z",
+      "fecha_publicacion": "2026-12-16T07:56:06.000Z",
       "tipo": "stats",
       "liga": "Intercontinental Cup Final",
       "equipo_local": "PSG",
       "equipo_visitante": "Mamelodi Sundowns: Intercontinental Cup Final",
       "resumen": "We look ahead to this Intercontinental Cup final at Ahmad Bin Ali Stadium with our PSG vs Mamelodi Sundowns prediction and preview.",
       "insight": {
-        "match_slug": "2026-12-15_psg_vs_mamelodi-sundowns-intercontinental-cup-final",
+        "match_slug": "2026-12-16_psg_vs_mamelodi-sundowns-intercontinental-cup-final",
         "fecha_partido": null,
         "deporte": "Fútbol",
         "liga": "Intercontinental Cup Final",
@@ -70,7 +42,88 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-15T15:17:49.678Z",
+      "capturado_en": "2026-12-16T08:24:05.598Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "272957",
+      "titulo": "FCS Playoffs Semifinal: Stephen F. Austin vs Montana State Preview & Prediction",
+      "url": "https://theanalyst.com/articles/stephen-f-austin-vs-montana-state-fcs-football-playoffs-semifinal-preview-prediction",
+      "fecha_publicacion": "2026-12-15T19:19:52.000Z",
+      "tipo": "match_preview",
+      "liga": "Stephen F. Austin vs Montana State  &",
+      "equipo_local": "FCS Playoffs Semifinal: Stephen F. Austin",
+      "equipo_visitante": "Montana State",
+      "resumen": "For the second consecutive year, Montana State and Stephen F. Austin will meet in the FCS football playoffs. This time, the winner advances to the national championship game",
+      "insight": {
+        "match_slug": "2026-12-15_fcs-playoffs-semifinal-stephen-f-austin_vs_montana-state",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Stephen F. Austin vs Montana State  &",
+        "equipo_local": "FCS Playoffs Semifinal: Stephen F. Austin",
+        "equipo_visitante": "Montana State",
+        "probabilidades": {
+          "home": null,
+          "draw": null,
+          "away": 0.716,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": null
+        },
+        "resumen": "For the second consecutive year, Montana State and Stephen F. Austin will meet in the FCS football playoffs. This time, the winner advances to the national championship game",
+        "metodo": "articulo",
+        "confianza": "baja"
+      },
+      "capturado_en": "2026-12-16T08:24:05.598Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "272928",
+      "titulo": "FCS Playoffs Semifinal: South Dakota vs South Dakota State Preview & Prediction",
+      "url": "https://theanalyst.com/articles/south-dakota-vs-south-dakota-state-fcs-football-playoffs-semifinal-preview-prediction",
+      "fecha_publicacion": "2026-12-15T19:13:36.000Z",
+      "tipo": "match_preview",
+      "liga": "South Dakota vs South Dakota State  &",
+      "equipo_local": "FCS Playoffs Semifinal: South Dakota",
+      "equipo_visitante": "South Dakota State",
+      "resumen": "One of the goals for South Dakota and South Dakota State each season is to beat each other in their rivalry. This time, it’s different: A spot in the FCS championship game is on the line.",
+      "insight": null,
+      "capturado_en": "2026-12-16T08:24:05.599Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "273247",
+      "titulo": "League Cup Predictions: Opta Supercomputer Projections Ahead of 2026-27 Quarter-Finals",
+      "url": "https://theanalyst.com/articles/league-cup-predictions-2026-27-quarter-finals-opta-supercomputer",
+      "fecha_publicacion": "2026-12-15T15:11:30.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "Who will make it through to the semi-finals of the 2026-27 League Cup, and which team does the Opta supercomputer fancy to go all the way?",
+      "insight": null,
+      "capturado_en": "2026-12-16T08:24:05.599Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "273082",
+      "titulo": "UEFA Women’s Champions League: Opta Supercomputer Matchday 6 Predictions",
+      "url": "https://theanalyst.com/articles/womens-champions-league-predictions-matchday-6",
+      "fecha_publicacion": "2026-12-15T14:56:43.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "With the help of the Opta supercomputer, we provide our UEFA Women’s Champions League match predictions for Matchday 6 of 2026-27.",
+      "insight": null,
+      "capturado_en": "2026-12-16T08:24:05.599Z",
       "notas": null
     },
     {
@@ -84,7 +137,7 @@
       "equipo_visitante": null,
       "resumen": "Which teams will be relegated from the Premier League this season? Stay up to date with our live Opta supercomputer predictions for the 2026-27 Premier League relegation battle.",
       "insight": null,
-      "capturado_en": "2026-12-15T15:17:49.679Z",
+      "capturado_en": "2026-12-16T08:24:05.599Z",
       "notas": null
     },
     {
@@ -123,7 +176,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-15T15:17:49.679Z",
+      "capturado_en": "2026-12-16T08:24:05.599Z",
       "notas": null
     },
     {
@@ -162,7 +215,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-15T15:17:49.680Z",
+      "capturado_en": "2026-12-16T08:24:05.600Z",
       "notas": null
     },
     {
@@ -201,7 +254,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-15T15:17:49.681Z",
+      "capturado_en": "2026-12-16T08:24:05.600Z",
       "notas": null
     },
     {
@@ -240,7 +293,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-15T15:17:49.681Z",
+      "capturado_en": "2026-12-16T08:24:05.600Z",
       "notas": null
     },
     {
@@ -279,7 +332,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-15T15:17:49.681Z",
+      "capturado_en": "2026-12-16T08:24:05.601Z",
       "notas": null
     },
     {
@@ -318,7 +371,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-15T15:17:49.682Z",
+      "capturado_en": "2026-12-16T08:24:05.601Z",
       "notas": null
     },
     {
@@ -357,7 +410,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-15T15:17:49.682Z",
+      "capturado_en": "2026-12-16T08:24:05.601Z",
       "notas": null
     },
     {
@@ -371,7 +424,7 @@
       "equipo_visitante": null,
       "resumen": "The WSL is back after the international break.. With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 12 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-15T15:17:49.683Z",
+      "capturado_en": "2026-12-16T08:24:05.601Z",
       "notas": null
     },
     {
@@ -385,7 +438,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 15 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-15T15:17:49.683Z",
+      "capturado_en": "2026-12-16T08:24:05.601Z",
       "notas": null
     },
     {
@@ -399,7 +452,7 @@
       "equipo_visitante": null,
       "resumen": "Everywhere you look in the Champions League at the moment, there are surprises and shocks. What is going on, and can we expect this level of entertainment to continue?",
       "insight": null,
-      "capturado_en": "2026-12-15T15:17:49.683Z",
+      "capturado_en": "2026-12-16T08:24:05.601Z",
       "notas": null
     },
     {
@@ -413,7 +466,7 @@
       "equipo_visitante": null,
       "resumen": "The 2026-27 Premier League season has thrown up plenty of surprises; all you need to do is look at the table. It might be the least predictable it’s ever been.",
       "insight": null,
-      "capturado_en": "2026-12-15T15:17:49.683Z",
+      "capturado_en": "2026-12-16T08:24:05.602Z",
       "notas": null
     },
     {
@@ -452,7 +505,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-15T15:17:49.683Z",
+      "capturado_en": "2026-12-16T08:24:05.602Z",
       "notas": null
     },
     {
@@ -466,7 +519,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 14 games of the 2026 NFL season.",
       "insight": null,
-      "capturado_en": "2026-12-15T15:17:49.684Z",
+      "capturado_en": "2026-12-16T08:24:05.604Z",
       "notas": null
     },
     {
@@ -505,60 +558,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-15T15:17:49.684Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271973",
-      "titulo": "FCS Playoff Quarterfinal: Austin Peay vs Stephen F. Austin Preview & Prediction",
-      "url": "https://theanalyst.com/articles/austin-peay-vs-stephen-f-austin-fcs-playoff-quarterfinal-preview-prediction",
-      "fecha_publicacion": "2026-12-08T16:05:18.000Z",
-      "tipo": "match_preview",
-      "liga": "Austin Peay vs Stephen F. Austin  &",
-      "equipo_local": "FCS Playoff Quarterfinal: Austin Peay",
-      "equipo_visitante": "Stephen F. Austin",
-      "resumen": "The FCS football playoffs have advanced quickly, with the original 24-team field down to eight teams. Stephen F. Austin will host upstart Austin Peay in the quarterfinals.",
-      "insight": null,
-      "capturado_en": "2026-12-15T15:17:49.684Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271951",
-      "titulo": "FCS Playoffs Quarterfinal: Youngstown State vs South Dakota State Preview & Prediction",
-      "url": "https://theanalyst.com/articles/youngstown-state-vs-south-dakota-state-fcs-playoffs-quarterfinal-preview-prediction",
-      "fecha_publicacion": "2026-12-08T15:12:52.000Z",
-      "tipo": "match_preview",
-      "liga": "Youngstown State vs South Dakota State  &",
-      "equipo_local": "FCS Playoffs Quarterfinal: Youngstown State",
-      "equipo_visitante": "South Dakota State",
-      "resumen": "The FCS football playoffs have advanced quickly, with the original 24-team field down to eight teams. South Dakota State and Youngstown State will have a rematch in the quarterfinals.",
-      "insight": {
-        "match_slug": "2026-12-08_fcs-playoffs-quarterfinal-youngstown-state_vs_south-dakota-state",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Youngstown State vs South Dakota State  &",
-        "equipo_local": "FCS Playoffs Quarterfinal: Youngstown State",
-        "equipo_visitante": "South Dakota State",
-        "probabilidades": {
-          "home": null,
-          "draw": null,
-          "away": 0.726,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": null
-        },
-        "resumen": "The FCS football playoffs have advanced quickly, with the original 24-team field down to eight teams. South Dakota State and Youngstown State will have a rematch in the quarterfinals.",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-15T15:17:49.688Z",
+      "capturado_en": "2026-12-16T08:24:05.605Z",
       "notas": null
     }
   ],
