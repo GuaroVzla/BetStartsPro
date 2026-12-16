@@ -7,6 +7,34 @@
   "total_registros": 20,
   "registros": [
     {
+      "articulo_id": "273277",
+      "titulo": "2026 Week 15 NFL Predictions",
+      "url": "https://theanalyst.com/articles/2026-week-15-nfl-predictions",
+      "fecha_publicacion": "2026-12-16T17:45:14.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 15 games of the 2026 NFL season.",
+      "insight": null,
+      "capturado_en": "2026-12-16T19:18:16.828Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "273330",
+      "titulo": "Who Are the Favourites for the 2027 Women’s World Cup? The Early Opta Supercomputer Predictions",
+      "url": "https://theanalyst.com/articles/womens-world-cup-2027-favourites-early-opta-supercomputer-predictions",
+      "fecha_publicacion": "2026-12-16T16:16:30.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "With the 2027 FIFA Women’s World Cup draw complete, the Opta supercomputer reveals that Spain are its early favourites to be crowned world champions in Brazil next summer.",
+      "insight": null,
+      "capturado_en": "2026-12-16T19:18:16.829Z",
+      "notas": null
+    },
+    {
       "articulo_id": "273135",
       "titulo": "PSG vs Mamelodi Sundowns: Intercontinental Cup Final Preview",
       "url": "https://theanalyst.com/articles/psg-vs-mamelodi-sundowns-prediction-intercontinental-cup-final-preview",
@@ -42,7 +70,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-16T08:24:05.598Z",
+      "capturado_en": "2026-12-16T19:18:16.831Z",
       "notas": null
     },
     {
@@ -81,7 +109,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-16T08:24:05.598Z",
+      "capturado_en": "2026-12-16T19:18:16.832Z",
       "notas": null
     },
     {
@@ -95,7 +123,7 @@
       "equipo_visitante": "South Dakota State",
       "resumen": "One of the goals for South Dakota and South Dakota State each season is to beat each other in their rivalry. This time, it’s different: A spot in the FCS championship game is on the line.",
       "insight": null,
-      "capturado_en": "2026-12-16T08:24:05.599Z",
+      "capturado_en": "2026-12-16T19:18:16.832Z",
       "notas": null
     },
     {
@@ -109,7 +137,7 @@
       "equipo_visitante": null,
       "resumen": "Who will make it through to the semi-finals of the 2026-27 League Cup, and which team does the Opta supercomputer fancy to go all the way?",
       "insight": null,
-      "capturado_en": "2026-12-16T08:24:05.599Z",
+      "capturado_en": "2026-12-16T19:18:16.832Z",
       "notas": null
     },
     {
@@ -123,7 +151,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our UEFA Women’s Champions League match predictions for Matchday 6 of 2026-27.",
       "insight": null,
-      "capturado_en": "2026-12-16T08:24:05.599Z",
+      "capturado_en": "2026-12-16T19:18:16.833Z",
       "notas": null
     },
     {
@@ -137,7 +165,7 @@
       "equipo_visitante": null,
       "resumen": "Which teams will be relegated from the Premier League this season? Stay up to date with our live Opta supercomputer predictions for the 2026-27 Premier League relegation battle.",
       "insight": null,
-      "capturado_en": "2026-12-16T08:24:05.599Z",
+      "capturado_en": "2026-12-16T19:18:16.833Z",
       "notas": null
     },
     {
@@ -176,7 +204,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-16T08:24:05.599Z",
+      "capturado_en": "2026-12-16T19:18:16.833Z",
       "notas": null
     },
     {
@@ -215,7 +243,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-16T08:24:05.600Z",
+      "capturado_en": "2026-12-16T19:18:16.833Z",
       "notas": null
     },
     {
@@ -254,7 +282,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-16T08:24:05.600Z",
+      "capturado_en": "2026-12-16T19:18:16.834Z",
       "notas": null
     },
     {
@@ -293,7 +321,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-16T08:24:05.600Z",
+      "capturado_en": "2026-12-16T19:18:16.834Z",
       "notas": null
     },
     {
@@ -332,7 +360,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-16T08:24:05.601Z",
+      "capturado_en": "2026-12-16T19:18:16.835Z",
       "notas": null
     },
     {
@@ -371,7 +399,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-16T08:24:05.601Z",
+      "capturado_en": "2026-12-16T19:18:16.835Z",
       "notas": null
     },
     {
@@ -410,7 +438,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-16T08:24:05.601Z",
+      "capturado_en": "2026-12-16T19:18:16.835Z",
       "notas": null
     },
     {
@@ -424,7 +452,7 @@
       "equipo_visitante": null,
       "resumen": "The WSL is back after the international break.. With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 12 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-16T08:24:05.601Z",
+      "capturado_en": "2026-12-16T19:18:16.835Z",
       "notas": null
     },
     {
@@ -438,7 +466,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 15 of the 2026-27 season.",
       "insight": null,
-      "capturado_en": "2026-12-16T08:24:05.601Z",
+      "capturado_en": "2026-12-16T19:18:16.835Z",
       "notas": null
     },
     {
@@ -452,7 +480,7 @@
       "equipo_visitante": null,
       "resumen": "Everywhere you look in the Champions League at the moment, there are surprises and shocks. What is going on, and can we expect this level of entertainment to continue?",
       "insight": null,
-      "capturado_en": "2026-12-16T08:24:05.601Z",
+      "capturado_en": "2026-12-16T19:18:16.835Z",
       "notas": null
     },
     {
@@ -466,7 +494,7 @@
       "equipo_visitante": null,
       "resumen": "The 2026-27 Premier League season has thrown up plenty of surprises; all you need to do is look at the table. It might be the least predictable it’s ever been.",
       "insight": null,
-      "capturado_en": "2026-12-16T08:24:05.602Z",
+      "capturado_en": "2026-12-16T19:18:16.836Z",
       "notas": null
     },
     {
@@ -505,60 +533,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-16T08:24:05.602Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271645",
-      "titulo": "2026 Week 14 NFL Predictions",
-      "url": "https://theanalyst.com/articles/2026-week-14-nfl-predictions",
-      "fecha_publicacion": "2026-12-09T15:02:59.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 14 games of the 2026 NFL season.",
-      "insight": null,
-      "capturado_en": "2026-12-16T08:24:05.604Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "271995",
-      "titulo": "FCS Playoffs Quarterfinal: South Dakota vs Tarleton State Preview & Prediction",
-      "url": "https://theanalyst.com/articles/south-dakota-vs-tarleton-state-fcs-playoffs-quarterfinal-preview-prediction",
-      "fecha_publicacion": "2026-12-08T16:26:41.000Z",
-      "tipo": "match_preview",
-      "liga": "South Dakota vs Tarleton State  &",
-      "equipo_local": "FCS Playoffs Quarterfinal: South Dakota",
-      "equipo_visitante": "Tarleton State",
-      "resumen": "The FCS football playoffs have advanced quickly, with the original 24-team field down to eight teams. Tarleton State, the only unbeaten team, will host South Dakota in the last quarterfinal.",
-      "insight": {
-        "match_slug": "2026-12-08_fcs-playoffs-quarterfinal-south-dakota_vs_tarleton-state",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "South Dakota vs Tarleton State  &",
-        "equipo_local": "FCS Playoffs Quarterfinal: South Dakota",
-        "equipo_visitante": "Tarleton State",
-        "probabilidades": {
-          "home": null,
-          "draw": null,
-          "away": 0.666,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": "Tarleton State, the only unbeaten team, will host South Dakota in the last quarterfinal.",
-          "h2h_resumen": null
-        },
-        "resumen": "The FCS football playoffs have advanced quickly, with the original 24-team field down to eight teams. Tarleton State, the only unbeaten team, will host South Dakota in the last quarterfinal.",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-16T08:24:05.605Z",
+      "capturado_en": "2026-12-16T19:18:16.836Z",
       "notas": null
     }
   ],
