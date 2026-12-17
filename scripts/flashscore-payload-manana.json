@@ -6,7 +6,7 @@
   "fecha_local": "2026-12-18",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-17T05:17:11-04:00",
+  "capturado_en": "2026-12-17T13:40:06-04:00",
   "total_partidos": 244,
   "partidos": [
     {
@@ -2582,6 +2582,34 @@
       "url": "http://m.flashscore.com.ve/partido/4v3kpp0T/?d=1"
     },
     {
+      "match_slug": "2026-12-18_sol_vs_asec-mimosas",
+      "deporte": "Fútbol",
+      "liga": "COSTA DE MARFIL: Ligue 1",
+      "fecha_local": "2026-12-18",
+      "hora_local": "11:30",
+      "estado": "Programado",
+      "equipo_local": "SOL",
+      "equipo_visitante": "ASEC Mimosas",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "nDq4jnEN",
+      "url": "http://m.flashscore.com.ve/partido/nDq4jnEN/?d=1"
+    },
+    {
       "match_slug": "2026-12-18_istra-1961_vs_osijek",
       "deporte": "Fútbol",
       "liga": "CROACIA: HNL",
@@ -4486,34 +4514,6 @@
       "url": "http://m.flashscore.com.ve/partido/U1SfeFdB/?d=1"
     },
     {
-      "match_slug": "2026-12-18_norwich-sub-21_vs_ipswich-sub-21",
-      "deporte": "Fútbol",
-      "liga": "INGLATERRA: Premier League 2",
-      "fecha_local": "2026-12-18",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Norwich Sub-21",
-      "equipo_visitante": "Ipswich Sub-21",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "xzvgXEfc",
-      "url": "http://m.flashscore.com.ve/partido/xzvgXEfc/?d=1"
-    },
-    {
       "match_slug": "2026-12-18_arsenal-sub-21_vs_manchester-sub-21",
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Premier League 2",
@@ -6110,6 +6110,34 @@
       "url": "http://m.flashscore.com.ve/partido/8hszD1Mk/?d=1"
     },
     {
+      "match_slug": "2026-12-18_korofina_vs_stade-malien",
+      "deporte": "Fútbol",
+      "liga": "MALI: Premiere Division",
+      "fecha_local": "2026-12-18",
+      "hora_local": "12:00",
+      "estado": "Programado",
+      "equipo_local": "Korofina",
+      "equipo_visitante": "Stade Malien",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "GxyxXMDL",
+      "url": "http://m.flashscore.com.ve/partido/GxyxXMDL/?d=1"
+    },
+    {
       "match_slug": "2026-12-18_diarra_vs_derby-academie",
       "deporte": "Fútbol",
       "liga": "MALI: Premiere Division",
@@ -6136,62 +6164,6 @@
       },
       "mid": "rPxUYrq9",
       "url": "http://m.flashscore.com.ve/partido/rPxUYrq9/?d=1"
-    },
-    {
-      "match_slug": "2026-12-18_korofina_vs_stade-malien",
-      "deporte": "Fútbol",
-      "liga": "MALI: Premiere Division",
-      "fecha_local": "2026-12-18",
-      "hora_local": "14:30",
-      "estado": "Programado",
-      "equipo_local": "Korofina",
-      "equipo_visitante": "Stade Malien",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "GxyxXMDL",
-      "url": "http://m.flashscore.com.ve/partido/GxyxXMDL/?d=1"
-    },
-    {
-      "match_slug": "2026-12-18_onze-createurs_vs_bougouba",
-      "deporte": "Fútbol",
-      "liga": "MALI: Premiere Division",
-      "fecha_local": "2026-12-18",
-      "hora_local": "12:00",
-      "estado": "Programado",
-      "equipo_local": "Onze Createurs",
-      "equipo_visitante": "Bougouba",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "CMe4INbS",
-      "url": "http://m.flashscore.com.ve/partido/CMe4INbS/?d=1"
     },
     {
       "match_slug": "2026-12-18_gzira_vs_victoria-wanderers",
@@ -6474,6 +6446,34 @@
       "url": "http://m.flashscore.com.ve/partido/IuQt7lC4/?d=1"
     },
     {
+      "match_slug": "2026-12-18_ea-guingamp-fra_vs_sm-caen-fra",
+      "deporte": "Fútbol",
+      "liga": "MUNDIAL: Amistosos de Clubs",
+      "fecha_local": "2026-12-18",
+      "hora_local": "12:00",
+      "estado": "Programado",
+      "equipo_local": "EA Guingamp (Fra)",
+      "equipo_visitante": "SM Caen (Fra)",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "6Nu6xzjd",
+      "url": "http://m.flashscore.com.ve/partido/6Nu6xzjd/?d=1"
+    },
+    {
       "match_slug": "2026-12-18_queretaro-mex_vs_puebla-mex",
       "deporte": "Fútbol",
       "liga": "MUNDIAL: Amistosos de Clubs",
@@ -6556,34 +6556,6 @@
       },
       "mid": "xUn0zOkA",
       "url": "http://m.flashscore.com.ve/partido/xUn0zOkA/?d=1"
-    },
-    {
-      "match_slug": "2026-12-18_rangers-int-l_vs_kano",
-      "deporte": "Fútbol",
-      "liga": "NIGERIA: NPFL",
-      "fecha_local": "2026-12-18",
-      "hora_local": "11:00",
-      "estado": "Programado",
-      "equipo_local": "Rangers Int'l",
-      "equipo_visitante": "Kano",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "pWatAekL",
-      "url": "http://m.flashscore.com.ve/partido/pWatAekL/?d=1"
     },
     {
       "match_slug": "2026-12-18_kebbi_vs_basira",
@@ -6948,6 +6920,34 @@
       },
       "mid": "O2rVvQEd",
       "url": "http://m.flashscore.com.ve/partido/O2rVvQEd/?d=1"
+    },
+    {
+      "match_slug": "2026-12-18_don-bosco_vs_sanga-balende",
+      "deporte": "Fútbol",
+      "liga": "RD CONGO: Ligue 1",
+      "fecha_local": "2026-12-18",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Don Bosco",
+      "equipo_visitante": "Sanga Balende",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "6mDXfXfc",
+      "url": "http://m.flashscore.com.ve/partido/6mDXfXfc/?d=1"
     },
     {
       "match_slug": "2026-12-18_al-hilal-omdurman_vs_mukura-victory-sports",
@@ -7430,7 +7430,7 @@
       "deporte": "Fútbol",
       "liga": "SUDÁN: Premier League",
       "fecha_local": "2026-12-18",
-      "hora_local": "10:00",
+      "hora_local": "09:00",
       "estado": "Programado",
       "equipo_local": "Al Merrikh El Girba",
       "equipo_visitante": "Al Mergheni",
@@ -7650,34 +7650,6 @@
       "url": "http://m.flashscore.com.ve/partido/SA1jwDho/?d=1"
     },
     {
-      "match_slug": "2026-12-18_eagles_vs_qpcc",
-      "deporte": "Fútbol",
-      "liga": "TRINIDAD Y TOBAGO: TT Premier League",
-      "fecha_local": "2026-12-18",
-      "hora_local": "18:00",
-      "estado": "Programado",
-      "equipo_local": "Eagles FC",
-      "equipo_visitante": "QPCC",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "Ai6dlw1n",
-      "url": "http://m.flashscore.com.ve/partido/Ai6dlw1n/?d=1"
-    },
-    {
       "match_slug": "2026-12-18_la-horquetta_vs_police",
       "deporte": "Fútbol",
       "liga": "TRINIDAD Y TOBAGO: TT Premier League",
@@ -7704,6 +7676,34 @@
       },
       "mid": "l27Cpe0B",
       "url": "http://m.flashscore.com.ve/partido/l27Cpe0B/?d=1"
+    },
+    {
+      "match_slug": "2026-12-18_qpcc_vs_eagles",
+      "deporte": "Fútbol",
+      "liga": "TRINIDAD Y TOBAGO: TT Premier League",
+      "fecha_local": "2026-12-18",
+      "hora_local": "18:00",
+      "estado": "Programado",
+      "equipo_local": "QPCC",
+      "equipo_visitante": "Eagles FC",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "Ai6dlw1n",
+      "url": "http://m.flashscore.com.ve/partido/Ai6dlw1n/?d=1"
     },
     {
       "match_slug": "2026-12-18_defence-force_vs_sando",
@@ -7734,14 +7734,14 @@
       "url": "http://m.flashscore.com.ve/partido/dSAKrZUN/?d=1"
     },
     {
-      "match_slug": "2026-12-18_morvant-caledonia_vs_point-fortin",
+      "match_slug": "2026-12-18_point-fortin_vs_morvant-caledonia",
       "deporte": "Fútbol",
       "liga": "TRINIDAD Y TOBAGO: TT Premier League",
       "fecha_local": "2026-12-18",
       "hora_local": "20:00",
       "estado": "Programado",
-      "equipo_local": "Morvant Caledonia Utd",
-      "equipo_visitante": "Point Fortin",
+      "equipo_local": "Point Fortin",
+      "equipo_visitante": "Morvant Caledonia Utd",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,

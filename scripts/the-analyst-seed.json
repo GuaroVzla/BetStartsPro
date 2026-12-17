@@ -7,6 +7,61 @@
   "total_registros": 20,
   "registros": [
     {
+      "articulo_id": "83282",
+      "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
+      "url": "https://theanalyst.com/articles/premier-league-match-predictions",
+      "fecha_publicacion": "2026-12-17T16:33:36.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 16 of the 2026-27 season. ",
+      "insight": null,
+      "capturado_en": "2026-12-17T17:40:11.205Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "273490",
+      "titulo": "Liverpool vs Tottenham Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/liverpool-vs-tottenham-hotspur-prediction-premier-league-preview-12-26",
+      "fecha_publicacion": "2026-12-17T15:38:35.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Liverpool",
+      "equipo_visitante": "Tottenham",
+      "resumen": "We look ahead to Saturday’s Premier League game at Anfield with our Liverpool vs Tottenham Hotspur prediction and preview. ",
+      "insight": {
+        "match_slug": "2026-12-17_liverpool_vs_tottenham",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Liverpool",
+        "equipo_visitante": "Tottenham",
+        "probabilidades": {
+          "home": 0.531,
+          "draw": 0.24,
+          "away": 0.229,
+          "inferidas": [
+            "away"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Liverpool vs Tottenham Head-to-Head Liverpool have lost just two of their last 27 Premier League games against Spurs (W18 D7) and have failed to score in just one of their last 28, a 0-0 draw in Jürgen Klopp’s first game in October 2015."
+        },
+        "resumen": "We look ahead to Saturday’s Premier League game at Anfield with our Liverpool vs Tottenham Hotspur prediction and preview. ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-17T17:40:11.208Z",
+      "notas": null
+    },
+    {
       "articulo_id": "273277",
       "titulo": "2026 Week 15 NFL Predictions",
       "url": "https://theanalyst.com/articles/2026-week-15-nfl-predictions",
@@ -17,7 +72,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 15 games of the 2026 NFL season . ",
       "insight": null,
-      "capturado_en": "2026-12-17T09:17:15.737Z",
+      "capturado_en": "2026-12-17T17:40:11.208Z",
       "notas": null
     },
     {
@@ -31,7 +86,7 @@
       "equipo_visitante": null,
       "resumen": "With the 2027 FIFA Women’s World Cup draw complete, the Opta supercomputer reveals that Spain are its early favourites to be crowned world champions in Brazil next summer. ",
       "insight": null,
-      "capturado_en": "2026-12-17T09:17:15.737Z",
+      "capturado_en": "2026-12-17T17:40:11.208Z",
       "notas": null
     },
     {
@@ -70,7 +125,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-17T09:17:15.741Z",
+      "capturado_en": "2026-12-17T17:40:11.209Z",
       "notas": null
     },
     {
@@ -109,7 +164,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-17T09:17:15.742Z",
+      "capturado_en": "2026-12-17T17:40:11.209Z",
       "notas": null
     },
     {
@@ -123,7 +178,7 @@
       "equipo_visitante": "South Dakota State",
       "resumen": "One of the goals for South Dakota and South Dakota State each season is to beat each other in their rivalry. This time, it’s different: A spot in the FCS championship game is on the line. ",
       "insight": null,
-      "capturado_en": "2026-12-17T09:17:15.742Z",
+      "capturado_en": "2026-12-17T17:40:11.209Z",
       "notas": null
     },
     {
@@ -137,7 +192,7 @@
       "equipo_visitante": null,
       "resumen": "Who will make it through to the semi-finals of the 2026-27 League Cup, and which team does the Opta supercomputer fancy to go all the way? ",
       "insight": null,
-      "capturado_en": "2026-12-17T09:17:15.742Z",
+      "capturado_en": "2026-12-17T17:40:11.209Z",
       "notas": null
     },
     {
@@ -151,7 +206,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our UEFA Women’s Champions League match predictions for Matchday 6 of 2026-27. ",
       "insight": null,
-      "capturado_en": "2026-12-17T09:17:15.742Z",
+      "capturado_en": "2026-12-17T17:40:11.210Z",
       "notas": null
     },
     {
@@ -165,7 +220,7 @@
       "equipo_visitante": null,
       "resumen": "The UEFA Women’s Champions League returns for the final matchday of the league phase on Wednesday. What are the key stories you should be keeping an eye on? ",
       "insight": null,
-      "capturado_en": "2026-12-17T09:17:15.743Z",
+      "capturado_en": "2026-12-17T17:40:11.210Z",
       "notas": null
     },
     {
@@ -179,7 +234,7 @@
       "equipo_visitante": null,
       "resumen": "Manchester United could be bottom of the Premier League on Christmas Day. The Red Devils surely can’t be relegated from the top flight, can they? ",
       "insight": null,
-      "capturado_en": "2026-12-17T09:17:15.743Z",
+      "capturado_en": "2026-12-17T17:40:11.210Z",
       "notas": null
     },
     {
@@ -193,7 +248,7 @@
       "equipo_visitante": null,
       "resumen": "Using the Opta projection model, we break down the chances of each team advancing by round in the College Football Playoff. ",
       "insight": null,
-      "capturado_en": "2026-12-17T09:17:15.743Z",
+      "capturado_en": "2026-12-17T17:40:11.210Z",
       "notas": null
     },
     {
@@ -207,7 +262,7 @@
       "equipo_visitante": null,
       "resumen": "Which teams will be relegated from the Premier League this season? Stay up to date with our live Opta supercomputer predictions for the 2026-27 Premier League relegation battle. ",
       "insight": null,
-      "capturado_en": "2026-12-17T09:17:15.743Z",
+      "capturado_en": "2026-12-17T17:40:11.210Z",
       "notas": null
     },
     {
@@ -246,7 +301,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-17T09:17:15.743Z",
+      "capturado_en": "2026-12-17T17:40:11.210Z",
       "notas": null
     },
     {
@@ -285,7 +340,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-17T09:17:15.744Z",
+      "capturado_en": "2026-12-17T17:40:11.213Z",
       "notas": null
     },
     {
@@ -299,7 +354,7 @@
       "equipo_visitante": null,
       "resumen": "Lazio and Roma both sit in the top two of Serie A this late into a season for the first time since either of them last won the Scudetto 26 years ago. When they face off in the Derby della Capitale on Sunday, there will be more than just bragging rights on the ",
       "insight": null,
-      "capturado_en": "2026-12-17T09:17:15.744Z",
+      "capturado_en": "2026-12-17T17:40:11.213Z",
       "notas": null
     },
     {
@@ -338,7 +393,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-17T09:17:15.748Z",
+      "capturado_en": "2026-12-17T17:40:11.214Z",
       "notas": null
     },
     {
@@ -377,7 +432,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-17T09:17:15.748Z",
+      "capturado_en": "2026-12-17T17:40:11.214Z",
       "notas": null
     },
     {
@@ -416,7 +471,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-17T09:17:15.749Z",
+      "capturado_en": "2026-12-17T17:40:11.214Z",
       "notas": null
     },
     {
@@ -455,60 +510,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-17T09:17:15.749Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272377",
-      "titulo": "Lazio vs Roma Prediction: Serie A Derby della Capitale Preview",
-      "url": "https://theanalyst.com/articles/lazio-vs-roma-prediction-serie-a-derby-della-capitale-preview-december-2026",
-      "fecha_publicacion": "2026-12-10T17:16:36.000Z",
-      "tipo": "match_preview",
-      "liga": "Serie A Derby della Capitale",
-      "equipo_local": "Lazio",
-      "equipo_visitante": "Roma",
-      "resumen": "Rome’s two giants will face off on Sunday, with top spot in Serie A at stake. Here, we look ahead to the game with our Lazio vs Roma prediction and preview. ",
-      "insight": {
-        "match_slug": "2026-12-10_lazio_vs_roma",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Serie A Derby della Capitale",
-        "equipo_local": "Lazio",
-        "equipo_visitante": "Roma",
-        "probabilidades": {
-          "home": 0.291,
-          "draw": 0.258,
-          "away": 0.452,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": "If Lazio avoid defeat, they would become only the fourth team in the last decade to go unbeaten through the first 15 games of a Serie A campaign, after Inter in 2017-18, Juventus i",
-          "racha_visitante": "Roma, who only saw their unbeaten start halted last time out, are just three points behind them in second.",
-          "h2h_resumen": "Lazio vs Roma Head-to-Head Sunday’s game will be the 165 th Derby della Capitale in Serie A history, with Roma winning 60 of the previous 164, while Lazio have won 42 and the teams have played out 62 draws."
-        },
-        "resumen": "Rome’s two giants will face off on Sunday, with top spot in Serie A at stake. Here, we look ahead to the game with our Lazio vs Roma prediction and preview. ",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-17T09:17:15.750Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "258231",
-      "titulo": "WSL Match Predictions: The Opta Supercomputer’s Picks for This Week",
-      "url": "https://theanalyst.com/articles/wsl-match-predictions",
-      "fecha_publicacion": "2026-12-10T15:23:15.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "The WSL is back after the international break. . With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 12 of the 2026-27 season. ",
-      "insight": null,
-      "capturado_en": "2026-12-17T09:17:15.750Z",
+      "capturado_en": "2026-12-17T17:40:11.214Z",
       "notas": null
     }
   ],
