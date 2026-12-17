@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-16",
   "dia": "hoy",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-16T15:18:14-04:00",
-  "total_partidos": 157,
+  "capturado_en": "2026-12-16T21:43:36-04:00",
+  "total_partidos": 155,
   "partidos": [
     {
       "match_slug": "2026-12-16_fortuna-dusseldorf-ii_vs_baumberg",
@@ -27,48 +27,48 @@
         "posicion_local": 2,
         "posicion_visitante": 12,
         "tabla_local": {
-          "jugados": 15,
-          "ganados": 9,
+          "jugados": 16,
+          "ganados": 10,
           "empates": 4,
           "perdidos": 2,
-          "goles_favor": 33,
-          "goles_contra": 15,
-          "puntos": 31
+          "goles_favor": 36,
+          "goles_contra": 17,
+          "puntos": 34
         },
         "tabla_visitante": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 5,
           "empates": 6,
-          "perdidos": 4,
-          "goles_favor": 26,
-          "goles_contra": 25,
+          "perdidos": 5,
+          "goles_favor": 28,
+          "goles_contra": 28,
           "puntos": 21
         },
         "racha_local_ultimos_5": [
           "V",
+          "V",
           "E",
           "V",
-          "V",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "E",
-          "E",
-          "D",
-          "D",
           "V"
         ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "E",
+          "E",
+          "D",
+          "D"
+        ],
         "goles_local_ultimos_5": {
-          "favor": 11,
-          "contra": 5,
+          "favor": 13,
+          "contra": 6,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 5,
-          "contra": 6,
+          "contra": 8,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 2 H2H: Fortuna Düsseldorf II 1-1 Baumberg; Fortuna Düsseldorf II 3-0 Baumberg"
+        "h2h_resumen": "Últimos 3 H2H: Fortuna Düsseldorf II 3-2 Baumberg; Fortuna Düsseldorf II 1-1 Baumberg; Fortuna Düsseldorf II 3-0 Baumberg"
       },
       "mid": "jo6ss0cf",
       "url": "http://m.flashscore.com.ve/partido/jo6ss0cf/?d=0"
@@ -1038,8 +1038,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Challenger Pro League",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Beerschot VA",
       "equipo_visitante": "Club Brujas Sub-23",
       "cuotas_1x2": {
@@ -1051,48 +1051,48 @@
         "posicion_local": 1,
         "posicion_visitante": 12,
         "tabla_local": {
-          "jugados": 13,
-          "ganados": 12,
+          "jugados": 14,
+          "ganados": 13,
           "empates": 0,
           "perdidos": 1,
-          "goles_favor": 36,
+          "goles_favor": 40,
           "goles_contra": 12,
-          "puntos": 36
+          "puntos": 39
         },
         "tabla_visitante": {
-          "jugados": 12,
+          "jugados": 13,
           "ganados": 3,
           "empates": 4,
-          "perdidos": 5,
+          "perdidos": 6,
           "goles_favor": 18,
-          "goles_contra": 25,
+          "goles_contra": 29,
           "puntos": 13
         },
         "racha_local_ultimos_5": [
           "V",
-          "D",
           "V",
+          "D",
           "V",
           "V"
         ],
         "racha_visitante_ultimos_5": [
           "D",
+          "D",
           "V",
           "E",
-          "D",
           "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 13,
-          "contra": 9,
+          "favor": 15,
+          "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 7,
+          "favor": 4,
           "contra": 12,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Beerschot VA 2-1 Club Brujas Sub-23; Club Brujas Sub-23 3-1 Beerschot VA; Beerschot VA 3-0 Club Brujas Sub-23"
+        "h2h_resumen": "Últimos 3 H2H: Beerschot VA 4-0 Club Brujas Sub-23; Beerschot VA 2-1 Club Brujas Sub-23; Club Brujas Sub-23 3-1 Beerschot VA"
       },
       "mid": "M3mhXNX0",
       "url": "http://m.flashscore.com.ve/partido/M3mhXNX0/?d=0"
@@ -1102,8 +1102,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: National Division 1 - ACFF",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "OC Charleroi",
       "equipo_visitante": "Union Rochefortoise",
       "cuotas_1x2": {
@@ -1113,50 +1113,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 7,
-        "posicion_visitante": 5,
+        "posicion_visitante": 2,
         "tabla_local": {
-          "jugados": 16,
+          "jugados": 17,
           "ganados": 7,
           "empates": 5,
-          "perdidos": 4,
+          "perdidos": 5,
           "goles_favor": 26,
-          "goles_contra": 28,
+          "goles_contra": 29,
           "puntos": 26
         },
         "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 8,
+          "jugados": 16,
+          "ganados": 9,
           "empates": 4,
           "perdidos": 3,
-          "goles_favor": 31,
+          "goles_favor": 32,
           "goles_contra": 14,
-          "puntos": 28
+          "puntos": 31
         },
         "racha_local_ultimos_5": [
+          "D",
           "E",
           "V",
           "V",
-          "V",
-          "E"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
           "V",
           "V",
           "V",
-          "D",
-          "E"
+          "V",
+          "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 12,
+          "favor": 11,
           "contra": 6,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 10,
-          "contra": 4,
+          "contra": 3,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Union Rochefortoise 4-0 OC Charleroi; Union Rochefortoise 1-1 OC Charleroi; OC Charleroi 0-2 Union Rochefortoise"
+        "h2h_resumen": "Últimos 3 H2H: OC Charleroi 0-1 Union Rochefortoise; Union Rochefortoise 4-0 OC Charleroi; Union Rochefortoise 1-1 OC Charleroi"
       },
       "mid": "ruP7q1Z9",
       "url": "http://m.flashscore.com.ve/partido/ruP7q1Z9/?d=0"
@@ -1182,29 +1182,29 @@
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
           "D",
+          "D",
           "E",
-          "V",
-          "D",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "D",
-          "V",
           "V",
           "D"
         ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "V",
+          "D",
+          "V",
+          "V"
+        ],
         "goles_local_ultimos_5": {
           "favor": 9,
-          "contra": 8,
+          "contra": 11,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 5,
+          "favor": 11,
+          "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Mineros Potosi 1-4 Academia del Balompie"
       },
       "mid": "fo3ZA02D",
       "url": "http://m.flashscore.com.ve/partido/fo3ZA02D/?d=0"
@@ -1229,30 +1229,30 @@
         "tabla_local": null,
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
+          "E",
           "V",
           "D",
           "E",
-          "E",
-          "V"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "V",
-          "V",
-          "D",
           "E"
         ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "V",
+          "V",
+          "V",
+          "D"
+        ],
         "goles_local_ultimos_5": {
-          "favor": 7,
+          "favor": 5,
           "contra": 5,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 6,
+          "favor": 7,
+          "contra": 5,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Ferroviaria F 0-0 Palmeiras F; Ferroviaria F 2-1 Palmeiras F; Palmeiras F 1-1 Ferroviaria F"
+        "h2h_resumen": "Últimos 3 H2H: Palmeiras F 1-1 Ferroviaria F; Ferroviaria F 0-0 Palmeiras F; Ferroviaria F 2-1 Palmeiras F"
       },
       "mid": "S84r0CoB",
       "url": "http://m.flashscore.com.ve/partido/S84r0CoB/?d=0"
@@ -1438,8 +1438,8 @@
       "deporte": "Fútbol",
       "liga": "COLOMBIA: Primera A - Clausura - Playoffs",
       "fecha_local": "2026-12-16",
-      "hora_local": "20:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Atl. Bucaramanga",
       "equipo_visitante": "Ind. Santa Fe",
       "cuotas_1x2": {
@@ -1662,8 +1662,8 @@
       "deporte": "Fútbol",
       "liga": "EGIPTO: Premier League",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Al Masry",
       "equipo_visitante": "Ghazl El Mahallah",
       "cuotas_1x2": {
@@ -1673,50 +1673,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 11,
-        "posicion_visitante": 14,
+        "posicion_visitante": 13,
         "tabla_local": {
-          "jugados": 10,
+          "jugados": 11,
           "ganados": 3,
-          "empates": 4,
+          "empates": 5,
           "perdidos": 3,
-          "goles_favor": 11,
-          "goles_contra": 11,
-          "puntos": 13
+          "goles_favor": 13,
+          "goles_contra": 13,
+          "puntos": 14
         },
         "tabla_visitante": {
-          "jugados": 10,
+          "jugados": 11,
           "ganados": 3,
-          "empates": 1,
+          "empates": 2,
           "perdidos": 6,
-          "goles_favor": 7,
-          "goles_contra": 13,
-          "puntos": 10
+          "goles_favor": 9,
+          "goles_contra": 15,
+          "puntos": 11
         },
         "racha_local_ultimos_5": [
           "E",
+          "E",
           "V",
           "V",
-          "V",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "D",
-          "V",
-          "D",
           "V"
         ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "D",
+          "D",
+          "V",
+          "D"
+        ],
         "goles_local_ultimos_5": {
-          "favor": 8,
-          "contra": 2,
+          "favor": 10,
+          "contra": 4,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 5,
-          "contra": 7,
+          "favor": 6,
+          "contra": 9,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Al Masry 2-1 Ghazl El Mahallah; Ghazl El Mahallah 0-0 Al Masry; Ghazl El Mahallah 1-0 Al Masry"
+        "h2h_resumen": "Últimos 3 H2H: Al Masry 2-2 Ghazl El Mahallah; Al Masry 2-1 Ghazl El Mahallah; Ghazl El Mahallah 0-0 Al Masry"
       },
       "mid": "4KEbyv6D",
       "url": "http://m.flashscore.com.ve/partido/4KEbyv6D/?d=0"
@@ -1726,8 +1726,8 @@
       "deporte": "Fútbol",
       "liga": "EGIPTO: Premier League",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Enppi",
       "equipo_visitante": "El Gaish",
       "cuotas_1x2": {
@@ -1739,48 +1739,48 @@
         "posicion_local": 12,
         "posicion_visitante": 15,
         "tabla_local": {
-          "jugados": 10,
-          "ganados": 3,
+          "jugados": 11,
+          "ganados": 4,
           "empates": 2,
           "perdidos": 5,
-          "goles_favor": 14,
+          "goles_favor": 15,
           "goles_contra": 18,
-          "puntos": 11
+          "puntos": 14
         },
         "tabla_visitante": {
-          "jugados": 10,
+          "jugados": 11,
           "ganados": 2,
           "empates": 4,
-          "perdidos": 4,
+          "perdidos": 5,
           "goles_favor": 7,
-          "goles_contra": 13,
+          "goles_contra": 14,
           "puntos": 10
         },
         "racha_local_ultimos_5": [
+          "V",
           "E",
           "V",
           "V",
-          "V",
-          "E"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
-          "E",
-          "E",
-          "E",
           "D",
-          "E"
+          "E",
+          "E",
+          "E",
+          "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 8,
+          "favor": 9,
           "contra": 4,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 2,
-          "contra": 3,
+          "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Enppi 2-1 El Gaish; El Gaish 1-1 Enppi; El Gaish 1-1 Enppi"
+        "h2h_resumen": "Últimos 3 H2H: Enppi 1-0 El Gaish; Enppi 2-1 El Gaish; El Gaish 1-1 Enppi"
       },
       "mid": "dfBjw0y1",
       "url": "http://m.flashscore.com.ve/partido/dfBjw0y1/?d=0"
@@ -1854,8 +1854,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Copa del Rey",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Castellón",
       "equipo_visitante": "Albacete",
       "cuotas_1x2": {
@@ -1873,26 +1873,26 @@
           "V",
           "V",
           "V",
-          "E"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
+          "D",
           "E",
           "E",
           "V",
-          "V",
-          "D"
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 12,
-          "contra": 1,
+          "favor": 15,
+          "contra": 2,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 9,
-          "contra": 5,
+          "favor": 10,
+          "contra": 7,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Castellón 2-0 Albacete; Albacete 1-1 Castellón; Castellón 0-1 Albacete"
+        "h2h_resumen": "Últimos 3 H2H: Castellón 3-1 Albacete; Castellón 2-0 Albacete; Albacete 1-1 Castellón"
       },
       "mid": "ANAEjQzJ",
       "url": "http://m.flashscore.com.ve/partido/ANAEjQzJ/?d=0"
@@ -1902,8 +1902,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Copa del Rey",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Girona",
       "equipo_visitante": "Alavés",
       "cuotas_1x2": {
@@ -1917,30 +1917,30 @@
         "tabla_local": null,
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
+          "D",
           "E",
           "V",
           "V",
-          "D",
-          "V"
+          "D"
         ],
         "racha_visitante_ultimos_5": [
-          "E",
-          "E",
           "V",
+          "E",
+          "E",
           "V",
           "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 9,
-          "contra": 6,
+          "favor": 7,
+          "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 12,
-          "contra": 7,
+          "contra": 6,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Girona 0-1 Alavés; Alavés 2-2 Girona; Girona 1-0 Alavés"
+        "h2h_resumen": "Últimos 3 H2H: Girona 0-3 Alavés; Girona 0-1 Alavés; Alavés 2-2 Girona"
       },
       "mid": "nNfn5PkC",
       "url": "http://m.flashscore.com.ve/partido/nNfn5PkC/?d=0"
@@ -1950,8 +1950,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Copa del Rey",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Reus FCR",
       "equipo_visitante": "Real Sociedad",
       "cuotas_1x2": {
@@ -1965,16 +1965,16 @@
         "tabla_local": null,
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
+          "D",
           "E",
           "E",
           "V",
-          "E",
-          "D"
+          "E"
         ],
         "racha_visitante_ultimos_5": [
           "V",
           "V",
-          "D",
+          "V",
           "D",
           "D"
         ],
@@ -1985,10 +1985,10 @@
         },
         "goles_visitante_ultimos_5": {
           "favor": 8,
-          "contra": 13,
+          "contra": 10,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 1 H2H: Reus FCR 0-2 Real Sociedad"
+        "h2h_resumen": "Últimos 2 H2H: Reus FCR 1-2 Real Sociedad; Reus FCR 0-2 Real Sociedad"
       },
       "mid": "SrFRu9M0",
       "url": "http://m.flashscore.com.ve/partido/SrFRu9M0/?d=0"
@@ -2014,29 +2014,29 @@
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
           "D",
+          "D",
           "E",
           "V",
-          "V",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "E",
-          "E",
-          "D",
-          "D",
           "V"
         ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "E",
+          "E",
+          "D",
+          "D"
+        ],
         "goles_local_ultimos_5": {
-          "favor": 4,
-          "contra": 3,
+          "favor": 2,
+          "contra": 6,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 12,
-          "contra": 13,
+          "favor": 14,
+          "contra": 11,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Arosa SC 0-5 Atlético de Madrid"
       },
       "mid": "jgEbf8yf",
       "url": "http://m.flashscore.com.ve/partido/jgEbf8yf/?d=0"
@@ -2062,29 +2062,29 @@
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
           "D",
+          "D",
           "E",
           "V",
-          "V",
-          "D"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
+          "V",
           "E",
           "V",
           "V",
-          "D",
           "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 9,
-          "contra": 7,
+          "favor": 10,
+          "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 12,
+          "favor": 9,
+          "contra": 10,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Deportivo de A Coruña 3-1 Mirandés; Mirandés 1-5 Deportivo de A Coruña; Mirandés 2-2 Deportivo de A Coruña"
+        "h2h_resumen": "Últimos 3 H2H: Mirandés 1-2 Deportivo de A Coruña; Deportivo de A Coruña 3-1 Mirandés; Mirandés 1-5 Deportivo de A Coruña"
       },
       "mid": "O6C6hn66",
       "url": "http://m.flashscore.com.ve/partido/O6C6hn66/?d=0"
@@ -2110,29 +2110,29 @@
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
           "V",
+          "V",
           "D",
           "E",
-          "E",
-          "D"
+          "E"
         ],
         "racha_visitante_ultimos_5": [
           "D",
+          "D",
           "V",
           "V",
-          "E",
-          "V"
+          "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 4,
-          "contra": 5,
+          "favor": 6,
+          "contra": 4,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 7,
-          "contra": 6,
+          "contra": 8,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 2 H2H: Osasuna 3-0 Rayo Majadahonda; Rayo Majadahonda 1-1 Osasuna"
+        "h2h_resumen": "Últimos 3 H2H: Rayo Majadahonda 2-1 Osasuna; Osasuna 3-0 Rayo Majadahonda; Rayo Majadahonda 1-1 Osasuna"
       },
       "mid": "YalW87jm",
       "url": "http://m.flashscore.com.ve/partido/YalW87jm/?d=0"
@@ -2158,17 +2158,17 @@
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
           "D",
+          "D",
           "V",
           "V",
-          "V",
-          "D"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
+          "V",
           "E",
           "V",
           "V",
-          "E",
-          "V"
+          "E"
         ],
         "goles_local_ultimos_5": {
           "favor": 10,
@@ -2176,11 +2176,11 @@
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 9,
-          "contra": 3,
+          "favor": 10,
+          "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Sant Andreu 1-2 Valencia"
       },
       "mid": "QgBL6xRG",
       "url": "http://m.flashscore.com.ve/partido/QgBL6xRG/?d=0"
@@ -2190,8 +2190,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Liga F",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Costa Adeje Tenerife F",
       "equipo_visitante": "Alavés F",
       "cuotas_1x2": {
@@ -2200,51 +2200,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 8,
+        "posicion_local": 6,
         "posicion_visitante": 14,
         "tabla_local": {
-          "jugados": 13,
-          "ganados": 5,
+          "jugados": 14,
+          "ganados": 6,
           "empates": 3,
           "perdidos": 5,
-          "goles_favor": 17,
+          "goles_favor": 18,
           "goles_contra": 19,
-          "puntos": 18
+          "puntos": 21
         },
         "tabla_visitante": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 3,
           "empates": 3,
-          "perdidos": 7,
+          "perdidos": 8,
           "goles_favor": 13,
-          "goles_contra": 22,
+          "goles_contra": 23,
           "puntos": 12
         },
         "racha_local_ultimos_5": [
+          "V",
           "E",
           "D",
           "D",
-          "V",
           "V"
         ],
         "racha_visitante_ultimos_5": [
           "D",
-          "E",
           "D",
           "E",
-          "V"
+          "D",
+          "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 5,
+          "favor": 4,
           "contra": 5,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 8,
+          "favor": 6,
           "contra": 10,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Alavés F 1-2 Costa Adeje Tenerife F; Alavés F 0-3 Costa Adeje Tenerife F; Alavés F 1-1 Costa Adeje Tenerife F"
+        "h2h_resumen": "Últimos 3 H2H: Costa Adeje Tenerife F 1-0 Alavés F; Alavés F 1-2 Costa Adeje Tenerife F; Alavés F 0-3 Costa Adeje Tenerife F"
       },
       "mid": "MuyUKLGk",
       "url": "http://m.flashscore.com.ve/partido/MuyUKLGk/?d=0"
@@ -2264,8 +2264,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 6,
-        "posicion_visitante": 3,
+        "posicion_local": 7,
+        "posicion_visitante": 4,
         "tabla_local": {
           "jugados": 9,
           "ganados": 3,
@@ -2550,8 +2550,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Premier League International Cup",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Nottingham Forest Sub-21",
       "equipo_visitante": "Real Sociedad B",
       "cuotas_1x2": {
@@ -3278,8 +3278,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Women's League Cup",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Aston Villa F",
       "equipo_visitante": "Sheffield Utd F",
       "cuotas_1x2": {
@@ -3306,8 +3306,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Women's League Cup",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Birmingham F",
       "equipo_visitante": "Nottingham Forest F",
       "cuotas_1x2": {
@@ -3334,8 +3334,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Women's League Cup",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Burnley F",
       "equipo_visitante": "Liverpool F",
       "cuotas_1x2": {
@@ -3362,8 +3362,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Women's League Cup",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Crystal Palace F",
       "equipo_visitante": "Wolverhampton F",
       "cuotas_1x2": {
@@ -3390,8 +3390,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Women's League Cup",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Ipswich F",
       "equipo_visitante": "Tottenham F",
       "cuotas_1x2": {
@@ -3418,8 +3418,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Women's League Cup",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Leicester F",
       "equipo_visitante": "Charlton F",
       "cuotas_1x2": {
@@ -3446,8 +3446,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Women's League Cup",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "London City Lionesses F",
       "equipo_visitante": "Bristol City F",
       "cuotas_1x2": {
@@ -3474,8 +3474,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Women's League Cup",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Newcastle F",
       "equipo_visitante": "Manchester Utd F",
       "cuotas_1x2": {
@@ -3502,8 +3502,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Women's League Cup",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Southampton F",
       "equipo_visitante": "Brighton F",
       "cuotas_1x2": {
@@ -3530,8 +3530,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Women's League Cup",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Sunderland F",
       "equipo_visitante": "Everton F",
       "cuotas_1x2": {
@@ -3558,8 +3558,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Women's League Cup",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Watford F",
       "equipo_visitante": "West Ham F",
       "cuotas_1x2": {
@@ -4506,34 +4506,6 @@
       "url": "http://m.flashscore.com.ve/partido/SSSQZene/?d=0"
     },
     {
-      "match_slug": "2026-12-16_naivas_vs_nairobi",
-      "deporte": "Fútbol",
-      "liga": "KENIA: Super League",
-      "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
-      "equipo_local": "Naivas FC",
-      "equipo_visitante": "Nairobi City",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "KtIDwlG5",
-      "url": "http://m.flashscore.com.ve/partido/KtIDwlG5/?d=0"
-    },
-    {
       "match_slug": "2026-12-16_villa_vs_machokha",
       "deporte": "Fútbol",
       "liga": "LESOTO: Premier League",
@@ -4650,7 +4622,7 @@
       "deporte": "Fútbol",
       "liga": "MUNDIAL: Amistosos de Clubs",
       "fecha_local": "2026-12-16",
-      "hora_local": "18:00",
+      "hora_local": "13:00",
       "estado": "Programado",
       "equipo_local": "Atlético de San Luis (Mex)",
       "equipo_visitante": "Atlante (Mex)",
@@ -4790,8 +4762,8 @@
       "deporte": "Fútbol",
       "liga": "PAÍSES BAJOS: KNVB Beker",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:45",
+      "estado": "Programado",
       "equipo_local": "GVVV",
       "equipo_visitante": "Feyenoord",
       "cuotas_1x2": {
@@ -4818,8 +4790,8 @@
       "deporte": "Fútbol",
       "liga": "PAÍSES BAJOS: KNVB Beker",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Hoek",
       "equipo_visitante": "AZ Alkmaar",
       "cuotas_1x2": {
@@ -4874,8 +4846,8 @@
       "deporte": "Fútbol",
       "liga": "POLONIA: Ekstraklasa",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Jagiellonia",
       "equipo_visitante": "Pogon Szczecin",
       "cuotas_1x2": {
@@ -4930,8 +4902,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Taça de Portugal",
       "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Marítimo",
       "equipo_visitante": "Lusitania FC",
       "cuotas_1x2": {
@@ -5624,34 +5596,6 @@
       },
       "mid": "Q7lSPgS8",
       "url": "http://m.flashscore.com.ve/partido/Q7lSPgS8/?d=0"
-    },
-    {
-      "match_slug": "2026-12-16_mutondo-stars_vs_green-buffaloes",
-      "deporte": "Fútbol",
-      "liga": "ZAMBIA: Super League",
-      "fecha_local": "2026-12-16",
-      "hora_local": null,
-      "estado": "En Vivo",
-      "equipo_local": "Mutondo Stars",
-      "equipo_visitante": "Green Buffaloes",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "KIqaMldc",
-      "url": "http://m.flashscore.com.ve/partido/KIqaMldc/?d=0"
     }
   ]
 }

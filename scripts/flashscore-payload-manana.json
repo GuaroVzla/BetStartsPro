@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-17",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-16T15:18:14-04:00",
-  "total_partidos": 113,
+  "capturado_en": "2026-12-16T21:43:36-04:00",
+  "total_partidos": 115,
   "partidos": [
     {
       "match_slug": "2026-12-17_al-riyadh_vs_al-ittihad",
@@ -3369,6 +3369,34 @@
       "url": "http://m.flashscore.com.ve/partido/U7FhjRaB/?d=1"
     },
     {
+      "match_slug": "2026-12-17_naivas_vs_nairobi",
+      "deporte": "Fútbol",
+      "liga": "KENIA: Super League",
+      "fecha_local": "2026-12-17",
+      "hora_local": "08:30",
+      "estado": "Programado",
+      "equipo_local": "Naivas FC",
+      "equipo_visitante": "Nairobi City",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "KtIDwlG5",
+      "url": "http://m.flashscore.com.ve/partido/KtIDwlG5/?d=1"
+    },
+    {
       "match_slug": "2026-12-17_al-arabi_vs_al-salmiya",
       "deporte": "Fútbol",
       "liga": "KUWAIT: Premier League",
@@ -4515,6 +4543,34 @@
       },
       "mid": "zDMGXoN9",
       "url": "http://m.flashscore.com.ve/partido/zDMGXoN9/?d=1"
+    },
+    {
+      "match_slug": "2026-12-17_mutondo-stars_vs_green-buffaloes",
+      "deporte": "Fútbol",
+      "liga": "ZAMBIA: Super League",
+      "fecha_local": "2026-12-17",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Mutondo Stars",
+      "equipo_visitante": "Green Buffaloes",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "KIqaMldc",
+      "url": "http://m.flashscore.com.ve/partido/KIqaMldc/?d=1"
     }
   ]
 }
