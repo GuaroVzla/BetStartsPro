@@ -6,7 +6,7 @@
   "fecha_local": "2026-12-18",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-17T13:40:06-04:00",
+  "capturado_en": "2026-12-17T17:47:56-04:00",
   "total_partidos": 244,
   "partidos": [
     {
@@ -6474,6 +6474,34 @@
       "url": "http://m.flashscore.com.ve/partido/6Nu6xzjd/?d=1"
     },
     {
+      "match_slug": "2026-12-18_ser-caxias-bra_vs_camboriu-bra",
+      "deporte": "Fútbol",
+      "liga": "MUNDIAL: Amistosos de Clubs",
+      "fecha_local": "2026-12-18",
+      "hora_local": "14:30",
+      "estado": "Programado",
+      "equipo_local": "SER Caxias (Bra)",
+      "equipo_visitante": "Camboriu (Bra)",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "0Ethntvh",
+      "url": "http://m.flashscore.com.ve/partido/0Ethntvh/?d=1"
+    },
+    {
       "match_slug": "2026-12-18_queretaro-mex_vs_puebla-mex",
       "deporte": "Fútbol",
       "liga": "MUNDIAL: Amistosos de Clubs",
@@ -6500,34 +6528,6 @@
       },
       "mid": "EqZ6Cq1d",
       "url": "http://m.flashscore.com.ve/partido/EqZ6Cq1d/?d=1"
-    },
-    {
-      "match_slug": "2026-12-18_ser-caxias-bra_vs_camboriu-bra",
-      "deporte": "Fútbol",
-      "liga": "MUNDIAL: Amistosos de Clubs",
-      "fecha_local": "2026-12-18",
-      "hora_local": "17:00",
-      "estado": "Programado",
-      "equipo_local": "SER Caxias (Bra)",
-      "equipo_visitante": "Camboriu (Bra)",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "0Ethntvh",
-      "url": "http://m.flashscore.com.ve/partido/0Ethntvh/?d=1"
     },
     {
       "match_slug": "2026-12-18_asgnn_vs_as-uam",

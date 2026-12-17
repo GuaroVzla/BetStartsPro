@@ -7,6 +7,47 @@
   "total_registros": 20,
   "registros": [
     {
+      "articulo_id": "273377",
+      "titulo": "Vancouver Whitecaps vs New England Revolution: 2026 MLS Cup Final Preview",
+      "url": "https://theanalyst.com/articles/vancouver-whitecaps-vs-new-england-revolution-2026-mls-cup-final-prediction",
+      "fecha_publicacion": "2026-12-17T18:19:15.000Z",
+      "tipo": "stats",
+      "liga": "2026 MLS Cup Final",
+      "equipo_local": "Vancouver Whitecaps",
+      "equipo_visitante": "New England Revolution: 2026 MLS Cup Final",
+      "resumen": "We look ahead to Friday’s 2026 MLS Cup Final at BC Place with our Vancouver Whitecaps vs New England Revolution prediction and preview. Who will win their first MLS Cup crown? ",
+      "insight": {
+        "match_slug": "2026-12-17_vancouver-whitecaps_vs_new-england-revolution-2026-mls-cup-final",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "2026 MLS Cup Final",
+        "equipo_local": "Vancouver Whitecaps",
+        "equipo_visitante": "New England Revolution: 2026 MLS Cup Final",
+        "probabilidades": {
+          "home": 0.64,
+          "draw": 0.201,
+          "away": 0.159,
+          "inferidas": [
+            "away"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Vancouver vs New England Head-to-Head New England have lost only two of the previous 12 meetings with Vancouver (W6 D4), all in the regular season, including going unbeaten in six straight (W4 D2), with Vancouver’s last win over the Revs co"
+        },
+        "resumen": "We look ahead to Friday’s 2026 MLS Cup Final at BC Place with our Vancouver Whitecaps vs New England Revolution prediction and preview. Who will win their first MLS Cup crown? ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-17T21:48:01.339Z",
+      "notas": null
+    },
+    {
       "articulo_id": "83282",
       "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
       "url": "https://theanalyst.com/articles/premier-league-match-predictions",
@@ -17,7 +58,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 16 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2026-12-17T17:40:11.205Z",
+      "capturado_en": "2026-12-17T21:48:01.340Z",
       "notas": null
     },
     {
@@ -58,7 +99,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-17T17:40:11.208Z",
+      "capturado_en": "2026-12-17T21:48:01.341Z",
       "notas": null
     },
     {
@@ -72,7 +113,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 15 games of the 2026 NFL season . ",
       "insight": null,
-      "capturado_en": "2026-12-17T17:40:11.208Z",
+      "capturado_en": "2026-12-17T21:48:01.341Z",
       "notas": null
     },
     {
@@ -86,7 +127,7 @@
       "equipo_visitante": null,
       "resumen": "With the 2027 FIFA Women’s World Cup draw complete, the Opta supercomputer reveals that Spain are its early favourites to be crowned world champions in Brazil next summer. ",
       "insight": null,
-      "capturado_en": "2026-12-17T17:40:11.208Z",
+      "capturado_en": "2026-12-17T21:48:01.341Z",
       "notas": null
     },
     {
@@ -125,7 +166,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-17T17:40:11.209Z",
+      "capturado_en": "2026-12-17T21:48:01.342Z",
       "notas": null
     },
     {
@@ -164,7 +205,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-17T17:40:11.209Z",
+      "capturado_en": "2026-12-17T21:48:01.342Z",
       "notas": null
     },
     {
@@ -178,7 +219,7 @@
       "equipo_visitante": "South Dakota State",
       "resumen": "One of the goals for South Dakota and South Dakota State each season is to beat each other in their rivalry. This time, it’s different: A spot in the FCS championship game is on the line. ",
       "insight": null,
-      "capturado_en": "2026-12-17T17:40:11.209Z",
+      "capturado_en": "2026-12-17T21:48:01.342Z",
       "notas": null
     },
     {
@@ -192,7 +233,7 @@
       "equipo_visitante": null,
       "resumen": "Who will make it through to the semi-finals of the 2026-27 League Cup, and which team does the Opta supercomputer fancy to go all the way? ",
       "insight": null,
-      "capturado_en": "2026-12-17T17:40:11.209Z",
+      "capturado_en": "2026-12-17T21:48:01.342Z",
       "notas": null
     },
     {
@@ -206,7 +247,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our UEFA Women’s Champions League match predictions for Matchday 6 of 2026-27. ",
       "insight": null,
-      "capturado_en": "2026-12-17T17:40:11.210Z",
+      "capturado_en": "2026-12-17T21:48:01.342Z",
       "notas": null
     },
     {
@@ -220,7 +261,7 @@
       "equipo_visitante": null,
       "resumen": "The UEFA Women’s Champions League returns for the final matchday of the league phase on Wednesday. What are the key stories you should be keeping an eye on? ",
       "insight": null,
-      "capturado_en": "2026-12-17T17:40:11.210Z",
+      "capturado_en": "2026-12-17T21:48:01.343Z",
       "notas": null
     },
     {
@@ -234,7 +275,7 @@
       "equipo_visitante": null,
       "resumen": "Manchester United could be bottom of the Premier League on Christmas Day. The Red Devils surely can’t be relegated from the top flight, can they? ",
       "insight": null,
-      "capturado_en": "2026-12-17T17:40:11.210Z",
+      "capturado_en": "2026-12-17T21:48:01.343Z",
       "notas": null
     },
     {
@@ -248,7 +289,7 @@
       "equipo_visitante": null,
       "resumen": "Using the Opta projection model, we break down the chances of each team advancing by round in the College Football Playoff. ",
       "insight": null,
-      "capturado_en": "2026-12-17T17:40:11.210Z",
+      "capturado_en": "2026-12-17T21:48:01.343Z",
       "notas": null
     },
     {
@@ -262,7 +303,7 @@
       "equipo_visitante": null,
       "resumen": "Which teams will be relegated from the Premier League this season? Stay up to date with our live Opta supercomputer predictions for the 2026-27 Premier League relegation battle. ",
       "insight": null,
-      "capturado_en": "2026-12-17T17:40:11.210Z",
+      "capturado_en": "2026-12-17T21:48:01.345Z",
       "notas": null
     },
     {
@@ -301,7 +342,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-17T17:40:11.210Z",
+      "capturado_en": "2026-12-17T21:48:01.346Z",
       "notas": null
     },
     {
@@ -340,7 +381,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-17T17:40:11.213Z",
+      "capturado_en": "2026-12-17T21:48:01.346Z",
       "notas": null
     },
     {
@@ -354,7 +395,7 @@
       "equipo_visitante": null,
       "resumen": "Lazio and Roma both sit in the top two of Serie A this late into a season for the first time since either of them last won the Scudetto 26 years ago. When they face off in the Derby della Capitale on Sunday, there will be more than just bragging rights on the ",
       "insight": null,
-      "capturado_en": "2026-12-17T17:40:11.213Z",
+      "capturado_en": "2026-12-17T21:48:01.346Z",
       "notas": null
     },
     {
@@ -393,7 +434,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-17T17:40:11.214Z",
+      "capturado_en": "2026-12-17T21:48:01.347Z",
       "notas": null
     },
     {
@@ -432,7 +473,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-17T17:40:11.214Z",
+      "capturado_en": "2026-12-17T21:48:01.347Z",
       "notas": null
     },
     {
@@ -471,46 +512,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-17T17:40:11.214Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272484",
-      "titulo": "Coventry vs Aston Villa Prediction: Premier League Preview",
-      "url": "https://theanalyst.com/articles/coventry-vs-aston-villa-prediction-premier-league-preview-12-2026",
-      "fecha_publicacion": "2026-12-11T10:15:40.000Z",
-      "tipo": "match_preview",
-      "liga": "Premier League",
-      "equipo_local": "Coventry",
-      "equipo_visitante": "Aston Villa",
-      "resumen": "We preview this Premier League game as Aston Villa look to celebrate Unai Emery’s new contract by defeating Coventry City. ",
-      "insight": {
-        "match_slug": "2026-12-11_coventry_vs_aston-villa",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Premier League",
-        "equipo_local": "Coventry",
-        "equipo_visitante": "Aston Villa",
-        "probabilidades": {
-          "home": 0.32,
-          "draw": null,
-          "away": null,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "Coventry vs Aston Villa Head-to-Head Villa have already beaten their neighbours in the EFL Cup this season, with Tammy Abraham at the double in a 3-1 success at the Coventry Building Society Arena."
-        },
-        "resumen": "We preview this Premier League game as Aston Villa look to celebrate Unai Emery’s new contract by defeating Coventry City. ",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-17T17:40:11.214Z",
+      "capturado_en": "2026-12-17T21:48:01.348Z",
       "notas": null
     }
   ],
