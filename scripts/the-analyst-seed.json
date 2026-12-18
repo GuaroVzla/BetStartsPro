@@ -2,10 +2,51 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-12-17",
+  "fecha_extraccion": "2026-12-18",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
+    {
+      "articulo_id": "273525",
+      "titulo": "Arsenal vs Man Utd Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/arsenal-vs-man-utd-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-18T11:32:31.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Arsenal",
+      "equipo_visitante": "Man Utd",
+      "resumen": "We look ahead to Sunday’s Premier League game at the Emirates Stadium with our Arsenal vs Man Utd prediction and preview. Will the leaders add to Mauricio Pochettino’s relegation worries? ",
+      "insight": {
+        "match_slug": "2026-12-18_arsenal_vs_man-utd",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Arsenal",
+        "equipo_visitante": "Man Utd",
+        "probabilidades": {
+          "home": 0.781,
+          "draw": 0.167,
+          "away": 0.052,
+          "inferidas": [
+            "away"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Arsenal vs Man Utd Head-to-Head No team has won more Premier League games against United than Arsenal (22), while their 16 home wins are the most any side has against the Red Devils in the competition."
+        },
+        "resumen": "We look ahead to Sunday’s Premier League game at the Emirates Stadium with our Arsenal vs Man Utd prediction and preview. Will the leaders add to Mauricio Pochettino’s relegation worries? ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-18T11:59:52.649Z",
+      "notas": null
+    },
     {
       "articulo_id": "273377",
       "titulo": "Vancouver Whitecaps vs New England Revolution: 2026 MLS Cup Final Preview",
@@ -44,7 +85,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-18T03:57:25.817Z",
+      "capturado_en": "2026-12-18T11:59:52.649Z",
       "notas": null
     },
     {
@@ -58,7 +99,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 16 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2026-12-18T03:57:25.818Z",
+      "capturado_en": "2026-12-18T11:59:52.649Z",
       "notas": null
     },
     {
@@ -99,7 +140,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-18T03:57:25.818Z",
+      "capturado_en": "2026-12-18T11:59:52.650Z",
       "notas": null
     },
     {
@@ -113,7 +154,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 15 games of the 2026 NFL season . ",
       "insight": null,
-      "capturado_en": "2026-12-18T03:57:25.819Z",
+      "capturado_en": "2026-12-18T11:59:52.650Z",
       "notas": null
     },
     {
@@ -127,7 +168,7 @@
       "equipo_visitante": null,
       "resumen": "With the 2027 FIFA Women’s World Cup draw complete, the Opta supercomputer reveals that Spain are its early favourites to be crowned world champions in Brazil next summer. ",
       "insight": null,
-      "capturado_en": "2026-12-18T03:57:25.819Z",
+      "capturado_en": "2026-12-18T11:59:52.650Z",
       "notas": null
     },
     {
@@ -166,7 +207,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-18T03:57:25.819Z",
+      "capturado_en": "2026-12-18T11:59:52.650Z",
       "notas": null
     },
     {
@@ -205,7 +246,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-18T03:57:25.820Z",
+      "capturado_en": "2026-12-18T11:59:52.650Z",
       "notas": null
     },
     {
@@ -219,7 +260,7 @@
       "equipo_visitante": "South Dakota State",
       "resumen": "One of the goals for South Dakota and South Dakota State each season is to beat each other in their rivalry. This time, it’s different: A spot in the FCS championship game is on the line. ",
       "insight": null,
-      "capturado_en": "2026-12-18T03:57:25.820Z",
+      "capturado_en": "2026-12-18T11:59:52.651Z",
       "notas": null
     },
     {
@@ -233,7 +274,7 @@
       "equipo_visitante": null,
       "resumen": "Who will make it through to the semi-finals of the 2026-27 League Cup, and which team does the Opta supercomputer fancy to go all the way? ",
       "insight": null,
-      "capturado_en": "2026-12-18T03:57:25.820Z",
+      "capturado_en": "2026-12-18T11:59:52.651Z",
       "notas": null
     },
     {
@@ -247,7 +288,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our UEFA Women’s Champions League match predictions for Matchday 6 of 2026-27. ",
       "insight": null,
-      "capturado_en": "2026-12-18T03:57:25.820Z",
+      "capturado_en": "2026-12-18T11:59:52.651Z",
       "notas": null
     },
     {
@@ -261,7 +302,7 @@
       "equipo_visitante": null,
       "resumen": "The UEFA Women’s Champions League returns for the final matchday of the league phase on Wednesday. What are the key stories you should be keeping an eye on? ",
       "insight": null,
-      "capturado_en": "2026-12-18T03:57:25.820Z",
+      "capturado_en": "2026-12-18T11:59:52.651Z",
       "notas": null
     },
     {
@@ -275,7 +316,7 @@
       "equipo_visitante": null,
       "resumen": "Manchester United could be bottom of the Premier League on Christmas Day. The Red Devils surely can’t be relegated from the top flight, can they? ",
       "insight": null,
-      "capturado_en": "2026-12-18T03:57:25.820Z",
+      "capturado_en": "2026-12-18T11:59:52.651Z",
       "notas": null
     },
     {
@@ -289,7 +330,7 @@
       "equipo_visitante": null,
       "resumen": "Using the Opta projection model, we break down the chances of each team advancing by round in the College Football Playoff. ",
       "insight": null,
-      "capturado_en": "2026-12-18T03:57:25.821Z",
+      "capturado_en": "2026-12-18T11:59:52.653Z",
       "notas": null
     },
     {
@@ -303,7 +344,7 @@
       "equipo_visitante": null,
       "resumen": "Which teams will be relegated from the Premier League this season? Stay up to date with our live Opta supercomputer predictions for the 2026-27 Premier League relegation battle. ",
       "insight": null,
-      "capturado_en": "2026-12-18T03:57:25.821Z",
+      "capturado_en": "2026-12-18T11:59:52.653Z",
       "notas": null
     },
     {
@@ -342,7 +383,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-18T03:57:25.823Z",
+      "capturado_en": "2026-12-18T11:59:52.654Z",
       "notas": null
     },
     {
@@ -381,7 +422,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-18T03:57:25.823Z",
+      "capturado_en": "2026-12-18T11:59:52.654Z",
       "notas": null
     },
     {
@@ -395,7 +436,7 @@
       "equipo_visitante": null,
       "resumen": "Lazio and Roma both sit in the top two of Serie A this late into a season for the first time since either of them last won the Scudetto 26 years ago. When they face off in the Derby della Capitale on Sunday, there will be more than just bragging rights on the ",
       "insight": null,
-      "capturado_en": "2026-12-18T03:57:25.824Z",
+      "capturado_en": "2026-12-18T11:59:52.654Z",
       "notas": null
     },
     {
@@ -434,7 +475,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-18T03:57:25.824Z",
+      "capturado_en": "2026-12-18T11:59:52.655Z",
       "notas": null
     },
     {
@@ -473,46 +514,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-18T03:57:25.824Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272554",
-      "titulo": "Arsenal vs Bournemouth Prediction: Premier League Preview",
-      "url": "https://theanalyst.com/articles/arsenal-vs-bournemouth-prediction-premier-league-preview-12-2026",
-      "fecha_publicacion": "2026-12-11T10:42:43.000Z",
-      "tipo": "match_preview",
-      "liga": "Premier League",
-      "equipo_local": "Arsenal",
-      "equipo_visitante": "Bournemouth",
-      "resumen": "The Gunners are winless in four Premier League games, but can they bounce back here? We look ahead to Sunday’s clash with our Arsenal vs Bournemouth prediction and preview. ",
-      "insight": {
-        "match_slug": "2026-12-11_arsenal_vs_bournemouth",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Premier League",
-        "equipo_local": "Arsenal",
-        "equipo_visitante": "Bournemouth",
-        "probabilidades": {
-          "home": 0.216,
-          "draw": 0.216,
-          "away": 0.585,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": "The Cherries also downed Arsenal 2-1 back in May 2025, and they will now aim to become just the second away team to win 3+ consecutive Premier League games at the Emirates after Ma",
-          "racha_visitante": "Stretching further back, Arsenal have lost three of their last four against Bournemouth (W1), having lost just one of their first 14 Premier League meetings before that (W11 D2).",
-          "h2h_resumen": "Arsenal vs Bournemouth Head-to-Head Bournemouth temporarily dented Arsenal’s title charge with a 2-1 victory at the Emirates in April."
-        },
-        "resumen": "The Gunners are winless in four Premier League games, but can they bounce back here? We look ahead to Sunday’s clash with our Arsenal vs Bournemouth prediction and preview. ",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-18T03:57:25.825Z",
+      "capturado_en": "2026-12-18T11:59:52.655Z",
       "notas": null
     }
   ],
