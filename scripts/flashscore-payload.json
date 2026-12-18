@@ -6,7 +6,7 @@
   "fecha_local": "2026-12-17",
   "dia": "hoy",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-17T17:47:56-04:00",
+  "capturado_en": "2026-12-17T23:57:22-04:00",
   "total_partidos": 114,
   "partidos": [
     {
@@ -1422,8 +1422,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Copa del Rey",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Granada",
       "equipo_visitante": "Athletic Club",
       "cuotas_1x2": {
@@ -1437,30 +1437,30 @@
         "tabla_local": null,
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
+          "D",
           "E",
           "D",
           "E",
-          "V",
           "V"
         ],
         "racha_visitante_ultimos_5": [
-          "E",
           "V",
           "E",
           "V",
+          "E",
           "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 5,
-          "contra": 3,
+          "favor": 2,
+          "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 13,
-          "contra": 5,
+          "favor": 15,
+          "contra": 2,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Athletic Club 1-1 Granada; Granada 1-1 Athletic Club; Granada 1-0 Athletic Club"
+        "h2h_resumen": "Últimos 3 H2H: Granada 0-6 Athletic Club; Athletic Club 1-1 Granada; Granada 1-1 Athletic Club"
       },
       "mid": "pG95AKRi",
       "url": "http://m.flashscore.com.ve/partido/pG95AKRi/?d=0"
@@ -1470,8 +1470,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Copa del Rey",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Real Ávila",
       "equipo_visitante": "Real Madrid",
       "cuotas_1x2": {
@@ -1485,30 +1485,30 @@
         "tabla_local": null,
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
+          "D",
           "E",
           "V",
           "V",
-          "D",
-          "V"
+          "D"
         ],
         "racha_visitante_ultimos_5": [
           "V",
           "V",
-          "E",
           "V",
-          "D"
+          "E",
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 7,
-          "contra": 7,
+          "favor": 6,
+          "contra": 9,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 15,
-          "contra": 5,
+          "favor": 17,
+          "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Real Ávila 1-3 Real Madrid"
       },
       "mid": "xU20ETSP",
       "url": "http://m.flashscore.com.ve/partido/xU20ETSP/?d=0"
@@ -1518,8 +1518,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Ajax",
       "equipo_visitante": "Getafe",
       "cuotas_1x2": {
@@ -1528,51 +1528,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 10,
-        "posicion_visitante": 25,
+        "posicion_local": 17,
+        "posicion_visitante": 23,
         "tabla_local": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 3,
           "empates": 0,
-          "perdidos": 2,
-          "goles_favor": 13,
-          "goles_contra": 5,
+          "perdidos": 3,
+          "goles_favor": 14,
+          "goles_contra": 7,
           "puntos": 9
         },
         "tabla_visitante": {
-          "jugados": 5,
-          "ganados": 1,
+          "jugados": 6,
+          "ganados": 2,
           "empates": 1,
           "perdidos": 3,
-          "goles_favor": 7,
-          "goles_contra": 9,
-          "puntos": 4
+          "goles_favor": 9,
+          "goles_contra": 10,
+          "puntos": 7
         },
         "racha_local_ultimos_5": [
+          "D",
           "V",
           "D",
           "V",
-          "V",
-          "E"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
+          "V",
           "D",
           "V",
           "D",
-          "D",
-          "E"
+          "D"
         ],
         "goles_local_ultimos_5": {
           "favor": 12,
-          "contra": 6,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 4,
           "contra": 7,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 2 H2H: Ajax 2-1 Getafe; Getafe 2-0 Ajax"
+        "goles_visitante_ultimos_5": {
+          "favor": 6,
+          "contra": 8,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Ajax 1-2 Getafe; Ajax 2-1 Getafe; Getafe 2-0 Ajax"
       },
       "mid": "ziu7dUQj",
       "url": "http://m.flashscore.com.ve/partido/ziu7dUQj/?d=0"
@@ -1582,8 +1582,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Atalanta",
       "equipo_visitante": "Mjallby",
       "cuotas_1x2": {
@@ -1592,51 +1592,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 6,
-        "posicion_visitante": 20,
+        "posicion_local": 3,
+        "posicion_visitante": 25,
         "tabla_local": {
-          "jugados": 5,
-          "ganados": 3,
+          "jugados": 6,
+          "ganados": 4,
           "empates": 1,
           "perdidos": 1,
-          "goles_favor": 13,
+          "goles_favor": 17,
           "goles_contra": 7,
-          "puntos": 10
+          "puntos": 13
         },
         "tabla_visitante": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 2,
           "empates": 1,
-          "perdidos": 2,
+          "perdidos": 3,
           "goles_favor": 5,
-          "goles_contra": 3,
+          "goles_contra": 7,
           "puntos": 7
         },
         "racha_local_ultimos_5": [
           "V",
           "V",
-          "E",
           "V",
+          "E",
           "V"
         ],
         "racha_visitante_ultimos_5": [
           "D",
           "D",
           "D",
-          "E",
+          "D",
           "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 16,
-          "contra": 6,
+          "favor": 17,
+          "contra": 4,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 2,
-          "contra": 5,
+          "contra": 9,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Atalanta 4-0 Mjallby"
       },
       "mid": "8zxn4LSa",
       "url": "http://m.flashscore.com.ve/partido/8zxn4LSa/?d=0"
@@ -1646,8 +1646,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Borac Banja Luka",
       "equipo_visitante": "Riga FC",
       "cuotas_1x2": {
@@ -1656,51 +1656,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 30,
-        "posicion_visitante": 33,
+        "posicion_local": 33,
+        "posicion_visitante": 27,
         "tabla_local": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 1,
           "empates": 0,
-          "perdidos": 4,
+          "perdidos": 5,
           "goles_favor": 5,
-          "goles_contra": 8,
+          "goles_contra": 14,
           "puntos": 3
         },
         "tabla_visitante": {
-          "jugados": 5,
-          "ganados": 0,
+          "jugados": 6,
+          "ganados": 1,
           "empates": 3,
           "perdidos": 2,
-          "goles_favor": 4,
+          "goles_favor": 10,
           "goles_contra": 11,
-          "puntos": 3
+          "puntos": 6
         },
         "racha_local_ultimos_5": [
-          "V",
           "D",
           "V",
-          "E",
-          "V"
-        ],
-        "racha_visitante_ultimos_5": [
           "D",
-          "D",
-          "D",
-          "D",
+          "V",
           "E"
         ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
         "goles_local_ultimos_5": {
-          "favor": 6,
-          "contra": 4,
+          "favor": 3,
+          "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 2,
-          "contra": 14,
+          "favor": 7,
+          "contra": 13,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 1 H2H: Borac Banja Luka 1-2 Riga FC"
+        "h2h_resumen": "Últimos 2 H2H: Borac Banja Luka 0-6 Riga FC; Borac Banja Luka 1-2 Riga FC"
       },
       "mid": "nep0eLK8",
       "url": "http://m.flashscore.com.ve/partido/nep0eLK8/?d=0"
@@ -1710,8 +1710,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "CSKA Sofia",
       "equipo_visitante": "Thun",
       "cuotas_1x2": {
@@ -1720,51 +1720,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 26,
-        "posicion_visitante": 31,
+        "posicion_local": 22,
+        "posicion_visitante": 32,
         "tabla_local": {
-          "jugados": 5,
-          "ganados": 1,
+          "jugados": 6,
+          "ganados": 2,
           "empates": 1,
           "perdidos": 3,
-          "goles_favor": 6,
-          "goles_contra": 8,
-          "puntos": 4
+          "goles_favor": 10,
+          "goles_contra": 9,
+          "puntos": 7
         },
         "tabla_visitante": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 1,
           "empates": 0,
-          "perdidos": 4,
-          "goles_favor": 5,
-          "goles_contra": 10,
+          "perdidos": 5,
+          "goles_favor": 6,
+          "goles_contra": 14,
           "puntos": 3
         },
         "racha_local_ultimos_5": [
           "V",
           "V",
           "V",
-          "D",
-          "E"
+          "V",
+          "D"
         ],
         "racha_visitante_ultimos_5": [
           "D",
           "D",
+          "D",
           "E",
-          "V",
           "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 10,
-          "contra": 5,
+          "favor": 11,
+          "contra": 3,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 11,
-          "contra": 10,
+          "favor": 10,
+          "contra": 14,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: CSKA Sofia 4-1 Thun"
       },
       "mid": "Y598Z9N8",
       "url": "http://m.flashscore.com.ve/partido/Y598Z9N8/?d=0"
@@ -1774,8 +1774,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Estrella Roja",
       "equipo_visitante": "Trabzonspor",
       "cuotas_1x2": {
@@ -1784,24 +1784,24 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 16,
-        "posicion_visitante": 3,
+        "posicion_local": 11,
+        "posicion_visitante": 7,
         "tabla_local": {
-          "jugados": 5,
-          "ganados": 2,
+          "jugados": 6,
+          "ganados": 3,
           "empates": 2,
           "perdidos": 1,
-          "goles_favor": 8,
-          "goles_contra": 7,
-          "puntos": 8
+          "goles_favor": 10,
+          "goles_contra": 8,
+          "puntos": 11
         },
         "tabla_visitante": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 4,
           "empates": 0,
-          "perdidos": 1,
-          "goles_favor": 10,
-          "goles_contra": 4,
+          "perdidos": 2,
+          "goles_favor": 11,
+          "goles_contra": 6,
           "puntos": 12
         },
         "racha_local_ultimos_5": [
@@ -1809,26 +1809,26 @@
           "V",
           "V",
           "V",
-          "E"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
           "D",
-          "V",
+          "D",
           "V",
           "V",
           "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 11,
+          "favor": 12,
           "contra": 3,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 9,
-          "contra": 4,
+          "favor": 8,
+          "contra": 5,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 2 H2H: Estrella Roja 2-1 Trabzonspor; Trabzonspor 2-1 Estrella Roja"
+        "h2h_resumen": "Últimos 3 H2H: Estrella Roja 2-1 Trabzonspor; Estrella Roja 2-1 Trabzonspor; Trabzonspor 2-1 Estrella Roja"
       },
       "mid": "MLnaq09N",
       "url": "http://m.flashscore.com.ve/partido/MLnaq09N/?d=0"
@@ -1838,8 +1838,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Gent",
       "equipo_visitante": "Brann",
       "cuotas_1x2": {
@@ -1848,51 +1848,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 18,
-        "posicion_visitante": 9,
+        "posicion_local": 12,
+        "posicion_visitante": 16,
         "tabla_local": {
-          "jugados": 5,
-          "ganados": 2,
+          "jugados": 6,
+          "ganados": 3,
           "empates": 2,
           "perdidos": 1,
-          "goles_favor": 5,
+          "goles_favor": 7,
           "goles_contra": 5,
-          "puntos": 8
+          "puntos": 11
         },
         "tabla_visitante": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 3,
           "empates": 1,
-          "perdidos": 1,
+          "perdidos": 2,
           "goles_favor": 9,
-          "goles_contra": 7,
+          "goles_contra": 9,
           "puntos": 10
         },
         "racha_local_ultimos_5": [
+          "V",
           "E",
           "V",
           "D",
-          "E",
-          "D"
+          "E"
         ],
         "racha_visitante_ultimos_5": [
           "D",
-          "V",
           "D",
           "V",
-          "D"
+          "D",
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 7,
-          "contra": 9,
+          "favor": 9,
+          "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 6,
-          "contra": 9,
+          "favor": 5,
+          "contra": 7,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Gent 2-0 Brann"
       },
       "mid": "jwxWcaOG",
       "url": "http://m.flashscore.com.ve/partido/jwxWcaOG/?d=0"
@@ -1902,8 +1902,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Inter Escaldes",
       "equipo_visitante": "Aarhus",
       "cuotas_1x2": {
@@ -1912,51 +1912,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 32,
-        "posicion_visitante": 14,
+        "posicion_local": 30,
+        "posicion_visitante": 18,
         "tabla_local": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 1,
-          "empates": 0,
+          "empates": 1,
           "perdidos": 4,
           "goles_favor": 5,
           "goles_contra": 11,
-          "puntos": 3
+          "puntos": 4
         },
         "tabla_visitante": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 2,
-          "empates": 2,
+          "empates": 3,
           "perdidos": 1,
           "goles_favor": 6,
           "goles_contra": 3,
-          "puntos": 8
+          "puntos": 9
         },
         "racha_local_ultimos_5": [
+          "E",
           "V",
           "D",
           "D",
-          "E",
-          "V"
+          "E"
         ],
         "racha_visitante_ultimos_5": [
+          "E",
           "V",
           "V",
           "E",
-          "E",
-          "V"
+          "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 7,
+          "favor": 5,
           "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 12,
+          "favor": 9,
           "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Inter Escaldes 0-0 Aarhus"
       },
       "mid": "MVcuCFPp",
       "url": "http://m.flashscore.com.ve/partido/MVcuCFPp/?d=0"
@@ -1966,8 +1966,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Jablonec",
       "equipo_visitante": "Iberia 1999",
       "cuotas_1x2": {
@@ -1976,51 +1976,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 23,
-        "posicion_visitante": 27,
+        "posicion_local": 20,
+        "posicion_visitante": 29,
         "tabla_local": {
-          "jugados": 5,
-          "ganados": 1,
+          "jugados": 6,
+          "ganados": 2,
           "empates": 2,
           "perdidos": 2,
-          "goles_favor": 5,
+          "goles_favor": 6,
           "goles_contra": 6,
-          "puntos": 5
+          "puntos": 8
         },
         "tabla_visitante": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 1,
           "empates": 1,
-          "perdidos": 3,
+          "perdidos": 4,
           "goles_favor": 3,
-          "goles_contra": 6,
+          "goles_contra": 7,
           "puntos": 4
         },
         "racha_local_ultimos_5": [
+          "V",
           "D",
           "V",
           "V",
-          "V",
-          "D"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
           "D",
           "D",
+          "D",
           "E",
-          "V",
           "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 6,
-          "contra": 6,
+          "contra": 3,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 2,
-          "contra": 4,
+          "favor": 1,
+          "contra": 5,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Jablonec 1-0 Iberia 1999"
       },
       "mid": "vFIJ52vo",
       "url": "http://m.flashscore.com.ve/partido/vFIJ52vo/?d=0"
@@ -2030,8 +2030,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Kauno Zalgiris",
       "equipo_visitante": "Friburgo",
       "cuotas_1x2": {
@@ -2040,39 +2040,39 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 35,
-        "posicion_visitante": 4,
+        "posicion_local": 34,
+        "posicion_visitante": 2,
         "tabla_local": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 1,
           "empates": 0,
-          "perdidos": 4,
+          "perdidos": 5,
           "goles_favor": 4,
-          "goles_contra": 14,
+          "goles_contra": 17,
           "puntos": 3
         },
         "tabla_visitante": {
-          "jugados": 5,
-          "ganados": 4,
+          "jugados": 6,
+          "ganados": 5,
           "empates": 0,
           "perdidos": 1,
-          "goles_favor": 8,
+          "goles_favor": 11,
           "goles_contra": 7,
-          "puntos": 12
+          "puntos": 15
         },
         "racha_local_ultimos_5": [
           "D",
           "D",
-          "V",
           "D",
+          "V",
           "D"
         ],
         "racha_visitante_ultimos_5": [
           "V",
           "V",
-          "E",
           "V",
-          "E"
+          "E",
+          "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 5,
@@ -2080,11 +2080,11 @@
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 11,
-          "contra": 6,
+          "favor": 12,
+          "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Kauno Zalgiris 0-3 Friburgo"
       },
       "mid": "h2WmTS1S",
       "url": "http://m.flashscore.com.ve/partido/h2WmTS1S/?d=0"
@@ -2094,8 +2094,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Lugano",
       "equipo_visitante": "St. Truiden",
       "cuotas_1x2": {
@@ -2104,51 +2104,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 7,
-        "posicion_visitante": 2,
+        "posicion_local": 4,
+        "posicion_visitante": 5,
         "tabla_local": {
-          "jugados": 5,
-          "ganados": 3,
-          "empates": 1,
-          "perdidos": 1,
-          "goles_favor": 12,
-          "goles_contra": 7,
-          "puntos": 10
-        },
-        "tabla_visitante": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 4,
           "empates": 1,
-          "perdidos": 0,
+          "perdidos": 1,
+          "goles_favor": 14,
+          "goles_contra": 7,
+          "puntos": 13
+        },
+        "tabla_visitante": {
+          "jugados": 6,
+          "ganados": 4,
+          "empates": 1,
+          "perdidos": 1,
           "goles_favor": 8,
-          "goles_contra": 1,
+          "goles_contra": 3,
           "puntos": 13
         },
         "racha_local_ultimos_5": [
           "V",
-          "E",
-          "E",
           "V",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
           "E",
-          "V",
-          "D",
           "E",
           "V"
         ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "E",
+          "V",
+          "D",
+          "E"
+        ],
         "goles_local_ultimos_5": {
           "favor": 8,
-          "contra": 6,
+          "contra": 4,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 10,
-          "contra": 7,
+          "favor": 8,
+          "contra": 9,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Lugano 2-0 St. Truiden"
       },
       "mid": "OQ8iS1ZO",
       "url": "http://m.flashscore.com.ve/partido/OQ8iS1ZO/?d=0"
@@ -2158,8 +2158,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Midtjylland",
       "equipo_visitante": "Hajduk Split",
       "cuotas_1x2": {
@@ -2168,39 +2168,39 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 21,
-        "posicion_visitante": 22,
+        "posicion_local": 19,
+        "posicion_visitante": 26,
         "tabla_local": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 2,
-          "empates": 1,
+          "empates": 2,
           "perdidos": 2,
           "goles_favor": 8,
           "goles_contra": 8,
-          "puntos": 7
+          "puntos": 8
         },
         "tabla_visitante": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 2,
-          "empates": 0,
+          "empates": 1,
           "perdidos": 3,
           "goles_favor": 3,
           "goles_contra": 8,
-          "puntos": 6
+          "puntos": 7
         },
         "racha_local_ultimos_5": [
+          "E",
           "V",
           "V",
           "V",
-          "V",
-          "E"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
+          "E",
           "D",
           "D",
           "V",
-          "V",
-          "D"
+          "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 12,
@@ -2209,10 +2209,10 @@
         },
         "goles_visitante_ultimos_5": {
           "favor": 8,
-          "contra": 9,
+          "contra": 7,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Midtjylland 0-0 Hajduk Split"
       },
       "mid": "6VuqmrAb",
       "url": "http://m.flashscore.com.ve/partido/6VuqmrAb/?d=0"
@@ -2222,8 +2222,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Mónaco",
       "equipo_visitante": "Lincoln",
       "cuotas_1x2": {
@@ -2233,50 +2233,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 1,
-        "posicion_visitante": 34,
+        "posicion_visitante": 35,
         "tabla_local": {
-          "jugados": 5,
-          "ganados": 4,
+          "jugados": 6,
+          "ganados": 5,
           "empates": 1,
           "perdidos": 0,
-          "goles_favor": 12,
+          "goles_favor": 18,
           "goles_contra": 5,
-          "puntos": 13
+          "puntos": 16
         },
         "tabla_visitante": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 1,
           "empates": 0,
-          "perdidos": 4,
+          "perdidos": 5,
           "goles_favor": 4,
-          "goles_contra": 12,
+          "goles_contra": 18,
           "puntos": 3
         },
         "racha_local_ultimos_5": [
+          "V",
           "D",
           "E",
-          "V",
           "V",
           "V"
         ],
         "racha_visitante_ultimos_5": [
+          "D",
           "E",
           "D",
           "V",
-          "D",
           "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 12,
-          "contra": 10,
+          "favor": 15,
+          "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 3,
-          "contra": 7,
+          "favor": 2,
+          "contra": 11,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Mónaco 6-0 Lincoln"
       },
       "mid": "dbLRLpf2",
       "url": "http://m.flashscore.com.ve/partido/dbLRLpf2/?d=0"
@@ -2286,8 +2286,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Nordsjaelland",
       "equipo_visitante": "KuPS",
       "cuotas_1x2": {
@@ -2296,51 +2296,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 13,
+        "posicion_local": 9,
         "posicion_visitante": 36,
         "tabla_local": {
-          "jugados": 5,
-          "ganados": 2,
+          "jugados": 6,
+          "ganados": 3,
           "empates": 2,
           "perdidos": 1,
-          "goles_favor": 10,
-          "goles_contra": 7,
-          "puntos": 8
+          "goles_favor": 15,
+          "goles_contra": 8,
+          "puntos": 11
         },
         "tabla_visitante": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 0,
           "empates": 1,
-          "perdidos": 4,
-          "goles_favor": 2,
-          "goles_contra": 11,
+          "perdidos": 5,
+          "goles_favor": 3,
+          "goles_contra": 16,
           "puntos": 1
         },
         "racha_local_ultimos_5": [
+          "V",
           "D",
           "V",
           "E",
-          "D",
           "D"
         ],
         "racha_visitante_ultimos_5": [
           "D",
+          "D",
           "V",
           "D",
-          "E",
-          "D"
+          "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 7,
-          "contra": 9,
+          "favor": 11,
+          "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 3,
-          "contra": 9,
+          "favor": 4,
+          "contra": 12,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Nordsjaelland 5-1 KuPS"
       },
       "mid": "4bJcrEPM",
       "url": "http://m.flashscore.com.ve/partido/4bJcrEPM/?d=0"
@@ -2350,8 +2350,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Pafos",
       "equipo_visitante": "Hearts",
       "cuotas_1x2": {
@@ -2360,32 +2360,32 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 29,
-        "posicion_visitante": 28,
+        "posicion_local": 31,
+        "posicion_visitante": 24,
         "tabla_local": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 1,
           "empates": 1,
-          "perdidos": 3,
+          "perdidos": 4,
           "goles_favor": 4,
-          "goles_contra": 9,
+          "goles_contra": 11,
           "puntos": 4
         },
         "tabla_visitante": {
-          "jugados": 5,
-          "ganados": 1,
+          "jugados": 6,
+          "ganados": 2,
           "empates": 1,
           "perdidos": 3,
-          "goles_favor": 5,
+          "goles_favor": 7,
           "goles_contra": 9,
-          "puntos": 4
+          "puntos": 7
         },
         "racha_local_ultimos_5": [
+          "D",
           "V",
           "V",
           "V",
-          "E",
-          "D"
+          "E"
         ],
         "racha_visitante_ultimos_5": [
           "V",
@@ -2396,15 +2396,15 @@
         ],
         "goles_local_ultimos_5": {
           "favor": 10,
-          "contra": 2,
+          "contra": 3,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 16,
-          "contra": 2,
+          "favor": 15,
+          "contra": 1,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Pafos 0-2 Hearts"
       },
       "mid": "KCxwEBEE",
       "url": "http://m.flashscore.com.ve/partido/KCxwEBEE/?d=0"
@@ -2414,8 +2414,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Panathinaikos",
       "equipo_visitante": "Brighton",
       "cuotas_1x2": {
@@ -2424,51 +2424,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 11,
-        "posicion_visitante": 5,
+        "posicion_local": 13,
+        "posicion_visitante": 6,
         "tabla_local": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 3,
-          "empates": 0,
+          "empates": 1,
           "perdidos": 2,
-          "goles_favor": 12,
-          "goles_contra": 8,
-          "puntos": 9
+          "goles_favor": 13,
+          "goles_contra": 9,
+          "puntos": 10
         },
         "tabla_visitante": {
-          "jugados": 5,
+          "jugados": 6,
           "ganados": 3,
-          "empates": 2,
+          "empates": 3,
           "perdidos": 0,
-          "goles_favor": 11,
-          "goles_contra": 2,
-          "puntos": 11
+          "goles_favor": 12,
+          "goles_contra": 3,
+          "puntos": 12
         },
         "racha_local_ultimos_5": [
+          "E",
           "V",
           "D",
           "V",
-          "D",
-          "V"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "E",
-          "E",
-          "E",
           "D"
         ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "V",
+          "E",
+          "E",
+          "E"
+        ],
         "goles_local_ultimos_5": {
-          "favor": 9,
-          "contra": 6,
+          "favor": 6,
+          "contra": 7,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 4,
+          "favor": 5,
           "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Panathinaikos 1-1 Brighton"
       },
       "mid": "nFbJlRAM",
       "url": "http://m.flashscore.com.ve/partido/nFbJlRAM/?d=0"
@@ -2478,8 +2478,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "SC Braga",
       "equipo_visitante": "Egnatia",
       "cuotas_1x2": {
@@ -2506,8 +2506,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Twente",
       "equipo_visitante": "Kairat Almaty",
       "cuotas_1x2": {
@@ -2534,8 +2534,8 @@
       "deporte": "Fútbol",
       "liga": "EUROPA: Conference League - Fase de liga",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Univ. Craiova",
       "equipo_visitante": "Copenhague",
       "cuotas_1x2": {
@@ -2618,8 +2618,8 @@
       "deporte": "Fútbol",
       "liga": "GUATEMALA: Liga Nacional - Apertura - Playoffs",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "17:00",
+      "estado": "Programado",
       "equipo_local": "Xelajú",
       "equipo_visitante": "Municipal",
       "cuotas_1x2": {
@@ -3010,8 +3010,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League Two",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Crewe",
       "equipo_visitante": "Salford",
       "cuotas_1x2": {
@@ -3038,8 +3038,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: EFL Cup",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Fleetwood",
       "equipo_visitante": "Everton",
       "cuotas_1x2": {
@@ -4046,8 +4046,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Taça de Portugal",
       "fecha_local": "2026-12-17",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:45",
+      "estado": "Programado",
       "equipo_local": "Benfica",
       "equipo_visitante": "Tondela",
       "cuotas_1x2": {

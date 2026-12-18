@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-18",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-17T17:47:56-04:00",
-  "total_partidos": 244,
+  "capturado_en": "2026-12-17T23:57:22-04:00",
+  "total_partidos": 245,
   "partidos": [
     {
       "match_slug": "2026-12-18_bayern-munich_vs_werder-bremen",
@@ -6444,6 +6444,34 @@
       },
       "mid": "IuQt7lC4",
       "url": "http://m.flashscore.com.ve/partido/IuQt7lC4/?d=1"
+    },
+    {
+      "match_slug": "2026-12-18_abc-bra_vs_retro-bra",
+      "deporte": "Fútbol",
+      "liga": "MUNDIAL: Amistosos de Clubs",
+      "fecha_local": "2026-12-18",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "ABC (Bra)",
+      "equipo_visitante": "Retro (Bra)",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "bgUfCWPH",
+      "url": "http://m.flashscore.com.ve/partido/bgUfCWPH/?d=1"
     },
     {
       "match_slug": "2026-12-18_ea-guingamp-fra_vs_sm-caen-fra",
