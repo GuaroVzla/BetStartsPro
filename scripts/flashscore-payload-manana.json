@@ -6,7 +6,7 @@
   "fecha_local": "2026-12-19",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-18T13:37:16-04:00",
+  "capturado_en": "2026-12-18T17:36:52-04:00",
   "total_partidos": 816,
   "partidos": [
     {
@@ -88,7 +88,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 2,
+        "posicion_local": 3,
         "posicion_visitante": 6,
         "tabla_local": {
           "jugados": 13,
@@ -1238,34 +1238,6 @@
       "url": "http://m.flashscore.com.ve/partido/Wnz9KNlB/?d=1"
     },
     {
-      "match_slug": "2026-12-19_durban-rsa_vs_al-ahly-tripoli-lby",
-      "deporte": "Fútbol",
-      "liga": "ÁFRICA: Copa Confederaciones CAF",
-      "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
-      "equipo_local": "Durban City (Rsa)",
-      "equipo_visitante": "Al Ahly Tripoli (Lby)",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "r9ClSEjK",
-      "url": "http://m.flashscore.com.ve/partido/r9ClSEjK/?d=1"
-    },
-    {
       "match_slug": "2026-12-19_primeiro-agosto-ang_vs_kara-tog",
       "deporte": "Fútbol",
       "liga": "ÁFRICA: Copa Confederaciones CAF",
@@ -1292,6 +1264,34 @@
       },
       "mid": "69SGDFyR",
       "url": "http://m.flashscore.com.ve/partido/69SGDFyR/?d=1"
+    },
+    {
+      "match_slug": "2026-12-19_durban-rsa_vs_al-ahly-tripoli-lby",
+      "deporte": "Fútbol",
+      "liga": "ÁFRICA: Copa Confederaciones CAF",
+      "fecha_local": "2026-12-19",
+      "hora_local": "15:00",
+      "estado": "Programado",
+      "equipo_local": "Durban City (Rsa)",
+      "equipo_visitante": "Al Ahly Tripoli (Lby)",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "r9ClSEjK",
+      "url": "http://m.flashscore.com.ve/partido/r9ClSEjK/?d=1"
     },
     {
       "match_slug": "2026-12-19_far-rabat-mar_vs_azam-tan",
@@ -9398,7 +9398,7 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 13",
       "fecha_local": "2026-12-19",
-      "hora_local": "13:00",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "Pulpileño",
       "equipo_visitante": "Los Garres",
