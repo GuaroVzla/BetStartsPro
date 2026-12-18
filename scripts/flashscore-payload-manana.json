@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-19",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-18T07:59:48-04:00",
-  "total_partidos": 813,
+  "capturado_en": "2026-12-18T13:37:16-04:00",
+  "total_partidos": 816,
   "partidos": [
     {
       "match_slug": "2026-12-19_augsburgo_vs_paderborn",
@@ -10372,6 +10372,34 @@
       },
       "mid": "bFBnVnxh",
       "url": "http://m.flashscore.com.ve/partido/bFBnVnxh/?d=1"
+    },
+    {
+      "match_slug": "2026-12-19_ethiopian-insurance_vs_welayta-dicha",
+      "deporte": "Fútbol",
+      "liga": "ETIOPÍA: Premier League",
+      "fecha_local": "2026-12-19",
+      "hora_local": "08:30",
+      "estado": "Programado",
+      "equipo_local": "Ethiopian Insurance",
+      "equipo_visitante": "Welayta Dicha",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "6uFfTQ64",
+      "url": "http://m.flashscore.com.ve/partido/6uFfTQ64/?d=1"
     },
     {
       "match_slug": "2026-12-19_hawassa_vs_st-george",
@@ -21880,6 +21908,62 @@
       },
       "mid": "x22Ds7Et",
       "url": "http://m.flashscore.com.ve/partido/x22Ds7Et/?d=1"
+    },
+    {
+      "match_slug": "2026-12-19_al-wadi_vs_hilal-el-fasher",
+      "deporte": "Fútbol",
+      "liga": "SUDÁN: Premier League",
+      "fecha_local": "2026-12-19",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Al Wadi",
+      "equipo_visitante": "Hilal El-Fasher",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "t4AzRZnf",
+      "url": "http://m.flashscore.com.ve/partido/t4AzRZnf/?d=1"
+    },
+    {
+      "match_slug": "2026-12-19_kober_vs_al-ahli-obied",
+      "deporte": "Fútbol",
+      "liga": "SUDÁN: Premier League",
+      "fecha_local": "2026-12-19",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Kober",
+      "equipo_visitante": "Al Ahli Obied",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "SK8rPDH6",
+      "url": "http://m.flashscore.com.ve/partido/SK8rPDH6/?d=1"
     },
     {
       "match_slug": "2026-12-19_madani_vs_al-hilal-manaqil",

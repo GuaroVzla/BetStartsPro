@@ -7,6 +7,100 @@
   "total_registros": 20,
   "registros": [
     {
+      "articulo_id": "273487",
+      "titulo": "Man Utd vs Tottenham Prediction: WSL Preview",
+      "url": "https://theanalyst.com/articles/man-utd-vs-tottenham-prediction-wsl-preview-12-2026",
+      "fecha_publicacion": "2026-12-18T15:55:47.000Z",
+      "tipo": "match_preview",
+      "liga": "WSL",
+      "equipo_local": "Man Utd",
+      "equipo_visitante": "Tottenham",
+      "resumen": "It’s a crucial clash in the race for European football as Spurs travel to the Unity stadium. Here, we look ahead to the game with our Manchester United vs Tottenham prediction and preview. ",
+      "insight": {
+        "match_slug": "2026-12-18_man-utd_vs_tottenham",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "WSL",
+        "equipo_local": "Man Utd",
+        "equipo_visitante": "Tottenham",
+        "probabilidades": {
+          "home": 0.562,
+          "draw": 0.226,
+          "away": 0.212,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "Only Chelsea against West Ham (17) and Manchester United against Everton (15) have faced an opponent more often in the competition without losing.",
+          "racha_visitante": "Both teams are unbeaten in their last five WSL matches, but Tottenham will likely take greater confidence from their recent form, having secured their first victory over one of the",
+          "h2h_resumen": "Man Utd vs Tottenham Head-to-Head Man Utd and Tottenham’s last two WSL meetings have ended level, although they couldn’t have been more different."
+        },
+        "resumen": "It’s a crucial clash in the race for European football as Spurs travel to the Unity stadium. Here, we look ahead to the game with our Manchester United vs Tottenham prediction and preview. ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-18T17:37:20.954Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "258231",
+      "titulo": "WSL Match Predictions: The Opta Supercomputer’s Picks for This Week",
+      "url": "https://theanalyst.com/articles/wsl-match-predictions",
+      "fecha_publicacion": "2026-12-18T12:57:45.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 13 of the 2026-27 season. ",
+      "insight": null,
+      "capturado_en": "2026-12-18T17:37:20.954Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "273409",
+      "titulo": "Milan vs Como Prediction: Serie A Preview",
+      "url": "https://theanalyst.com/articles/milan-vs-como-prediction-serie-a-preview-12-2026",
+      "fecha_publicacion": "2026-12-18T12:55:09.000Z",
+      "tipo": "match_preview",
+      "liga": "Serie A",
+      "equipo_local": "Milan",
+      "equipo_visitante": "Como",
+      "resumen": "Milan and Como are both vying for UEFA Champions League qualification, and perhaps more, in Serie A this season. Ahead of Saturday’s clash at San Siro, here is our AC Milan vs Como prediction and preview. ",
+      "insight": {
+        "match_slug": "2026-12-18_milan_vs_como",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Serie A",
+        "equipo_local": "Milan",
+        "equipo_visitante": "Como",
+        "probabilidades": {
+          "home": 0.382,
+          "draw": 0.259,
+          "away": 0.359,
+          "inferidas": [
+            "draw"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Milan vs Como Head-to-Head This fixture has not been kind to Como in the past."
+        },
+        "resumen": "Milan and Como are both vying for UEFA Champions League qualification, and perhaps more, in Serie A this season. Ahead of Saturday’s clash at San Siro, here is our AC Milan vs Como prediction and preview. ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-18T17:37:20.955Z",
+      "notas": null
+    },
+    {
       "articulo_id": "273525",
       "titulo": "Arsenal vs Man Utd Prediction: Premier League Preview",
       "url": "https://theanalyst.com/articles/arsenal-vs-man-utd-prediction-premier-league-preview-12-2026",
@@ -44,7 +138,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-18T11:59:52.649Z",
+      "capturado_en": "2026-12-18T17:37:20.956Z",
       "notas": null
     },
     {
@@ -85,7 +179,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-18T11:59:52.649Z",
+      "capturado_en": "2026-12-18T17:37:20.956Z",
       "notas": null
     },
     {
@@ -99,7 +193,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 16 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2026-12-18T11:59:52.649Z",
+      "capturado_en": "2026-12-18T17:37:20.956Z",
       "notas": null
     },
     {
@@ -140,7 +234,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-18T11:59:52.650Z",
+      "capturado_en": "2026-12-18T17:37:20.957Z",
       "notas": null
     },
     {
@@ -154,7 +248,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 15 games of the 2026 NFL season . ",
       "insight": null,
-      "capturado_en": "2026-12-18T11:59:52.650Z",
+      "capturado_en": "2026-12-18T17:37:20.957Z",
       "notas": null
     },
     {
@@ -168,7 +262,7 @@
       "equipo_visitante": null,
       "resumen": "With the 2027 FIFA Women’s World Cup draw complete, the Opta supercomputer reveals that Spain are its early favourites to be crowned world champions in Brazil next summer. ",
       "insight": null,
-      "capturado_en": "2026-12-18T11:59:52.650Z",
+      "capturado_en": "2026-12-18T17:37:20.957Z",
       "notas": null
     },
     {
@@ -207,7 +301,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-18T11:59:52.650Z",
+      "capturado_en": "2026-12-18T17:37:20.958Z",
       "notas": null
     },
     {
@@ -246,7 +340,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-18T11:59:52.650Z",
+      "capturado_en": "2026-12-18T17:37:20.958Z",
       "notas": null
     },
     {
@@ -260,7 +354,7 @@
       "equipo_visitante": "South Dakota State",
       "resumen": "One of the goals for South Dakota and South Dakota State each season is to beat each other in their rivalry. This time, it’s different: A spot in the FCS championship game is on the line. ",
       "insight": null,
-      "capturado_en": "2026-12-18T11:59:52.651Z",
+      "capturado_en": "2026-12-18T17:37:20.961Z",
       "notas": null
     },
     {
@@ -274,7 +368,7 @@
       "equipo_visitante": null,
       "resumen": "Who will make it through to the semi-finals of the 2026-27 League Cup, and which team does the Opta supercomputer fancy to go all the way? ",
       "insight": null,
-      "capturado_en": "2026-12-18T11:59:52.651Z",
+      "capturado_en": "2026-12-18T17:37:20.961Z",
       "notas": null
     },
     {
@@ -288,7 +382,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our UEFA Women’s Champions League match predictions for Matchday 6 of 2026-27. ",
       "insight": null,
-      "capturado_en": "2026-12-18T11:59:52.651Z",
+      "capturado_en": "2026-12-18T17:37:20.961Z",
       "notas": null
     },
     {
@@ -302,7 +396,7 @@
       "equipo_visitante": null,
       "resumen": "The UEFA Women’s Champions League returns for the final matchday of the league phase on Wednesday. What are the key stories you should be keeping an eye on? ",
       "insight": null,
-      "capturado_en": "2026-12-18T11:59:52.651Z",
+      "capturado_en": "2026-12-18T17:37:20.962Z",
       "notas": null
     },
     {
@@ -316,7 +410,7 @@
       "equipo_visitante": null,
       "resumen": "Manchester United could be bottom of the Premier League on Christmas Day. The Red Devils surely can’t be relegated from the top flight, can they? ",
       "insight": null,
-      "capturado_en": "2026-12-18T11:59:52.651Z",
+      "capturado_en": "2026-12-18T17:37:20.962Z",
       "notas": null
     },
     {
@@ -330,7 +424,7 @@
       "equipo_visitante": null,
       "resumen": "Using the Opta projection model, we break down the chances of each team advancing by round in the College Football Playoff. ",
       "insight": null,
-      "capturado_en": "2026-12-18T11:59:52.653Z",
+      "capturado_en": "2026-12-18T17:37:20.962Z",
       "notas": null
     },
     {
@@ -344,7 +438,7 @@
       "equipo_visitante": null,
       "resumen": "Which teams will be relegated from the Premier League this season? Stay up to date with our live Opta supercomputer predictions for the 2026-27 Premier League relegation battle. ",
       "insight": null,
-      "capturado_en": "2026-12-18T11:59:52.653Z",
+      "capturado_en": "2026-12-18T17:37:20.962Z",
       "notas": null
     },
     {
@@ -383,7 +477,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-18T11:59:52.654Z",
+      "capturado_en": "2026-12-18T17:37:20.962Z",
       "notas": null
     },
     {
@@ -422,99 +516,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-18T11:59:52.654Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272501",
-      "titulo": "The Biggest Rome Derby in Years: Lazio and Roma Face Off as the Top Two in Serie A",
-      "url": "https://theanalyst.com/articles/lazio-vs-roma-rome-derby-serie-a-title-race-biggest",
-      "fecha_publicacion": "2026-12-12T11:10:15.000Z",
-      "tipo": "otro",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "Lazio and Roma both sit in the top two of Serie A this late into a season for the first time since either of them last won the Scudetto 26 years ago. When they face off in the Derby della Capitale on Sunday, there will be more than just bragging rights on the ",
-      "insight": null,
-      "capturado_en": "2026-12-18T11:59:52.654Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272283",
-      "titulo": "Man City vs Chelsea Prediction: Premier League Preview",
-      "url": "https://theanalyst.com/articles/man-city-vs-chelsea-prediction-premier-league-preview-12-2026",
-      "fecha_publicacion": "2026-12-12T11:10:01.000Z",
-      "tipo": "match_preview",
-      "liga": "Premier League",
-      "equipo_local": "Man City",
-      "equipo_visitante": "Chelsea",
-      "resumen": "We look ahead to Saturday’s Premier League game at Etihad Stadium with our Man City vs Chelsea prediction and preview. Can Enzo Maresca get his team back on track against his former side? ",
-      "insight": {
-        "match_slug": "2026-12-12_man-city_vs_chelsea",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Premier League",
-        "equipo_local": "Man City",
-        "equipo_visitante": "Chelsea",
-        "probabilidades": {
-          "home": 0.566,
-          "draw": 0.225,
-          "away": 0.209,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": "City are unbeaten in their last 10 Premier League games against Chelsea (W7 D3) since a 2-1 home loss in May 2021.",
-          "h2h_resumen": "Man City vs Chelsea Head-to-Head City are unbeaten in their last 10 Premier League games against Chelsea (W7 D3) since a 2-1 home loss in May 2021."
-        },
-        "resumen": "We look ahead to Saturday’s Premier League game at Etihad Stadium with our Man City vs Chelsea prediction and preview. Can Enzo Maresca get his team back on track against his former side? ",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-18T11:59:52.655Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272739",
-      "titulo": "Crystal Palace vs Man Utd Prediction: Premier League Preview",
-      "url": "https://theanalyst.com/articles/crystal-palace-vs-man-utd-prediction-premier-league-preview-12-2026",
-      "fecha_publicacion": "2026-12-11T15:13:41.000Z",
-      "tipo": "match_preview",
-      "liga": "Premier League",
-      "equipo_local": "Crystal Palace",
-      "equipo_visitante": "Man Utd",
-      "resumen": "Crystal Palace are considered the narrow favourites by the Opta supercomputer when they host Manchester United in a crucial Premier League encounter on Sunday. Look ahead to the game at Selhurst Park with our Crystal Palace vs Man Utd prediction and preview. ",
-      "insight": {
-        "match_slug": "2026-12-11_crystal-palace_vs_man-utd",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Premier League",
-        "equipo_local": "Crystal Palace",
-        "equipo_visitante": "Man Utd",
-        "probabilidades": {
-          "home": null,
-          "draw": 0.266,
-          "away": null,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "The former Tottenham and Chelsea boss has won 13 of his 15 Premier League meetings with the Eagles (D1, L1), more than against any other opponent. Indeed, his 87% win rate against Palace is the sixth highest of any manager against an oppone"
-        },
-        "resumen": "Crystal Palace are considered the narrow favourites by the Opta supercomputer when they host Manchester United in a crucial Premier League encounter on Sunday. Look ahead to the game at Selhurst Park with our Crystal Palace vs Man Utd prediction and preview. ",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-18T11:59:52.655Z",
+      "capturado_en": "2026-12-18T17:37:20.963Z",
       "notas": null
     }
   ],
