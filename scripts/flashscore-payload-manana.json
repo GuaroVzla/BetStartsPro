@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-20",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-19T16:53:50-04:00",
-  "total_partidos": 695,
+  "capturado_en": "2026-12-19T19:44:49-04:00",
+  "total_partidos": 697,
   "partidos": [
     {
       "match_slug": "2026-12-20_friburgo_vs_stuttgart",
@@ -7904,6 +7904,34 @@
       },
       "mid": "MX2zSRxS",
       "url": "http://m.flashscore.com.ve/partido/MX2zSRxS/?d=1"
+    },
+    {
+      "match_slug": "2026-12-20_celta-vigo-f_vs_granada-f",
+      "deporte": "Fútbol",
+      "liga": "ESPAÑA: Copa de la Reina",
+      "fecha_local": "2026-12-20",
+      "hora_local": "07:00",
+      "estado": "Programado",
+      "equipo_local": "Celta de Vigo F",
+      "equipo_visitante": "Granada F",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "tf1KV9w3",
+      "url": "http://m.flashscore.com.ve/partido/tf1KV9w3/?d=1"
     },
     {
       "match_slug": "2026-12-20_valencia-f_vs_sociedad-f",
@@ -18712,6 +18740,34 @@
       },
       "mid": "hKe9QtZ1",
       "url": "http://m.flashscore.com.ve/partido/hKe9QtZ1/?d=1"
+    },
+    {
+      "match_slug": "2026-12-20_amazulu_vs_kruger",
+      "deporte": "Fútbol",
+      "liga": "SUDÁFRICA: Betway Premiership",
+      "fecha_local": "2026-12-20",
+      "hora_local": "05:00",
+      "estado": "Programado",
+      "equipo_local": "AmaZulu",
+      "equipo_visitante": "Kruger United",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "x22Ds7Et",
+      "url": "http://m.flashscore.com.ve/partido/x22Ds7Et/?d=1"
     },
     {
       "match_slug": "2026-12-20_richards-bay_vs_siwelele",

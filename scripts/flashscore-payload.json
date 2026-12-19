@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-19",
   "dia": "hoy",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-19T16:53:50-04:00",
-  "total_partidos": 816,
+  "capturado_en": "2026-12-19T19:44:49-04:00",
+  "total_partidos": 813,
   "partidos": [
     {
       "match_slug": "2026-12-19_augsburgo_vs_paderborn",
@@ -508,8 +508,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: LaLiga EA Sports",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Barcelona",
       "equipo_visitante": "Real Sociedad",
       "cuotas_1x2": {
@@ -521,21 +521,21 @@
         "posicion_local": 1,
         "posicion_visitante": 7,
         "tabla_local": {
-          "jugados": 17,
-          "ganados": 16,
+          "jugados": 18,
+          "ganados": 17,
           "empates": 0,
           "perdidos": 1,
-          "goles_favor": 68,
+          "goles_favor": 71,
           "goles_contra": 18,
-          "puntos": 48
+          "puntos": 51
         },
         "tabla_visitante": {
-          "jugados": 17,
+          "jugados": 18,
           "ganados": 8,
           "empates": 1,
-          "perdidos": 8,
+          "perdidos": 9,
           "goles_favor": 28,
-          "goles_contra": 34,
+          "goles_contra": 37,
           "puntos": 25
         },
         "racha_local_ultimos_5": [
@@ -546,23 +546,23 @@
           "V"
         ],
         "racha_visitante_ultimos_5": [
-          "V",
-          "V",
-          "V",
           "D",
+          "V",
+          "V",
+          "V",
           "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 17,
-          "contra": 3,
+          "favor": 18,
+          "contra": 2,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 8,
-          "contra": 10,
+          "contra": 9,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Real Sociedad 2-1 Barcelona; Barcelona 2-1 Real Sociedad; Barcelona 4-0 Real Sociedad"
+        "h2h_resumen": "Últimos 3 H2H: Barcelona 3-0 Real Sociedad; Real Sociedad 2-1 Barcelona; Barcelona 2-1 Real Sociedad"
       },
       "mid": "lh8eYsSh",
       "url": "http://m.flashscore.com.ve/partido/lh8eYsSh/?d=0"
@@ -1020,8 +1020,8 @@
       "deporte": "Fútbol",
       "liga": "ITALIA: Serie A",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:45",
+      "estado": "Programado",
       "equipo_local": "Roma",
       "equipo_visitante": "Juventus",
       "cuotas_1x2": {
@@ -1031,50 +1031,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 4,
-        "posicion_visitante": 7,
+        "posicion_visitante": 6,
         "tabla_local": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 10,
           "empates": 3,
-          "perdidos": 2,
+          "perdidos": 3,
           "goles_favor": 41,
-          "goles_contra": 14,
+          "goles_contra": 17,
           "puntos": 33
         },
         "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 7,
+          "jugados": 16,
+          "ganados": 8,
           "empates": 3,
           "perdidos": 5,
-          "goles_favor": 24,
+          "goles_favor": 27,
           "goles_contra": 17,
-          "puntos": 24
+          "puntos": 27
         },
         "racha_local_ultimos_5": [
           "D",
+          "D",
           "E",
           "D",
-          "V",
-          "E"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
+          "V",
           "D",
           "V",
           "V",
-          "V",
-          "D"
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 7,
-          "contra": 5,
+          "favor": 5,
+          "contra": 6,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 12,
-          "contra": 7,
+          "favor": 15,
+          "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Roma 3-3 Juventus; Juventus 2-1 Roma; Roma 1-1 Juventus"
+        "h2h_resumen": "Últimos 3 H2H: Roma 0-3 Juventus; Roma 3-3 Juventus; Juventus 2-1 Roma"
       },
       "mid": "8OsUw85e",
       "url": "http://m.flashscore.com.ve/partido/8OsUw85e/?d=0"
@@ -1140,8 +1140,8 @@
       "deporte": "Fútbol",
       "liga": "ÁFRICA: Liga de Campeones CAF",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Berkane (Mar)",
       "equipo_visitante": "Simba (Tan)",
       "cuotas_1x2": {
@@ -1158,7 +1158,7 @@
         "racha_visitante_ultimos_5": null,
         "goles_local_ultimos_5": null,
         "goles_visitante_ultimos_5": null,
-        "h2h_resumen": "Últimos 3 H2H: Simba 1-1 Berkane; Berkane 2-0 Simba; Simba 1-0 Berkane"
+        "h2h_resumen": "Últimos 3 H2H: Berkane 1-0 Simba; Simba 1-1 Berkane; Berkane 2-0 Simba"
       },
       "mid": "6acwfwbK",
       "url": "http://m.flashscore.com.ve/partido/6acwfwbK/?d=0"
@@ -1168,8 +1168,8 @@
       "deporte": "Fútbol",
       "liga": "ÁFRICA: Liga de Campeones CAF",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Maghreb Fez (Mar)",
       "equipo_visitante": "Horoya (Gui)",
       "cuotas_1x2": {
@@ -1186,7 +1186,7 @@
         "racha_visitante_ultimos_5": null,
         "goles_local_ultimos_5": null,
         "goles_visitante_ultimos_5": null,
-        "h2h_resumen": "Últimos 2 H2H: Maghreb Fez 3-0 Horoya; Horoya 1-1 Maghreb Fez"
+        "h2h_resumen": "Últimos 3 H2H: Maghreb Fez 4-0 Horoya; Maghreb Fez 3-0 Horoya; Horoya 1-1 Maghreb Fez"
       },
       "mid": "QoRl1f5m",
       "url": "http://m.flashscore.com.ve/partido/QoRl1f5m/?d=0"
@@ -1270,7 +1270,7 @@
         "racha_visitante_ultimos_5": null,
         "goles_local_ultimos_5": null,
         "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Durban City 0-5 Al Ahly Tripoli"
       },
       "mid": "r9ClSEjK",
       "url": "http://m.flashscore.com.ve/partido/r9ClSEjK/?d=0"
@@ -1280,8 +1280,8 @@
       "deporte": "Fútbol",
       "liga": "ÁFRICA: Copa Confederaciones CAF",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "FAR Rabat (Mar)",
       "equipo_visitante": "Azam (Tan)",
       "cuotas_1x2": {
@@ -1298,7 +1298,7 @@
         "racha_visitante_ultimos_5": null,
         "goles_local_ultimos_5": null,
         "goles_visitante_ultimos_5": null,
-        "h2h_resumen": "Últimos 2 H2H: FAR Rabat 2-1 Azam; Azam 0-0 FAR Rabat"
+        "h2h_resumen": "Últimos 3 H2H: FAR Rabat 1-0 Azam; FAR Rabat 2-1 Azam; Azam 0-0 FAR Rabat"
       },
       "mid": "SvyNnnXA",
       "url": "http://m.flashscore.com.ve/partido/SvyNnnXA/?d=0"
@@ -2012,8 +2012,8 @@
       "deporte": "Fútbol",
       "liga": "ALEMANIA: 2. Bundesliga",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:30",
+      "estado": "Programado",
       "equipo_local": "Bochum",
       "equipo_visitante": "Magdeburgo",
       "cuotas_1x2": {
@@ -2025,48 +2025,48 @@
         "posicion_local": 6,
         "posicion_visitante": 2,
         "tabla_local": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 7,
           "empates": 2,
-          "perdidos": 6,
-          "goles_favor": 20,
-          "goles_contra": 18,
+          "perdidos": 7,
+          "goles_favor": 22,
+          "goles_contra": 21,
           "puntos": 23
         },
         "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 9,
+          "jugados": 16,
+          "ganados": 10,
           "empates": 3,
           "perdidos": 3,
-          "goles_favor": 33,
-          "goles_contra": 17,
-          "puntos": 30
+          "goles_favor": 36,
+          "goles_contra": 19,
+          "puntos": 33
         },
         "racha_local_ultimos_5": [
+          "D",
           "V",
           "V",
           "D",
-          "V",
-          "D"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
-          "E",
           "V",
+          "E",
           "V",
           "V",
           "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 10,
-          "contra": 7,
+          "favor": 12,
+          "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 12,
-          "contra": 4,
+          "favor": 11,
+          "contra": 5,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Magdeburgo 4-1 Bochum; Bochum 2-0 Magdeburgo; Magdeburgo 1-1 Bochum"
+        "h2h_resumen": "Últimos 3 H2H: Bochum 2-3 Magdeburgo; Magdeburgo 4-1 Bochum; Bochum 2-0 Magdeburgo"
       },
       "mid": "dzcTe0qJ",
       "url": "http://m.flashscore.com.ve/partido/dzcTe0qJ/?d=0"
@@ -3416,8 +3416,8 @@
       "deporte": "Fútbol",
       "liga": "ARGENTINA: Primera Nacional - Ascenso - Playoffs",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:30",
+      "estado": "Programado",
       "equipo_local": "Deportivo Madryn",
       "equipo_visitante": "Colón",
       "cuotas_1x2": {
@@ -3444,8 +3444,8 @@
       "deporte": "Fútbol",
       "liga": "ARGENTINA: Trofeo de Campeones",
       "fecha_local": "2026-12-19",
-      "hora_local": "18:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "River Plate",
       "equipo_visitante": "Belgrano",
       "cuotas_1x2": {
@@ -3472,8 +3472,8 @@
       "deporte": "Fútbol",
       "liga": "ARGENTINA: Primera A Femenina - Ascenso - Playoffs",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Racing Club F",
       "equipo_visitante": "Boca Jrs. F",
       "cuotas_1x2": {
@@ -3976,8 +3976,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Jupiler Pro League",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:45",
+      "estado": "Programado",
       "equipo_local": "Charleroi",
       "equipo_visitante": "Genk",
       "cuotas_1x2": {
@@ -4004,8 +4004,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Jupiler Pro League",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:45",
+      "estado": "Programado",
       "equipo_local": "Lommel SK",
       "equipo_visitante": "RAAL La Louviere",
       "cuotas_1x2": {
@@ -4088,8 +4088,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Challenger Pro League",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Club Brujas Sub-23",
       "equipo_visitante": "Francs Borains",
       "cuotas_1x2": {
@@ -5432,8 +5432,8 @@
       "deporte": "Fútbol",
       "liga": "COLOMBIA: Copa Colombia - Segunda fase",
       "fecha_local": "2026-12-19",
-      "hora_local": "19:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Once Caldas",
       "equipo_visitante": "América de Cali",
       "cuotas_1x2": {
@@ -6692,8 +6692,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: LaLiga Hypermotion",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Almería",
       "equipo_visitante": "Real Valladolid",
       "cuotas_1x2": {
@@ -6832,8 +6832,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Primera Federación - Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Lugo",
       "equipo_visitante": "Barakaldo",
       "cuotas_1x2": {
@@ -10132,34 +10132,6 @@
       "url": "http://m.flashscore.com.ve/partido/WG9PyIwI/?d=0"
     },
     {
-      "match_slug": "2026-12-19_celta-vigo-f_vs_granada-f",
-      "deporte": "Fútbol",
-      "liga": "ESPAÑA: Copa de la Reina",
-      "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "Programado",
-      "equipo_local": "Celta de Vigo F",
-      "equipo_visitante": "Granada F",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "tf1KV9w3",
-      "url": "http://m.flashscore.com.ve/partido/tf1KV9w3/?d=0"
-    },
-    {
       "match_slug": "2026-12-19_argual-f_vs_madrid-f",
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Copa de la Reina",
@@ -10298,34 +10270,6 @@
       },
       "mid": "z1tETZ0m",
       "url": "http://m.flashscore.com.ve/partido/z1tETZ0m/?d=0"
-    },
-    {
-      "match_slug": "2026-12-19_ethiopia-nigd-bank_vs_hadiya-hossana",
-      "deporte": "Fútbol",
-      "liga": "ETIOPÍA: Premier League",
-      "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
-      "equipo_local": "Ethiopia Nigd Bank",
-      "equipo_visitante": "Hadiya Hossana",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "bFBnVnxh",
-      "url": "http://m.flashscore.com.ve/partido/bFBnVnxh/?d=0"
     },
     {
       "match_slug": "2026-12-19_ethiopian-insurance_vs_welayta-dicha",
@@ -10696,8 +10640,8 @@
       "deporte": "Fútbol",
       "liga": "FRANCIA: Copa de Francia",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Milizac",
       "equipo_visitante": "PSG",
       "cuotas_1x2": {
@@ -10836,8 +10780,8 @@
       "deporte": "Fútbol",
       "liga": "FRANCIA: Premiere Ligue Femenina",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Lyon F",
       "equipo_visitante": "Fleury 91 F",
       "cuotas_1x2": {
@@ -13580,8 +13524,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:45",
+      "estado": "Programado",
       "equipo_local": "Tamworth",
       "equipo_visitante": "Hartlepool",
       "cuotas_1x2": {
@@ -19740,8 +19684,8 @@
       "deporte": "Fútbol",
       "liga": "MUNDIAL: Amistosos de Clubs",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "ASA (Bra)",
       "equipo_visitante": "Academica Vitoria (Bra)",
       "cuotas_1x2": {
@@ -20356,8 +20300,8 @@
       "deporte": "Fútbol",
       "liga": "PAÍSES BAJOS: Eredivisie",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Utrecht",
       "equipo_visitante": "Heerenveen",
       "cuotas_1x2": {
@@ -20412,7 +20356,7 @@
       "deporte": "Fútbol",
       "liga": "PAÍSES BAJOS: Keuken Kampioen Divisie",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
+      "hora_local": "15:00",
       "estado": "Programado",
       "equipo_local": "Almere City",
       "equipo_visitante": "Vitesse",
@@ -20608,8 +20552,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Liga Portugal",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:30",
+      "estado": "Programado",
       "equipo_local": "Arouca",
       "equipo_visitante": "Casa Pia",
       "cuotas_1x2": {
@@ -21084,8 +21028,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Liga BPI Femenina",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Braga F",
       "equipo_visitante": "Vitória Guimaraes F",
       "cuotas_1x2": {
@@ -21862,34 +21806,6 @@
       },
       "mid": "8nS3N3TO",
       "url": "http://m.flashscore.com.ve/partido/8nS3N3TO/?d=0"
-    },
-    {
-      "match_slug": "2026-12-19_amazulu_vs_kruger",
-      "deporte": "Fútbol",
-      "liga": "SUDÁFRICA: Betway Premiership",
-      "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "Programado",
-      "equipo_local": "AmaZulu",
-      "equipo_visitante": "Kruger United",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "x22Ds7Et",
-      "url": "http://m.flashscore.com.ve/partido/x22Ds7Et/?d=0"
     },
     {
       "match_slug": "2026-12-19_al-wadi_vs_hilal-el-fasher",
