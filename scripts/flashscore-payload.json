@@ -6,7 +6,7 @@
   "fecha_local": "2026-12-19",
   "dia": "hoy",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-19T07:30:52-04:00",
+  "capturado_en": "2026-12-19T12:32:32-04:00",
   "total_partidos": 819,
   "partidos": [
     {
@@ -24,29 +24,29 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 9,
+        "posicion_local": 6,
         "posicion_visitante": 15,
         "tabla_local": {
-          "jugados": 13,
-          "ganados": 5,
+          "jugados": 14,
+          "ganados": 6,
           "empates": 3,
           "perdidos": 5,
-          "goles_favor": 31,
-          "goles_contra": 25,
-          "puntos": 18
+          "goles_favor": 34,
+          "goles_contra": 27,
+          "puntos": 21
         },
         "tabla_visitante": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 3,
           "empates": 4,
-          "perdidos": 6,
-          "goles_favor": 17,
-          "goles_contra": 21,
+          "perdidos": 7,
+          "goles_favor": 19,
+          "goles_contra": 24,
           "puntos": 13
         },
         "racha_local_ultimos_5": [
-          "D",
           "V",
+          "D",
           "V",
           "V",
           "V"
@@ -54,21 +54,21 @@
         "racha_visitante_ultimos_5": [
           "D",
           "D",
-          "V",
           "D",
-          "V"
+          "V",
+          "D"
         ],
         "goles_local_ultimos_5": {
           "favor": 13,
-          "contra": 6,
+          "contra": 7,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 13,
-          "contra": 11,
+          "favor": 11,
+          "contra": 13,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Augsburgo 0-0 Paderborn; Paderborn 0-1 Augsburgo; Paderborn 2-1 Augsburgo"
+        "h2h_resumen": "Últimos 3 H2H: Augsburgo 3-2 Paderborn; Augsburgo 0-0 Paderborn; Paderborn 0-1 Augsburgo"
       },
       "mid": "44W2Uk3k",
       "url": "http://m.flashscore.com.ve/partido/44W2Uk3k/?d=0"
@@ -88,51 +88,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 3,
-        "posicion_visitante": 6,
+        "posicion_local": 1,
+        "posicion_visitante": 8,
         "tabla_local": {
-          "jugados": 13,
-          "ganados": 9,
+          "jugados": 14,
+          "ganados": 10,
           "empates": 1,
           "perdidos": 3,
-          "goles_favor": 32,
-          "goles_contra": 19,
-          "puntos": 28
+          "goles_favor": 36,
+          "goles_contra": 20,
+          "puntos": 31
         },
         "tabla_visitante": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 5,
           "empates": 5,
-          "perdidos": 3,
-          "goles_favor": 22,
-          "goles_contra": 25,
+          "perdidos": 4,
+          "goles_favor": 23,
+          "goles_contra": 29,
           "puntos": 20
         },
         "racha_local_ultimos_5": [
           "V",
           "V",
           "V",
-          "D",
-          "V"
+          "V",
+          "D"
         ],
         "racha_visitante_ultimos_5": [
+          "D",
           "E",
           "V",
           "V",
-          "E",
-          "V"
+          "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 16,
+          "favor": 18,
           "contra": 7,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 12,
-          "contra": 7,
+          "contra": 11,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Eintracht Fráncfort 1-3 Bayer Leverkusen; Bayer Leverkusen 3-1 Eintracht Fráncfort; Eintracht Fráncfort 1-4 Bayer Leverkusen"
+        "h2h_resumen": "Últimos 3 H2H: Bayer Leverkusen 4-1 Eintracht Fráncfort; Eintracht Fráncfort 1-3 Bayer Leverkusen; Bayer Leverkusen 3-1 Eintracht Fráncfort"
       },
       "mid": "SOxPyYAF",
       "url": "http://m.flashscore.com.ve/partido/SOxPyYAF/?d=0"
@@ -152,43 +152,43 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 8,
-        "posicion_visitante": 14,
+        "posicion_local": 7,
+        "posicion_visitante": 13,
         "tabla_local": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 6,
-          "empates": 1,
+          "empates": 2,
           "perdidos": 6,
-          "goles_favor": 26,
-          "goles_contra": 27,
-          "puntos": 19
+          "goles_favor": 27,
+          "goles_contra": 28,
+          "puntos": 20
         },
         "tabla_visitante": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 5,
-          "empates": 1,
+          "empates": 2,
           "perdidos": 7,
-          "goles_favor": 13,
-          "goles_contra": 28,
-          "puntos": 16
+          "goles_favor": 14,
+          "goles_contra": 29,
+          "puntos": 17
         },
         "racha_local_ultimos_5": [
+          "E",
           "V",
           "V",
-          "D",
           "D",
           "D"
         ],
         "racha_visitante_ultimos_5": [
+          "E",
           "D",
           "V",
           "E",
-          "D",
-          "E"
+          "D"
         ],
         "goles_local_ultimos_5": {
           "favor": 10,
-          "contra": 11,
+          "contra": 10,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
@@ -196,7 +196,7 @@
           "contra": 9,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Hamburgo 0-0 Elversberg; Elversberg 4-2 Hamburgo; Hamburgo 1-0 Elversberg"
+        "h2h_resumen": "Últimos 3 H2H: Elversberg 1-1 Hamburgo; Hamburgo 0-0 Elversberg; Elversberg 4-2 Hamburgo"
       },
       "mid": "8KBzqkIr",
       "url": "http://m.flashscore.com.ve/partido/8KBzqkIr/?d=0"
@@ -217,50 +217,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 12,
-        "posicion_visitante": 11,
+        "posicion_visitante": 10,
         "tabla_local": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 5,
-          "empates": 1,
+          "empates": 2,
           "perdidos": 7,
-          "goles_favor": 25,
-          "goles_contra": 28,
-          "puntos": 16
+          "goles_favor": 27,
+          "goles_contra": 30,
+          "puntos": 17
         },
         "tabla_visitante": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 4,
-          "empates": 4,
+          "empates": 5,
           "perdidos": 5,
-          "goles_favor": 20,
-          "goles_contra": 18,
-          "puntos": 16
+          "goles_favor": 22,
+          "goles_contra": 20,
+          "puntos": 17
         },
         "racha_local_ultimos_5": [
+          "E",
           "D",
           "V",
           "V",
-          "D",
           "D"
         ],
         "racha_visitante_ultimos_5": [
+          "E",
           "V",
           "D",
           "D",
-          "V",
-          "E"
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 8,
+          "favor": 9,
           "contra": 11,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 12,
-          "contra": 9,
+          "favor": 13,
+          "contra": 10,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Colonia 2-1 Mainz; Mainz 0-1 Colonia; Mainz 1-1 Colonia"
+        "h2h_resumen": "Últimos 3 H2H: Mainz 2-2 Colonia; Colonia 2-1 Mainz; Mainz 0-1 Colonia"
       },
       "mid": "xIUASTX1",
       "url": "http://m.flashscore.com.ve/partido/xIUASTX1/?d=0"
@@ -281,7 +281,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 5,
-        "posicion_visitante": 1,
+        "posicion_visitante": 2,
         "tabla_local": {
           "jugados": 13,
           "ganados": 7,
@@ -347,48 +347,48 @@
         "posicion_local": 5,
         "posicion_visitante": 10,
         "tabla_local": {
-          "jugados": 16,
-          "ganados": 7,
+          "jugados": 17,
+          "ganados": 8,
           "empates": 5,
           "perdidos": 4,
-          "goles_favor": 28,
+          "goles_favor": 32,
           "goles_contra": 23,
-          "puntos": 26
+          "puntos": 29
         },
         "tabla_visitante": {
-          "jugados": 16,
+          "jugados": 17,
           "ganados": 6,
           "empates": 3,
-          "perdidos": 7,
+          "perdidos": 8,
           "goles_favor": 25,
-          "goles_contra": 36,
+          "goles_contra": 40,
           "puntos": 21
         },
         "racha_local_ultimos_5": [
-          "E",
-          "E",
           "V",
+          "E",
+          "E",
           "V",
           "V"
         ],
         "racha_visitante_ultimos_5": [
+          "D",
           "E",
           "D",
           "D",
-          "V",
           "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 19,
-          "contra": 5,
+          "contra": 3,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 9,
-          "contra": 9,
+          "favor": 6,
+          "contra": 11,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Sevilla 0-2 R. Racing Club; R. Racing Club 0-1 Sevilla; R. Racing Club 0-3 Sevilla"
+        "h2h_resumen": "Últimos 3 H2H: Sevilla 4-0 R. Racing Club; Sevilla 0-2 R. Racing Club; R. Racing Club 0-1 Sevilla"
       },
       "mid": "6BmTnssn",
       "url": "http://m.flashscore.com.ve/partido/6BmTnssn/?d=0"
@@ -398,8 +398,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: LaLiga EA Sports",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:15",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Valencia",
       "equipo_visitante": "Espanyol",
       "cuotas_1x2": {
@@ -601,50 +601,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 5,
-        "posicion_visitante": 10,
+        "posicion_visitante": 6,
         "tabla_local": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 6,
           "empates": 7,
-          "perdidos": 2,
-          "goles_favor": 28,
-          "goles_contra": 13,
+          "perdidos": 3,
+          "goles_favor": 29,
+          "goles_contra": 17,
           "puntos": 25
         },
         "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 6,
+          "jugados": 16,
+          "ganados": 7,
           "empates": 4,
           "perdidos": 5,
-          "goles_favor": 21,
-          "goles_contra": 20,
-          "puntos": 22
+          "goles_favor": 25,
+          "goles_contra": 21,
+          "puntos": 25
         },
         "racha_local_ultimos_5": [
+          "D",
           "V",
           "E",
           "E",
-          "V",
           "V"
         ],
         "racha_visitante_ultimos_5": [
           "V",
+          "V",
           "D",
           "V",
-          "V",
-          "E"
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 12,
-          "contra": 2,
+          "favor": 9,
+          "contra": 6,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 4,
+          "favor": 10,
+          "contra": 3,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Newcastle 2-3 Brentford; Brentford 3-1 Newcastle; Newcastle 2-1 Brentford"
+        "h2h_resumen": "Últimos 3 H2H: Brentford 1-4 Newcastle; Newcastle 2-3 Brentford; Brentford 3-1 Newcastle"
       },
       "mid": "61OFdvHb",
       "url": "http://m.flashscore.com.ve/partido/61OFdvHb/?d=0"
@@ -654,8 +654,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Bournemouth",
       "equipo_visitante": "Coventry",
       "cuotas_1x2": {
@@ -718,8 +718,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Leeds Utd",
       "equipo_visitante": "Fulham",
       "cuotas_1x2": {
@@ -728,7 +728,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 7,
+        "posicion_local": 8,
         "posicion_visitante": 16,
         "tabla_local": {
           "jugados": 15,
@@ -782,8 +782,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Manchester City",
       "equipo_visitante": "Hull",
       "cuotas_1x2": {
@@ -793,7 +793,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 19,
-        "posicion_visitante": 6,
+        "posicion_visitante": 7,
         "tabla_local": {
           "jugados": 15,
           "ganados": 2,
@@ -920,51 +920,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 17,
-        "posicion_visitante": 18,
+        "posicion_local": 15,
+        "posicion_visitante": 19,
         "tabla_local": {
-          "jugados": 15,
-          "ganados": 3,
+          "jugados": 16,
+          "ganados": 4,
           "empates": 3,
           "perdidos": 9,
-          "goles_favor": 18,
-          "goles_contra": 33,
-          "puntos": 12
+          "goles_favor": 22,
+          "goles_contra": 34,
+          "puntos": 15
         },
         "tabla_visitante": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 3,
           "empates": 2,
-          "perdidos": 10,
-          "goles_favor": 11,
-          "goles_contra": 26,
+          "perdidos": 11,
+          "goles_favor": 12,
+          "goles_contra": 30,
           "puntos": 11
         },
         "racha_local_ultimos_5": [
           "V",
-          "D",
-          "D",
-          "E",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
           "V",
           "D",
+          "D",
+          "E"
+        ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "V",
           "D",
           "D",
           "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 3,
-          "contra": 6,
+          "favor": 7,
+          "contra": 5,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 3,
-          "contra": 11,
+          "contra": 13,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Sassuolo 0-0 Parma; Parma 1-0 Sassuolo; Sassuolo 1-1 Parma"
+        "h2h_resumen": "Últimos 3 H2H: Sassuolo 4-1 Parma; Sassuolo 0-0 Parma; Parma 1-0 Sassuolo"
       },
       "mid": "Gloxxnz8",
       "url": "http://m.flashscore.com.ve/partido/Gloxxnz8/?d=0"
@@ -1102,8 +1102,8 @@
       "deporte": "Fútbol",
       "liga": "ÁFRICA: Liga de Campeones CAF",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Club Africain (Tun)",
       "equipo_visitante": "MC Alger (Alg)",
       "cuotas_1x2": {
@@ -1130,8 +1130,8 @@
       "deporte": "Fútbol",
       "liga": "ÁFRICA: Liga de Campeones CAF",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Zamalek (Egy)",
       "equipo_visitante": "Young Africans (Tan)",
       "cuotas_1x2": {
@@ -1232,7 +1232,7 @@
         "racha_visitante_ultimos_5": null,
         "goles_local_ultimos_5": null,
         "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Red Arrows 1-1 Singida Black Stars"
       },
       "mid": "Wnz9KNlB",
       "url": "http://m.flashscore.com.ve/partido/Wnz9KNlB/?d=0"
@@ -1242,8 +1242,8 @@
       "deporte": "Fútbol",
       "liga": "ÁFRICA: Copa Confederaciones CAF",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Primeiro de Agosto (Ang)",
       "equipo_visitante": "Kara (Tog)",
       "cuotas_1x2": {
@@ -1339,48 +1339,48 @@
         "posicion_local": 3,
         "posicion_visitante": 8,
         "tabla_local": {
-          "jugados": 16,
+          "jugados": 17,
           "ganados": 6,
-          "empates": 5,
+          "empates": 6,
           "perdidos": 5,
-          "goles_favor": 20,
-          "goles_contra": 20,
-          "puntos": 23
+          "goles_favor": 21,
+          "goles_contra": 21,
+          "puntos": 24
         },
         "tabla_visitante": {
-          "jugados": 16,
+          "jugados": 17,
           "ganados": 4,
-          "empates": 5,
+          "empates": 6,
           "perdidos": 7,
-          "goles_favor": 15,
-          "goles_contra": 23,
-          "puntos": 17
+          "goles_favor": 16,
+          "goles_contra": 24,
+          "puntos": 18
         },
         "racha_local_ultimos_5": [
           "E",
+          "E",
           "D",
           "V",
-          "V",
-          "E"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
           "E",
-          "D",
-          "D",
           "E",
-          "V"
+          "D",
+          "D",
+          "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 5,
-          "contra": 5,
+          "favor": 6,
+          "contra": 6,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 3,
-          "contra": 7,
+          "contra": 8,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Vllaznia 2-0 Tirana; Tirana 1-0 Vllaznia; Vllaznia 3-1 Tirana"
+        "h2h_resumen": "Últimos 3 H2H: Tirana 1-1 Vllaznia; Vllaznia 2-0 Tirana; Tirana 1-0 Vllaznia"
       },
       "mid": "CjL98vB4",
       "url": "http://m.flashscore.com.ve/partido/CjL98vB4/?d=0"
@@ -1400,42 +1400,42 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 10,
-        "posicion_visitante": 9,
+        "posicion_local": 9,
+        "posicion_visitante": 10,
         "tabla_local": {
-          "jugados": 16,
-          "ganados": 3,
+          "jugados": 17,
+          "ganados": 4,
           "empates": 5,
           "perdidos": 8,
-          "goles_favor": 17,
+          "goles_favor": 18,
           "goles_contra": 30,
-          "puntos": 14
+          "puntos": 17
         },
         "tabla_visitante": {
-          "jugados": 16,
+          "jugados": 17,
           "ganados": 3,
           "empates": 6,
-          "perdidos": 7,
+          "perdidos": 8,
           "goles_favor": 12,
-          "goles_contra": 18,
+          "goles_contra": 19,
           "puntos": 15
         },
         "racha_local_ultimos_5": [
+          "V",
           "D",
           "D",
-          "E",
-          "D",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "E",
-          "E",
-          "E",
           "E",
           "D"
         ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "E",
+          "E",
+          "E",
+          "E"
+        ],
         "goles_local_ultimos_5": {
-          "favor": 4,
+          "favor": 5,
           "contra": 9,
           "partidos": 5
         },
@@ -1444,7 +1444,7 @@
           "contra": 3,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Laci 1-0 Vora; Laci 4-1 Vora; Laci 3-0 Vora"
+        "h2h_resumen": "Últimos 3 H2H: Vora 1-0 Laci; Laci 1-0 Vora; Laci 4-1 Vora"
       },
       "mid": "vwN1A0th",
       "url": "http://m.flashscore.com.ve/partido/vwN1A0th/?d=0"
@@ -1454,8 +1454,8 @@
       "deporte": "Fútbol",
       "liga": "ALBANIA: Superliga",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Skenderbeu",
       "equipo_visitante": "Partizani",
       "cuotas_1x2": {
@@ -1593,50 +1593,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 7,
-        "posicion_visitante": 3,
+        "posicion_visitante": 4,
         "tabla_local": {
-          "jugados": 14,
-          "ganados": 6,
+          "jugados": 15,
+          "ganados": 7,
           "empates": 1,
           "perdidos": 7,
-          "goles_favor": 18,
+          "goles_favor": 19,
           "goles_contra": 19,
-          "puntos": 19
+          "puntos": 22
         },
         "tabla_visitante": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 6,
           "empates": 9,
-          "perdidos": 0,
+          "perdidos": 1,
           "goles_favor": 21,
-          "goles_contra": 12,
+          "goles_contra": 13,
           "puntos": 27
         },
         "racha_local_ultimos_5": [
+          "V",
           "D",
           "E",
-          "D",
           "D",
           "D"
         ],
         "racha_visitante_ultimos_5": [
+          "D",
           "V",
           "E",
           "E",
-          "V",
-          "E"
+          "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 6,
-          "contra": 14,
+          "contra": 9,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 10,
-          "contra": 6,
+          "favor": 8,
+          "contra": 5,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Bylis 1-0 Kukësi; Bylis 1-1 Kukësi; Kukësi 2-0 Bylis"
+        "h2h_resumen": "Últimos 3 H2H: Kukësi 1-0 Bylis; Bylis 1-0 Kukësi; Bylis 1-1 Kukësi"
       },
       "mid": "hWu6lf9r",
       "url": "http://m.flashscore.com.ve/partido/hWu6lf9r/?d=0"
@@ -1659,48 +1659,48 @@
         "posicion_local": 10,
         "posicion_visitante": 8,
         "tabla_local": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 3,
-          "empates": 4,
+          "empates": 5,
           "perdidos": 8,
           "goles_favor": 6,
           "goles_contra": 18,
-          "puntos": 13
+          "puntos": 14
         },
         "tabla_visitante": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 4,
-          "empates": 3,
+          "empates": 4,
           "perdidos": 8,
           "goles_favor": 15,
           "goles_contra": 23,
-          "puntos": 15
+          "puntos": 16
         },
         "racha_local_ultimos_5": [
           "E",
-          "V",
           "E",
           "V",
+          "E",
           "V"
         ],
         "racha_visitante_ultimos_5": [
+          "E",
           "V",
           "D",
           "D",
-          "E",
-          "D"
+          "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 3,
+          "favor": 2,
           "contra": 0,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 4,
-          "contra": 10,
+          "favor": 3,
+          "contra": 8,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 1 H2H: Kastrioti 2-0 Oriku"
+        "h2h_resumen": "Últimos 2 H2H: Oriku 0-0 Kastrioti; Kastrioti 2-0 Oriku"
       },
       "mid": "bmZ78F0E",
       "url": "http://m.flashscore.com.ve/partido/bmZ78F0E/?d=0"
@@ -1723,48 +1723,48 @@
         "posicion_local": 2,
         "posicion_visitante": 9,
         "tabla_local": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 8,
-          "empates": 5,
+          "empates": 6,
           "perdidos": 2,
-          "goles_favor": 25,
-          "goles_contra": 12,
-          "puntos": 29
+          "goles_favor": 26,
+          "goles_contra": 13,
+          "puntos": 30
         },
         "tabla_visitante": {
-          "jugados": 14,
+          "jugados": 15,
           "ganados": 4,
-          "empates": 3,
+          "empates": 4,
           "perdidos": 7,
-          "goles_favor": 7,
-          "goles_contra": 17,
-          "puntos": 15
+          "goles_favor": 8,
+          "goles_contra": 18,
+          "puntos": 16
         },
         "racha_local_ultimos_5": [
+          "E",
           "D",
-          "V",
           "V",
           "V",
           "V"
         ],
         "racha_visitante_ultimos_5": [
+          "E",
           "D",
           "D",
           "D",
-          "V",
-          "D"
+          "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 11,
-          "contra": 4,
+          "contra": 5,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 3,
-          "contra": 10,
+          "contra": 7,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Korabi Peshkopi 0-2 Pogradeci; Pogradeci 4-1 Korabi Peshkopi; Pogradeci 3-1 Korabi Peshkopi"
+        "h2h_resumen": "Últimos 3 H2H: Pogradeci 1-1 Korabi Peshkopi; Korabi Peshkopi 0-2 Pogradeci; Pogradeci 4-1 Korabi Peshkopi"
       },
       "mid": "MmkzfGoL",
       "url": "http://m.flashscore.com.ve/partido/MmkzfGoL/?d=0"
@@ -1785,50 +1785,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 12,
-        "posicion_visitante": 4,
+        "posicion_visitante": 3,
         "tabla_local": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 1,
           "empates": 5,
-          "perdidos": 9,
+          "perdidos": 10,
           "goles_favor": 15,
-          "goles_contra": 32,
+          "goles_contra": 33,
           "puntos": 8
         },
         "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 7,
+          "jugados": 16,
+          "ganados": 8,
           "empates": 5,
           "perdidos": 3,
-          "goles_favor": 26,
+          "goles_favor": 27,
           "goles_contra": 13,
-          "puntos": 26
+          "puntos": 29
         },
         "racha_local_ultimos_5": [
           "D",
-          "E",
           "D",
+          "E",
           "D",
           "D"
         ],
         "racha_visitante_ultimos_5": [
+          "V",
           "D",
           "V",
           "V",
-          "V",
-          "E"
+          "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 3,
-          "contra": 10,
+          "contra": 9,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 12,
-          "contra": 5,
+          "favor": 11,
+          "contra": 3,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 1 H2H: Flamurtari 2-0 Sopoti Librazhd"
+        "h2h_resumen": "Últimos 2 H2H: Sopoti Librazhd 0-1 Flamurtari; Flamurtari 2-0 Sopoti Librazhd"
       },
       "mid": "6DxG6gVQ",
       "url": "http://m.flashscore.com.ve/partido/6DxG6gVQ/?d=0"
@@ -1849,50 +1849,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 18,
-        "posicion_visitante": 8,
+        "posicion_visitante": 7,
         "tabla_local": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 3,
           "empates": 3,
-          "perdidos": 9,
-          "goles_favor": 17,
-          "goles_contra": 33,
+          "perdidos": 10,
+          "goles_favor": 20,
+          "goles_contra": 37,
           "puntos": 12
         },
         "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 5,
+          "jugados": 16,
+          "ganados": 6,
           "empates": 4,
           "perdidos": 6,
-          "goles_favor": 22,
-          "goles_contra": 23,
-          "puntos": 19
+          "goles_favor": 26,
+          "goles_contra": 26,
+          "puntos": 22
         },
         "racha_local_ultimos_5": [
           "D",
           "D",
           "D",
-          "E",
-          "D"
+          "D",
+          "E"
         ],
         "racha_visitante_ultimos_5": [
           "V",
+          "V",
           "E",
           "D",
-          "V",
-          "E"
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 4,
-          "contra": 12,
+          "favor": 5,
+          "contra": 13,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 5,
+          "favor": 10,
+          "contra": 6,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Karlsruher 3-3 Dynamo Dresden; Dynamo Dresden 3-3 Karlsruher; Karlsruher 2-2 Dynamo Dresden"
+        "h2h_resumen": "Últimos 3 H2H: Karlsruher 3-4 Dynamo Dresden; Karlsruher 3-3 Dynamo Dresden; Dynamo Dresden 3-3 Karlsruher"
       },
       "mid": "OtkFJ3yQ",
       "url": "http://m.flashscore.com.ve/partido/OtkFJ3yQ/?d=0"
@@ -1912,38 +1912,38 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 9,
+        "posicion_local": 10,
         "posicion_visitante": 1,
         "tabla_local": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 4,
           "empates": 7,
-          "perdidos": 4,
-          "goles_favor": 18,
-          "goles_contra": 19,
+          "perdidos": 5,
+          "goles_favor": 19,
+          "goles_contra": 23,
           "puntos": 19
         },
         "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 12,
+          "jugados": 16,
+          "ganados": 13,
           "empates": 3,
           "perdidos": 0,
-          "goles_favor": 37,
-          "goles_contra": 13,
-          "puntos": 39
+          "goles_favor": 41,
+          "goles_contra": 14,
+          "puntos": 42
         },
         "racha_local_ultimos_5": [
+          "D",
           "E",
           "V",
           "D",
-          "V",
-          "D"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
+          "V",
           "E",
           "E",
           "D",
-          "V",
           "V"
         ],
         "goles_local_ultimos_5": {
@@ -1953,10 +1953,10 @@
         },
         "goles_visitante_ultimos_5": {
           "favor": 13,
-          "contra": 10,
+          "contra": 11,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Hertha BSC 0-0 St. Pauli; St. Pauli 2-0 Hertha BSC; Hertha BSC 1-2 St. Pauli"
+        "h2h_resumen": "Últimos 3 H2H: St. Pauli 1-4 Hertha BSC; Hertha BSC 0-0 St. Pauli; St. Pauli 2-0 Hertha BSC"
       },
       "mid": "nNEmqNaD",
       "url": "http://m.flashscore.com.ve/partido/nNEmqNaD/?d=0"
@@ -1977,50 +1977,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 3,
-        "posicion_visitante": 7,
+        "posicion_visitante": 8,
         "tabla_local": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 7,
-          "empates": 5,
+          "empates": 6,
           "perdidos": 3,
-          "goles_favor": 32,
-          "goles_contra": 20,
-          "puntos": 26
+          "goles_favor": 33,
+          "goles_contra": 21,
+          "puntos": 27
         },
         "tabla_visitante": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 5,
-          "empates": 5,
+          "empates": 6,
           "perdidos": 5,
-          "goles_favor": 21,
-          "goles_contra": 20,
-          "puntos": 20
+          "goles_favor": 22,
+          "goles_contra": 21,
+          "puntos": 21
         },
         "racha_local_ultimos_5": [
+          "E",
           "V",
           "D",
           "E",
-          "V",
           "V"
         ],
         "racha_visitante_ultimos_5": [
           "E",
           "E",
           "E",
-          "D",
-          "V"
+          "E",
+          "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 8,
-          "contra": 4,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 5,
+          "favor": 7,
           "contra": 5,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Wolfsburgo 4-0 Arminia Bielefeld; Arminia Bielefeld 2-2 Wolfsburgo; Arminia Bielefeld 0-3 Wolfsburgo"
+        "goles_visitante_ultimos_5": {
+          "favor": 4,
+          "contra": 5,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Wolfsburgo 1-1 Arminia Bielefeld; Wolfsburgo 4-0 Arminia Bielefeld; Arminia Bielefeld 2-2 Wolfsburgo"
       },
       "mid": "06GuoqV0",
       "url": "http://m.flashscore.com.ve/partido/06GuoqV0/?d=0"
@@ -2104,51 +2104,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 3,
+        "posicion_local": 2,
         "posicion_visitante": 4,
         "tabla_local": {
-          "jugados": 17,
+          "jugados": 18,
           "ganados": 12,
-          "empates": 2,
+          "empates": 3,
           "perdidos": 3,
-          "goles_favor": 41,
-          "goles_contra": 22,
-          "puntos": 38
+          "goles_favor": 44,
+          "goles_contra": 25,
+          "puntos": 39
         },
         "tabla_visitante": {
-          "jugados": 17,
+          "jugados": 18,
           "ganados": 10,
-          "empates": 2,
+          "empates": 3,
           "perdidos": 5,
-          "goles_favor": 29,
-          "goles_contra": 20,
-          "puntos": 32
+          "goles_favor": 32,
+          "goles_contra": 23,
+          "puntos": 33
         },
         "racha_local_ultimos_5": [
+          "E",
           "D",
-          "V",
           "V",
           "V",
           "V"
         ],
         "racha_visitante_ultimos_5": [
-          "V",
+          "E",
           "V",
           "V",
           "V",
           "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 10,
-          "contra": 5,
+          "favor": 11,
+          "contra": 7,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 15,
-          "contra": 1,
+          "favor": 13,
+          "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Aachen 3-1 Duisburgo; Duisburgo 3-1 Aachen; Duisburgo 2-0 Aachen"
+        "h2h_resumen": "Últimos 3 H2H: Duisburgo 3-3 Aachen; Aachen 3-1 Duisburgo; Duisburgo 3-1 Aachen"
       },
       "mid": "OOkghUDk",
       "url": "http://m.flashscore.com.ve/partido/OOkghUDk/?d=0"
@@ -2168,39 +2168,39 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 8,
-        "posicion_visitante": 5,
+        "posicion_local": 5,
+        "posicion_visitante": 6,
         "tabla_local": {
-          "jugados": 17,
-          "ganados": 8,
+          "jugados": 18,
+          "ganados": 9,
           "empates": 1,
           "perdidos": 8,
-          "goles_favor": 28,
+          "goles_favor": 29,
           "goles_contra": 24,
-          "puntos": 25
+          "puntos": 28
         },
         "tabla_visitante": {
-          "jugados": 17,
+          "jugados": 18,
           "ganados": 7,
           "empates": 5,
-          "perdidos": 5,
+          "perdidos": 6,
           "goles_favor": 31,
-          "goles_contra": 21,
+          "goles_contra": 22,
           "puntos": 26
         },
         "racha_local_ultimos_5": [
-          "D",
           "V",
           "D",
           "V",
+          "D",
           "V"
         ],
         "racha_visitante_ultimos_5": [
+          "D",
           "V",
           "E",
           "E",
-          "D",
-          "V"
+          "D"
         ],
         "goles_local_ultimos_5": {
           "favor": 7,
@@ -2208,11 +2208,11 @@
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 4,
+          "favor": 5,
+          "contra": 5,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Wehen 2-0 Hoffenheim II; Hoffenheim II 3-1 Wehen; Wehen 3-0 Hoffenheim II"
+        "h2h_resumen": "Últimos 3 H2H: Hoffenheim II 1-0 Wehen; Wehen 2-0 Hoffenheim II; Hoffenheim II 3-1 Wehen"
       },
       "mid": "tx6FaCLF",
       "url": "http://m.flashscore.com.ve/partido/tx6FaCLF/?d=0"
@@ -2235,48 +2235,48 @@
         "posicion_local": 15,
         "posicion_visitante": 19,
         "tabla_local": {
-          "jugados": 17,
+          "jugados": 18,
           "ganados": 4,
           "empates": 6,
-          "perdidos": 7,
-          "goles_favor": 27,
-          "goles_contra": 27,
+          "perdidos": 8,
+          "goles_favor": 28,
+          "goles_contra": 30,
           "puntos": 18
         },
         "tabla_visitante": {
-          "jugados": 17,
-          "ganados": 3,
+          "jugados": 18,
+          "ganados": 4,
           "empates": 4,
           "perdidos": 10,
-          "goles_favor": 14,
-          "goles_contra": 25,
-          "puntos": 13
+          "goles_favor": 17,
+          "goles_contra": 26,
+          "puntos": 16
         },
         "racha_local_ultimos_5": [
           "D",
+          "D",
           "E",
           "E",
-          "V",
           "V"
         ],
         "racha_visitante_ultimos_5": [
-          "D",
-          "D",
-          "D",
           "V",
-          "D"
+          "D",
+          "D",
+          "D",
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 6,
-          "contra": 4,
+          "favor": 5,
+          "contra": 7,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 5,
-          "contra": 11,
+          "favor": 7,
+          "contra": 10,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Regensburg 2-1 Fortuna Köln; Fortuna Köln 2-2 Regensburg; Regensburg 2-2 Fortuna Köln"
+        "h2h_resumen": "Últimos 3 H2H: Regensburg 1-3 Fortuna Köln; Regensburg 2-1 Fortuna Köln; Fortuna Köln 2-2 Regensburg"
       },
       "mid": "0OZQ6TSr",
       "url": "http://m.flashscore.com.ve/partido/0OZQ6TSr/?d=0"
@@ -2342,8 +2342,8 @@
       "deporte": "Fútbol",
       "liga": "ALEMANIA: 3. Liga",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Meppen",
       "equipo_visitante": "Ingolstadt",
       "cuotas_1x2": {
@@ -2678,8 +2678,8 @@
       "deporte": "Fútbol",
       "liga": "ALEMANIA: Bundesliga - Femenina",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Colonia F",
       "equipo_visitante": "Stuttgart F",
       "cuotas_1x2": {
@@ -3042,8 +3042,8 @@
       "deporte": "Fútbol",
       "liga": "ARABIA SAUDÍ: Supercopa",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Al Qadsiah",
       "equipo_visitante": "Al Ahli SC",
       "cuotas_1x2": {
@@ -3574,8 +3574,8 @@
       "deporte": "Fútbol",
       "liga": "ASIA: Super Cup UAE / Qatar",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Al-Rayyan",
       "equipo_visitante": "Al-Wahda",
       "cuotas_1x2": {
@@ -3742,8 +3742,8 @@
       "deporte": "Fútbol",
       "liga": "AUSTRALIA: A-League Femenina",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Perth F",
       "equipo_visitante": "WS Wanderers F",
       "cuotas_1x2": {
@@ -3798,8 +3798,8 @@
       "deporte": "Fútbol",
       "liga": "AZERBAIYÁN: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Araz",
       "equipo_visitante": "Shamakhi",
       "cuotas_1x2": {
@@ -3826,8 +3826,8 @@
       "deporte": "Fútbol",
       "liga": "BAHRÉIN: King's Cup",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Al Hidd",
       "equipo_visitante": "Malkia",
       "cuotas_1x2": {
@@ -3854,8 +3854,8 @@
       "deporte": "Fútbol",
       "liga": "BAHRÉIN: King's Cup",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Al Shabbab",
       "equipo_visitante": "Al Hala",
       "cuotas_1x2": {
@@ -3938,8 +3938,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Jupiler Pro League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Beveren",
       "equipo_visitante": "KV Mechelen",
       "cuotas_1x2": {
@@ -4050,8 +4050,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Challenger Pro League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Dender",
       "equipo_visitante": "Eupen",
       "cuotas_1x2": {
@@ -4078,8 +4078,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Challenger Pro League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Gent Sub-23",
       "equipo_visitante": "RFC Liege",
       "cuotas_1x2": {
@@ -4386,8 +4386,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Superliga Femenina",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Waregem F",
       "equipo_visitante": "Leuven F",
       "cuotas_1x2": {
@@ -4750,8 +4750,8 @@
       "deporte": "Fútbol",
       "liga": "BURKINA FASO: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "FocuSport",
       "equipo_visitante": "RDF",
       "cuotas_1x2": {
@@ -4778,8 +4778,8 @@
       "deporte": "Fútbol",
       "liga": "BURKINA FASO: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Kadiogo",
       "equipo_visitante": "Majestic",
       "cuotas_1x2": {
@@ -4806,8 +4806,8 @@
       "deporte": "Fútbol",
       "liga": "BURKINA FASO: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Rahimo",
       "equipo_visitante": "ASF Dioulasso",
       "cuotas_1x2": {
@@ -4834,8 +4834,8 @@
       "deporte": "Fútbol",
       "liga": "BURKINA FASO: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Sporting Cascades",
       "equipo_visitante": "USFA",
       "cuotas_1x2": {
@@ -4918,8 +4918,8 @@
       "deporte": "Fútbol",
       "liga": "CAMBOYA: CPL",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Moi Kompong Dewa",
       "equipo_visitante": "Angkor Tiger",
       "cuotas_1x2": {
@@ -4946,8 +4946,8 @@
       "deporte": "Fútbol",
       "liga": "CAMBOYA: CPL",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "NagaWorld",
       "equipo_visitante": "Phnom Penh Crown",
       "cuotas_1x2": {
@@ -5058,8 +5058,8 @@
       "deporte": "Fútbol",
       "liga": "CATAR: QSL Cup",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Al Wakrah",
       "equipo_visitante": "Al Khor",
       "cuotas_1x2": {
@@ -5226,8 +5226,8 @@
       "deporte": "Fútbol",
       "liga": "CHIPRE: Cyprus League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Karmiotissa",
       "equipo_visitante": "Omonia 29th May",
       "cuotas_1x2": {
@@ -5562,8 +5562,8 @@
       "deporte": "Fútbol",
       "liga": "COSTA DE MARFIL: Ligue 1",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Agboville",
       "equipo_visitante": "SO Armee",
       "cuotas_1x2": {
@@ -5590,8 +5590,8 @@
       "deporte": "Fútbol",
       "liga": "COSTA DE MARFIL: Ligue 1",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Stella Adjame",
       "equipo_visitante": "Mouna",
       "cuotas_1x2": {
@@ -5814,8 +5814,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Premiership",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Dundee Utd",
       "equipo_visitante": "Kilmarnock",
       "cuotas_1x2": {
@@ -5842,8 +5842,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Premiership",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Hibernian",
       "equipo_visitante": "St. Johnstone",
       "cuotas_1x2": {
@@ -5870,8 +5870,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Premiership",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Motherwell",
       "equipo_visitante": "Dundee FC",
       "cuotas_1x2": {
@@ -5898,8 +5898,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Premiership",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "St. Mirren",
       "equipo_visitante": "Falkirk",
       "cuotas_1x2": {
@@ -5926,8 +5926,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Championship",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Livingston",
       "equipo_visitante": "Dunfermline",
       "cuotas_1x2": {
@@ -5954,8 +5954,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Championship",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Morton",
       "equipo_visitante": "Arbroath",
       "cuotas_1x2": {
@@ -5982,8 +5982,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Championship",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Partick Thistle",
       "equipo_visitante": "Ayr",
       "cuotas_1x2": {
@@ -6010,8 +6010,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Championship",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Stenhousemuir",
       "equipo_visitante": "Inverness",
       "cuotas_1x2": {
@@ -6038,8 +6038,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Airdrieonians",
       "equipo_visitante": "Ross County",
       "cuotas_1x2": {
@@ -6066,8 +6066,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "East Fife",
       "equipo_visitante": "Cove Rangers",
       "cuotas_1x2": {
@@ -6094,8 +6094,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Hamilton",
       "equipo_visitante": "Alloa",
       "cuotas_1x2": {
@@ -6122,8 +6122,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Montrose",
       "equipo_visitante": "East Kilbride",
       "cuotas_1x2": {
@@ -6150,8 +6150,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Queen of South",
       "equipo_visitante": "Peterhead",
       "cuotas_1x2": {
@@ -6178,8 +6178,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Edinburgh City",
       "equipo_visitante": "Stranraer",
       "cuotas_1x2": {
@@ -6206,8 +6206,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Elgin",
       "equipo_visitante": "Spartans",
       "cuotas_1x2": {
@@ -6234,8 +6234,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Forfar",
       "equipo_visitante": "Dumbarton",
       "cuotas_1x2": {
@@ -6262,8 +6262,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Kelty Hearts",
       "equipo_visitante": "Clyde",
       "cuotas_1x2": {
@@ -6290,8 +6290,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Stirling",
       "equipo_visitante": "Annan",
       "cuotas_1x2": {
@@ -6318,8 +6318,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Highland League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Buckie Thistle",
       "equipo_visitante": "Strathspey Thistle",
       "cuotas_1x2": {
@@ -6346,8 +6346,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Highland League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Deveronvale",
       "equipo_visitante": "Huntly",
       "cuotas_1x2": {
@@ -6374,8 +6374,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Highland League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Formartine Utd",
       "equipo_visitante": "Turriff Utd",
       "cuotas_1x2": {
@@ -6402,8 +6402,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Highland League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Forres Mechanics",
       "equipo_visitante": "Nairn County",
       "cuotas_1x2": {
@@ -6430,8 +6430,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Highland League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Invergordon",
       "equipo_visitante": "Clachnacuddin",
       "cuotas_1x2": {
@@ -6458,8 +6458,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Highland League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Inverurie",
       "equipo_visitante": "Banks O' Dee",
       "cuotas_1x2": {
@@ -6486,8 +6486,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Highland League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Keith",
       "equipo_visitante": "Fraserburgh",
       "cuotas_1x2": {
@@ -6514,8 +6514,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Highland League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Rothes",
       "equipo_visitante": "Lossiemouth",
       "cuotas_1x2": {
@@ -6542,8 +6542,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Highland League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Wick Academy",
       "equipo_visitante": "Brora Rangers",
       "cuotas_1x2": {
@@ -6570,8 +6570,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Lowland League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Beith",
       "equipo_visitante": "Renfrew",
       "cuotas_1x2": {
@@ -6598,8 +6598,8 @@
       "deporte": "Fútbol",
       "liga": "ESCOCIA: Lowland League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Troon FC",
       "equipo_visitante": "Celtic B",
       "cuotas_1x2": {
@@ -6654,8 +6654,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: LaLiga Hypermotion",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:15",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "AD Ceuta",
       "equipo_visitante": "Eibar",
       "cuotas_1x2": {
@@ -6906,8 +6906,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Primera Federación - Grupo 2",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Alcorcón",
       "equipo_visitante": "Rayo Majadahonda",
       "cuotas_1x2": {
@@ -6934,8 +6934,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Primera Federación - Grupo 2",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Real Zaragoza",
       "equipo_visitante": "Hércules",
       "cuotas_1x2": {
@@ -6990,8 +6990,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Alavés B",
       "equipo_visitante": "Amorebieta",
       "cuotas_1x2": {
@@ -7018,8 +7018,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": "10:45",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Llanera",
       "equipo_visitante": "Eibar B",
       "cuotas_1x2": {
@@ -7046,8 +7046,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Real Oviedo B",
       "equipo_visitante": "Ourense CF",
       "cuotas_1x2": {
@@ -7102,7 +7102,7 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "Coruxo",
       "equipo_visitante": "Basconia",
@@ -7130,8 +7130,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Gernika",
       "equipo_visitante": "Compostela",
       "cuotas_1x2": {
@@ -7298,8 +7298,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 3",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "UCAM Murcia",
       "equipo_visitante": "Deportiva Minera",
       "cuotas_1x2": {
@@ -7326,8 +7326,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 3",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Ilicitano",
       "equipo_visitante": "La Nucía",
       "cuotas_1x2": {
@@ -7438,8 +7438,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 4",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Real Betis B",
       "equipo_visitante": "Sevilla B",
       "cuotas_1x2": {
@@ -7466,8 +7466,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 5",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "San Sebastián de los Reyes",
       "equipo_visitante": "Guadalajara",
       "cuotas_1x2": {
@@ -7578,8 +7578,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": "10:45",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "RC Villalbés",
       "equipo_visitante": "Antela",
       "cuotas_1x2": {
@@ -7606,8 +7606,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Céltiga",
       "equipo_visitante": "Atlético Arteixo",
       "cuotas_1x2": {
@@ -7634,8 +7634,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Estradense",
       "equipo_visitante": "Pontevedra B",
       "cuotas_1x2": {
@@ -7662,8 +7662,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Somozas",
       "equipo_visitante": "Arenteiro",
       "cuotas_1x2": {
@@ -7686,40 +7686,12 @@
       "url": "http://m.flashscore.com.ve/partido/YJ2WeilB/?d=0"
     },
     {
-      "match_slug": "2026-12-19_andes_vs_langreo",
-      "deporte": "Fútbol",
-      "liga": "ESPAÑA: Tercera Federación - Grupo 2",
-      "fecha_local": "2026-12-19",
-      "hora_local": "10:45",
-      "estado": "Programado",
-      "equipo_local": "Andes",
-      "equipo_visitante": "Langreo",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "bkEbgPXk",
-      "url": "http://m.flashscore.com.ve/partido/bkEbgPXk/?d=0"
-    },
-    {
       "match_slug": "2026-12-19_ceares_vs_lealtad",
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 2",
       "fecha_local": "2026-12-19",
-      "hora_local": "10:45",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Ceares",
       "equipo_visitante": "Lealtad",
       "cuotas_1x2": {
@@ -7746,8 +7718,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 2",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "L'Entregu",
       "equipo_visitante": "Praviano",
       "cuotas_1x2": {
@@ -7802,7 +7774,7 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 3",
       "fecha_local": "2026-12-19",
-      "hora_local": "10:45",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "Guarnizo",
       "equipo_visitante": "Barquereño",
@@ -7830,7 +7802,7 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 3",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:15",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "Selaya",
       "equipo_visitante": "Solares",
@@ -7858,7 +7830,7 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 3",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:15",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "Torina",
       "equipo_visitante": "Tropezón",
@@ -7886,7 +7858,7 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 3",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "Atlético Mineros",
       "equipo_visitante": "Vimenor",
@@ -7914,7 +7886,7 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 3",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "Bezana",
       "equipo_visitante": "Castro",
@@ -7942,7 +7914,7 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 3",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "Laredo",
       "equipo_visitante": "Revilla",
@@ -7970,8 +7942,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 4",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Pasaia",
       "equipo_visitante": "Alavés C",
       "cuotas_1x2": {
@@ -7998,8 +7970,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 4",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Touring KE",
       "equipo_visitante": "Santurtzi",
       "cuotas_1x2": {
@@ -8026,8 +7998,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 4",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Durango",
       "equipo_visitante": "Leioa",
       "cuotas_1x2": {
@@ -8167,7 +8139,7 @@
       "liga": "ESPAÑA: Tercera Federación - Grupo 5",
       "fecha_local": "2026-12-19",
       "hora_local": "12:30",
-      "estado": "Programado",
+      "estado": "En Vivo",
       "equipo_local": "CE Europa B",
       "equipo_visitante": "Badalona",
       "cuotas_1x2": {
@@ -8222,8 +8194,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 6",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:30",
+      "estado": "Programado",
       "equipo_local": "Eldense B",
       "equipo_visitante": "SC Torrevieja",
       "cuotas_1x2": {
@@ -8246,14 +8218,14 @@
       "url": "http://m.flashscore.com.ve/partido/6Pzz1X5E/?d=0"
     },
     {
-      "match_slug": "2026-12-19_soneja_vs_levante-b",
+      "match_slug": "2026-12-19_soneja_vs_levante-b-2",
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 6",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Soneja",
-      "equipo_visitante": "Levante B",
+      "equipo_visitante": "Levante B\n2",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -8278,8 +8250,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 6",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Atzeneta",
       "equipo_visitante": "Español de San Vicente",
       "cuotas_1x2": {
@@ -8306,8 +8278,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 6",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Hércules B",
       "equipo_visitante": "Crevillente",
       "cuotas_1x2": {
@@ -8334,8 +8306,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 6",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Acero",
       "equipo_visitante": "Ontinyent 1931",
       "cuotas_1x2": {
@@ -8362,8 +8334,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 6",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Vall de Uxo",
       "equipo_visitante": "Villarreal C",
       "cuotas_1x2": {
@@ -8390,8 +8362,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 6",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Roda",
       "equipo_visitante": "At. Saguntino",
       "cuotas_1x2": {
@@ -8502,8 +8474,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 7",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Rayo Vallecano B",
       "equipo_visitante": "Real Aranjuez",
       "cuotas_1x2": {
@@ -8530,8 +8502,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 7",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Galapagar",
       "equipo_visitante": "Siello",
       "cuotas_1x2": {
@@ -8642,8 +8614,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 8",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Cultural Leonesa B",
       "equipo_visitante": "Arandina",
       "cuotas_1x2": {
@@ -8670,8 +8642,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 8",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Salamanca UDS B",
       "equipo_visitante": "Mansilles",
       "cuotas_1x2": {
@@ -8698,8 +8670,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 8",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Turégano",
       "equipo_visitante": "Palencia CA",
       "cuotas_1x2": {
@@ -8726,8 +8698,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 8",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:15",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "UD Santa Marta",
       "equipo_visitante": "La Virgen del Camino",
       "cuotas_1x2": {
@@ -8754,8 +8726,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 8",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Almazán",
       "equipo_visitante": "Guijuelo",
       "cuotas_1x2": {
@@ -8782,8 +8754,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 8",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Calasanz de Soria",
       "equipo_visitante": "Bembibre",
       "cuotas_1x2": {
@@ -8834,14 +8806,14 @@
       "url": "http://m.flashscore.com.ve/partido/2eYfNZHk/?d=0"
     },
     {
-      "match_slug": "2026-12-19_granada-b_vs_malaga-juniors",
+      "match_slug": "2026-12-19_granada-b_vs_malaga-juniors-gol",
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 9",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Granada B",
-      "equipo_visitante": "Malaga Juniors",
+      "equipo_visitante": "Malaga Juniors\nGOL",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -8866,7 +8838,7 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 9",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "Cantoria",
       "equipo_visitante": "San Pedro",
@@ -8894,8 +8866,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 9",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Málaga B",
       "equipo_visitante": "CD Alhaurino",
       "cuotas_1x2": {
@@ -8950,8 +8922,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 10",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Cádiz B",
       "equipo_visitante": "Chiclana",
       "cuotas_1x2": {
@@ -9063,7 +9035,7 @@
       "liga": "ESPAÑA: Tercera Federación - Grupo 11",
       "fecha_local": "2026-12-19",
       "hora_local": "12:30",
-      "estado": "Programado",
+      "estado": "En Vivo",
       "equipo_local": "Llosetense",
       "equipo_visitante": "Platges de Calvià",
       "cuotas_1x2": {
@@ -9146,8 +9118,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 12",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "San Miguel",
       "equipo_visitante": "UD Playas de Sotavento",
       "cuotas_1x2": {
@@ -9174,8 +9146,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 12",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Tenerife C",
       "equipo_visitante": "Estrella",
       "cuotas_1x2": {
@@ -9286,8 +9258,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 13",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "CD Algar",
       "equipo_visitante": "UCAM Murcia B",
       "cuotas_1x2": {
@@ -9314,8 +9286,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 13",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Santomera",
       "equipo_visitante": "Molinense",
       "cuotas_1x2": {
@@ -9342,8 +9314,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 13",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:15",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Mazarrón",
       "equipo_visitante": "Águilas FC B",
       "cuotas_1x2": {
@@ -9370,8 +9342,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 13",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Bullas Deportivo",
       "equipo_visitante": "Minerva",
       "cuotas_1x2": {
@@ -9426,8 +9398,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 14",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Plasencia",
       "equipo_visitante": "Jaraiz",
       "cuotas_1x2": {
@@ -9454,8 +9426,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 14",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:15",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Llerenense",
       "equipo_visitante": "Cabeza del Buey",
       "cuotas_1x2": {
@@ -9482,8 +9454,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 14",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Quintana",
       "equipo_visitante": "Villanovense",
       "cuotas_1x2": {
@@ -9510,8 +9482,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 14",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Puebla",
       "equipo_visitante": "Santa Amalia",
       "cuotas_1x2": {
@@ -9594,8 +9566,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 15",
       "fecha_local": "2026-12-19",
-      "hora_local": "10:45",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Valle Egüés",
       "equipo_visitante": "Izarra",
       "cuotas_1x2": {
@@ -9706,8 +9678,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 16",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Berceo",
       "equipo_visitante": "Varea",
       "cuotas_1x2": {
@@ -9734,8 +9706,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 16",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Agoncillo",
       "equipo_visitante": "Calasancio",
       "cuotas_1x2": {
@@ -9762,8 +9734,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 16",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "San Marcial",
       "equipo_visitante": "Calahorra",
       "cuotas_1x2": {
@@ -9790,8 +9762,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 16",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "CDFC Calzada",
       "equipo_visitante": "Haro Deportivo",
       "cuotas_1x2": {
@@ -9846,8 +9818,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 17",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Belchite 97",
       "equipo_visitante": "Épila",
       "cuotas_1x2": {
@@ -9874,8 +9846,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 17",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:45",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Andorra",
       "equipo_visitante": "Huesca B",
       "cuotas_1x2": {
@@ -9930,8 +9902,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 18",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "CD Villa",
       "equipo_visitante": "Illescas",
       "cuotas_1x2": {
@@ -9958,8 +9930,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 18",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "La Solana",
       "equipo_visitante": "Villacañas",
       "cuotas_1x2": {
@@ -10014,8 +9986,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 18",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Tarancón",
       "equipo_visitante": "Toledo",
       "cuotas_1x2": {
@@ -10042,8 +10014,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 18",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Marchamalo",
       "equipo_visitante": "Torrijos",
       "cuotas_1x2": {
@@ -10098,8 +10070,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Primera Federación Femenina",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Athletic Club B F",
       "equipo_visitante": "Cacereño F",
       "cuotas_1x2": {
@@ -10126,8 +10098,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Primera Federación Femenina",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Levante F",
       "equipo_visitante": "Villarreal F",
       "cuotas_1x2": {
@@ -10182,7 +10154,7 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Copa de la Reina",
       "fecha_local": "2026-12-19",
-      "hora_local": "13:00",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "Celta de Vigo F",
       "equipo_visitante": "Granada F",
@@ -10350,8 +10322,8 @@
       "deporte": "Fútbol",
       "liga": "ETIOPÍA: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": "08:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Ethiopia Nigd Bank",
       "equipo_visitante": "Hadiya Hossana",
       "cuotas_1x2": {
@@ -10406,8 +10378,8 @@
       "deporte": "Fútbol",
       "liga": "ETIOPÍA: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Hawassa",
       "equipo_visitante": "St. George",
       "cuotas_1x2": {
@@ -10490,8 +10462,8 @@
       "deporte": "Fútbol",
       "liga": "FRANCIA: Copa de Francia",
       "fecha_local": "2026-12-19",
-      "hora_local": "10:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Limonest",
       "equipo_visitante": "Annecy",
       "cuotas_1x2": {
@@ -10546,8 +10518,8 @@
       "deporte": "Fútbol",
       "liga": "FRANCIA: Copa de Francia",
       "fecha_local": "2026-12-19",
-      "hora_local": "10:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Saint-Pryve",
       "equipo_visitante": "Orleans",
       "cuotas_1x2": {
@@ -11246,8 +11218,8 @@
       "deporte": "Fútbol",
       "liga": "GAMBIA: GFA League",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Real Banjul",
       "equipo_visitante": "Team Rhino",
       "cuotas_1x2": {
@@ -11554,8 +11526,8 @@
       "deporte": "Fútbol",
       "liga": "GRECIA: Superliga",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Volos",
       "equipo_visitante": "Levadiakos",
       "cuotas_1x2": {
@@ -11722,8 +11694,8 @@
       "deporte": "Fútbol",
       "liga": "GRECIA: Super League 2",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Karditsa",
       "equipo_visitante": "AEL Larissa",
       "cuotas_1x2": {
@@ -12310,8 +12282,8 @@
       "deporte": "Fútbol",
       "liga": "HUNGRÍA: NB I.",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Debrecen",
       "equipo_visitante": "Paks",
       "cuotas_1x2": {
@@ -12702,8 +12674,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Championship",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Burnley",
       "equipo_visitante": "Stoke",
       "cuotas_1x2": {
@@ -12730,8 +12702,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Championship",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Derby",
       "equipo_visitante": "Lincoln",
       "cuotas_1x2": {
@@ -12758,8 +12730,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Championship",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Middlesbrough",
       "equipo_visitante": "Portsmouth",
       "cuotas_1x2": {
@@ -12786,8 +12758,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Championship",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Norwich",
       "equipo_visitante": "Wolves",
       "cuotas_1x2": {
@@ -12814,8 +12786,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Championship",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Southampton",
       "equipo_visitante": "Blackburn",
       "cuotas_1x2": {
@@ -12842,8 +12814,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Championship",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Wrexham",
       "equipo_visitante": "QPR",
       "cuotas_1x2": {
@@ -12926,8 +12898,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Blackpool",
       "equipo_visitante": "Burton",
       "cuotas_1x2": {
@@ -12954,8 +12926,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Bromley",
       "equipo_visitante": "Bradford City",
       "cuotas_1x2": {
@@ -12982,8 +12954,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Leyton Orient",
       "equipo_visitante": "Notts County",
       "cuotas_1x2": {
@@ -13010,8 +12982,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Plymouth",
       "equipo_visitante": "Mansfield",
       "cuotas_1x2": {
@@ -13038,8 +13010,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Reading",
       "equipo_visitante": "Leicester",
       "cuotas_1x2": {
@@ -13066,8 +13038,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Stockport",
       "equipo_visitante": "MK Dons",
       "cuotas_1x2": {
@@ -13094,8 +13066,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Wigan",
       "equipo_visitante": "Peterborough",
       "cuotas_1x2": {
@@ -13122,8 +13094,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Wimbledon",
       "equipo_visitante": "Oxford Utd",
       "cuotas_1x2": {
@@ -13150,8 +13122,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League One",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Wycombe",
       "equipo_visitante": "Doncaster",
       "cuotas_1x2": {
@@ -13206,8 +13178,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Accrington",
       "equipo_visitante": "Chesterfield",
       "cuotas_1x2": {
@@ -13234,8 +13206,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Gillingham FC",
       "equipo_visitante": "Cheltenham",
       "cuotas_1x2": {
@@ -13262,8 +13234,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Grimsby",
       "equipo_visitante": "Barnet",
       "cuotas_1x2": {
@@ -13290,8 +13262,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Newport",
       "equipo_visitante": "Oldham",
       "cuotas_1x2": {
@@ -13318,8 +13290,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Port Vale",
       "equipo_visitante": "Rotherham",
       "cuotas_1x2": {
@@ -13346,8 +13318,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Rochdale",
       "equipo_visitante": "Bristol Rovers",
       "cuotas_1x2": {
@@ -13374,8 +13346,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Swindon",
       "equipo_visitante": "Tranmere",
       "cuotas_1x2": {
@@ -13402,8 +13374,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Walsall",
       "equipo_visitante": "Shrewsbury",
       "cuotas_1x2": {
@@ -13430,8 +13402,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League Two",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "York",
       "equipo_visitante": "Crawley",
       "cuotas_1x2": {
@@ -13682,8 +13654,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League North",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Buxton",
       "equipo_visitante": "Southport",
       "cuotas_1x2": {
@@ -13710,8 +13682,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League North",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Chorley",
       "equipo_visitante": "South Shields",
       "cuotas_1x2": {
@@ -13738,8 +13710,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League North",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Darlington",
       "equipo_visitante": "Bedford",
       "cuotas_1x2": {
@@ -13766,8 +13738,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League North",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Hebburn Town",
       "equipo_visitante": "Brackley Town",
       "cuotas_1x2": {
@@ -13794,8 +13766,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League North",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "King’s Lynn",
       "equipo_visitante": "Chester",
       "cuotas_1x2": {
@@ -13822,8 +13794,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League North",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Marine",
       "equipo_visitante": "Hereford",
       "cuotas_1x2": {
@@ -13850,8 +13822,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League North",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Merthyr Town",
       "equipo_visitante": "Spennymoor",
       "cuotas_1x2": {
@@ -13878,8 +13850,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League North",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Morecambe",
       "equipo_visitante": "Harborough",
       "cuotas_1x2": {
@@ -13906,8 +13878,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League North",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Oxford City",
       "equipo_visitante": "Spalding United",
       "cuotas_1x2": {
@@ -13934,8 +13906,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League North",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Radcliffe",
       "equipo_visitante": "Macclesfield",
       "cuotas_1x2": {
@@ -13962,8 +13934,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League North",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Scarborough",
       "equipo_visitante": "Hednesford",
       "cuotas_1x2": {
@@ -13990,8 +13962,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League North",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Telford",
       "equipo_visitante": "Worksop",
       "cuotas_1x2": {
@@ -14018,8 +13990,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Billericay",
       "equipo_visitante": "AFC Totton",
       "cuotas_1x2": {
@@ -14046,8 +14018,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Chesham",
       "equipo_visitante": "Braintree",
       "cuotas_1x2": {
@@ -14074,8 +14046,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Dorking",
       "equipo_visitante": "Maidenhead",
       "cuotas_1x2": {
@@ -14130,8 +14102,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Folkestone",
       "equipo_visitante": "Ebbsfleet",
       "cuotas_1x2": {
@@ -14158,8 +14130,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Hampton & Richmond",
       "equipo_visitante": "Weston-super-Mare",
       "cuotas_1x2": {
@@ -14186,8 +14158,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Hemel Hempstead",
       "equipo_visitante": "Farnborough",
       "cuotas_1x2": {
@@ -14214,8 +14186,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Maidstone",
       "equipo_visitante": "Walton & Hersham",
       "cuotas_1x2": {
@@ -14242,8 +14214,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Salisbury",
       "equipo_visitante": "Horsham FC",
       "cuotas_1x2": {
@@ -14270,8 +14242,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Slough",
       "equipo_visitante": "Dover",
       "cuotas_1x2": {
@@ -14298,8 +14270,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Torquay",
       "equipo_visitante": "Tonbridge",
       "cuotas_1x2": {
@@ -14326,8 +14298,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: National League South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Truro",
       "equipo_visitante": "Chelmsford",
       "cuotas_1x2": {
@@ -14354,8 +14326,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: NPL Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Alfreton",
       "equipo_visitante": "Lancaster",
       "cuotas_1x2": {
@@ -14382,8 +14354,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: NPL Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Ashton Utd",
       "equipo_visitante": "FC United",
       "cuotas_1x2": {
@@ -14410,8 +14382,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: NPL Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Bamber Bridge",
       "equipo_visitante": "Ilkeston",
       "cuotas_1x2": {
@@ -14438,8 +14410,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: NPL Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Bury",
       "equipo_visitante": "Whitby",
       "cuotas_1x2": {
@@ -14466,8 +14438,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: NPL Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Cleethorpes",
       "equipo_visitante": "Leek",
       "cuotas_1x2": {
@@ -14494,8 +14466,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: NPL Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Guiseley",
       "equipo_visitante": "Hyde",
       "cuotas_1x2": {
@@ -14522,8 +14494,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: NPL Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Quorn",
       "equipo_visitante": "Emley",
       "cuotas_1x2": {
@@ -14550,8 +14522,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: NPL Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Redcar Athletic",
       "equipo_visitante": "Gainsborough",
       "cuotas_1x2": {
@@ -14578,8 +14550,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: NPL Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Warrington",
       "equipo_visitante": "Stockton",
       "cuotas_1x2": {
@@ -14606,8 +14578,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: NPL Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Workington",
       "equipo_visitante": "Curzon Ashton",
       "cuotas_1x2": {
@@ -14634,8 +14606,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier Central",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Alvechurch",
       "equipo_visitante": "Stratford",
       "cuotas_1x2": {
@@ -14662,8 +14634,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier Central",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Banbury",
       "equipo_visitante": "Redditch",
       "cuotas_1x2": {
@@ -14690,8 +14662,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier Central",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Bishop's Stortford",
       "equipo_visitante": "Worcester",
       "cuotas_1x2": {
@@ -14718,8 +14690,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier Central",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Bromsgrove",
       "equipo_visitante": "Stamford",
       "cuotas_1x2": {
@@ -14746,8 +14718,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier Central",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Halesowen",
       "equipo_visitante": "Leiston",
       "cuotas_1x2": {
@@ -14774,8 +14746,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier Central",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Hitchin",
       "equipo_visitante": "Leamington",
       "cuotas_1x2": {
@@ -14802,8 +14774,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier Central",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Kettering",
       "equipo_visitante": "Bury Town",
       "cuotas_1x2": {
@@ -14830,8 +14802,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier Central",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Needham Market",
       "equipo_visitante": "Rushall",
       "cuotas_1x2": {
@@ -14858,8 +14830,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier Central",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Peterborough Sports",
       "equipo_visitante": "Leighton Town",
       "cuotas_1x2": {
@@ -14886,8 +14858,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier Central",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Racing Club Warwick",
       "equipo_visitante": "Stourbridge",
       "cuotas_1x2": {
@@ -14914,8 +14886,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier Central",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Real Bedford",
       "equipo_visitante": "Anstey Nomads",
       "cuotas_1x2": {
@@ -14942,8 +14914,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Bath",
       "equipo_visitante": "Chertsey",
       "cuotas_1x2": {
@@ -14970,8 +14942,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Frome",
       "equipo_visitante": "Basingstoke",
       "cuotas_1x2": {
@@ -14998,8 +14970,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Gosport",
       "equipo_visitante": "Plymouth Parkway",
       "cuotas_1x2": {
@@ -15026,8 +14998,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Hanwell Town",
       "equipo_visitante": "Bracknell",
       "cuotas_1x2": {
@@ -15054,8 +15026,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Hanworth",
       "equipo_visitante": "Uxbridge",
       "cuotas_1x2": {
@@ -15082,8 +15054,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Havant & W",
       "equipo_visitante": "Evesham",
       "cuotas_1x2": {
@@ -15110,8 +15082,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Poole",
       "equipo_visitante": "Gloucester",
       "cuotas_1x2": {
@@ -15138,8 +15110,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Taunton",
       "equipo_visitante": "Chippenham",
       "cuotas_1x2": {
@@ -15194,8 +15166,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier South",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Yate Town",
       "equipo_visitante": "Chichester",
       "cuotas_1x2": {
@@ -15222,8 +15194,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Isthmian League Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Aveley",
       "equipo_visitante": "Cray Wanderers",
       "cuotas_1x2": {
@@ -15250,8 +15222,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Isthmian League Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Burgess Hill",
       "equipo_visitante": "Lewes",
       "cuotas_1x2": {
@@ -15278,8 +15250,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Isthmian League Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Carshalton",
       "equipo_visitante": "Whitehawk",
       "cuotas_1x2": {
@@ -15306,8 +15278,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Isthmian League Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Chatham",
       "equipo_visitante": "Stanway",
       "cuotas_1x2": {
@@ -15334,8 +15306,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Isthmian League Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Dulwich Hamlet",
       "equipo_visitante": "Ramsgate",
       "cuotas_1x2": {
@@ -15362,8 +15334,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Isthmian League Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Eastbourne Boro",
       "equipo_visitante": "Wingate & Finchley",
       "cuotas_1x2": {
@@ -15390,8 +15362,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Isthmian League Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Enfield Town",
       "equipo_visitante": "Leatherhead",
       "cuotas_1x2": {
@@ -15418,8 +15390,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Isthmian League Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Maldon & Tiptree",
       "equipo_visitante": "Cheshunt",
       "cuotas_1x2": {
@@ -15446,8 +15418,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Isthmian League Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "St. Albans",
       "equipo_visitante": "Dartford",
       "cuotas_1x2": {
@@ -15474,8 +15446,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Isthmian League Premier Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Whyteleafe",
       "equipo_visitante": "Three Bridges",
       "cuotas_1x2": {
@@ -15558,8 +15530,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Premier League U18",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Blackburn Sub-18",
       "equipo_visitante": "Stoke City Sub-18",
       "cuotas_1x2": {
@@ -15586,8 +15558,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Premier League U18",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Fulham Sub-18",
       "equipo_visitante": "Arsenal Sub-18",
       "cuotas_1x2": {
@@ -15614,8 +15586,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Premier League U18",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Norwich Sub-18",
       "equipo_visitante": "Birmingham Sub-18",
       "cuotas_1x2": {
@@ -15642,8 +15614,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Premier League U18",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Reading Sub-18",
       "equipo_visitante": "Bournemouth Sub-18",
       "cuotas_1x2": {
@@ -15670,8 +15642,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Premier League U18",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Tottenham Sub-18",
       "equipo_visitante": "Chelsea Sub-18",
       "cuotas_1x2": {
@@ -15698,8 +15670,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Premier League U18",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "West Ham Sub-18",
       "equipo_visitante": "Brighton Sub-18",
       "cuotas_1x2": {
@@ -16058,13 +16030,13 @@
       "url": "http://m.flashscore.com.ve/partido/zcKJJPpd/?d=0"
     },
     {
-      "match_slug": "2026-12-19_coleraine_vs_bangor",
+      "match_slug": "2026-12-19_coleraine-gol_vs_bangor",
       "deporte": "Fútbol",
       "liga": "IRLANDA DEL NORTE: NIFL Premiership",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
-      "equipo_local": "Coleraine",
+      "hora_local": null,
+      "estado": "En Vivo",
+      "equipo_local": "Coleraine\nGOL",
       "equipo_visitante": "Bangor FC",
       "cuotas_1x2": {
         "local_1": null,
@@ -16090,8 +16062,8 @@
       "deporte": "Fútbol",
       "liga": "IRLANDA DEL NORTE: NIFL Premiership",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Crusaders",
       "equipo_visitante": "Glentoran",
       "cuotas_1x2": {
@@ -16118,8 +16090,8 @@
       "deporte": "Fútbol",
       "liga": "IRLANDA DEL NORTE: NIFL Premiership",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Dungannon",
       "equipo_visitante": "Ballymena",
       "cuotas_1x2": {
@@ -16146,8 +16118,8 @@
       "deporte": "Fútbol",
       "liga": "IRLANDA DEL NORTE: NIFL Premiership",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Limavady",
       "equipo_visitante": "Larne",
       "cuotas_1x2": {
@@ -16174,8 +16146,8 @@
       "deporte": "Fútbol",
       "liga": "IRLANDA DEL NORTE: NIFL Premiership",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Linfield",
       "equipo_visitante": "Cliftonville",
       "cuotas_1x2": {
@@ -16202,8 +16174,8 @@
       "deporte": "Fútbol",
       "liga": "IRLANDA DEL NORTE: NIFL Premiership",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Portadown",
       "equipo_visitante": "C. Rangers",
       "cuotas_1x2": {
@@ -16398,8 +16370,8 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: Ligat ha'Al",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Ironi Tiberias",
       "equipo_visitante": "Kiryat Shmona",
       "cuotas_1x2": {
@@ -16426,8 +16398,8 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: Ligat ha'Al",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Maccabi Petah Tikva",
       "equipo_visitante": "Sakhnin",
       "cuotas_1x2": {
@@ -16818,8 +16790,8 @@
       "deporte": "Fútbol",
       "liga": "ITALIA: Serie B",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:15",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Empoli",
       "equipo_visitante": "Sampdoria",
       "cuotas_1x2": {
@@ -16898,14 +16870,14 @@
       "url": "http://m.flashscore.com.ve/partido/pY4KJ2Qs/?d=0"
     },
     {
-      "match_slug": "2026-12-19_trento_vs_novara",
+      "match_slug": "2026-12-19_trento_vs_novara-2",
       "deporte": "Fútbol",
       "liga": "ITALIA: Serie C - Grupo A",
       "fecha_local": "2026-12-19",
       "hora_local": "09:30",
       "estado": "Programado",
       "equipo_local": "Trento",
-      "equipo_visitante": "Novara",
+      "equipo_visitante": "Novara\n2",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -16987,7 +16959,7 @@
       "liga": "ITALIA: Serie C - Grupo B",
       "fecha_local": "2026-12-19",
       "hora_local": "12:30",
-      "estado": "Programado",
+      "estado": "En Vivo",
       "equipo_local": "Campobasso",
       "equipo_visitante": "Reggiana",
       "cuotas_1x2": {
@@ -17015,7 +16987,7 @@
       "liga": "ITALIA: Serie C - Grupo B",
       "fecha_local": "2026-12-19",
       "hora_local": "12:30",
-      "estado": "Programado",
+      "estado": "En Vivo",
       "equipo_local": "Livorno",
       "equipo_visitante": "Gubbio",
       "cuotas_1x2": {
@@ -17043,7 +17015,7 @@
       "liga": "ITALIA: Serie C - Grupo B",
       "fecha_local": "2026-12-19",
       "hora_local": "12:30",
-      "estado": "Programado",
+      "estado": "En Vivo",
       "equipo_local": "Pescara",
       "equipo_visitante": "Latina",
       "cuotas_1x2": {
@@ -17071,7 +17043,7 @@
       "liga": "ITALIA: Serie C - Grupo B",
       "fecha_local": "2026-12-19",
       "hora_local": "12:30",
-      "estado": "Programado",
+      "estado": "En Vivo",
       "equipo_local": "Vado",
       "equipo_visitante": "Pineto",
       "cuotas_1x2": {
@@ -17155,7 +17127,7 @@
       "liga": "ITALIA: Serie C - Grupo C",
       "fecha_local": "2026-12-19",
       "hora_local": "12:30",
-      "estado": "Programado",
+      "estado": "En Vivo",
       "equipo_local": "Audace Cerignola",
       "equipo_visitante": "Bari",
       "cuotas_1x2": {
@@ -17183,7 +17155,7 @@
       "liga": "ITALIA: Serie C - Grupo C",
       "fecha_local": "2026-12-19",
       "hora_local": "12:30",
-      "estado": "Programado",
+      "estado": "En Vivo",
       "equipo_local": "Casertana",
       "equipo_visitante": "Crotone",
       "cuotas_1x2": {
@@ -17378,8 +17350,8 @@
       "deporte": "Fútbol",
       "liga": "ITALIA: Primavera 1",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Empoli Sub-20",
       "equipo_visitante": "Genoa Sub-20",
       "cuotas_1x2": {
@@ -17462,8 +17434,8 @@
       "deporte": "Fútbol",
       "liga": "ITALIA: Primavera 2",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Pisa Sub-19",
       "equipo_visitante": "Benevento Sub-19",
       "cuotas_1x2": {
@@ -17490,8 +17462,8 @@
       "deporte": "Fútbol",
       "liga": "ITALIA: Primavera 2",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:30",
+      "estado": "Programado",
       "equipo_local": "Salernitana Sub-19",
       "equipo_visitante": "Ascoli Sub-19",
       "cuotas_1x2": {
@@ -17518,8 +17490,8 @@
       "deporte": "Fútbol",
       "liga": "ITALIA: Primavera 2",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:30",
+      "estado": "Programado",
       "equipo_local": "Udinese Sub-19",
       "equipo_visitante": "Sampdoria Sub-19",
       "cuotas_1x2": {
@@ -17882,8 +17854,8 @@
       "deporte": "Fútbol",
       "liga": "ITALIA: Primavera 2",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Lecco Sub-19",
       "equipo_visitante": "Entella Sub-19",
       "cuotas_1x2": {
@@ -18246,8 +18218,8 @@
       "deporte": "Fútbol",
       "liga": "JORDANIA: Jordan Cup",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Al Hussein",
       "equipo_visitante": "Al Buqaa",
       "cuotas_1x2": {
@@ -18274,8 +18246,8 @@
       "deporte": "Fútbol",
       "liga": "KENIA: Super League",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Kibera Soccer",
       "equipo_visitante": "MOFA",
       "cuotas_1x2": {
@@ -18974,8 +18946,8 @@
       "deporte": "Fútbol",
       "liga": "MALI: Premiere Division",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Onze Createurs",
       "equipo_visitante": "Bougouba",
       "cuotas_1x2": {
@@ -19086,8 +19058,8 @@
       "deporte": "Fútbol",
       "liga": "MALTA: FA Trophy",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Fgura",
       "equipo_visitante": "Kercem Ajax",
       "cuotas_1x2": {
@@ -19114,8 +19086,8 @@
       "deporte": "Fútbol",
       "liga": "MALTA: FA Trophy",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Floriana",
       "equipo_visitante": "Sirens",
       "cuotas_1x2": {
@@ -19142,8 +19114,8 @@
       "deporte": "Fútbol",
       "liga": "MALTA: FA Trophy",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Hibernians",
       "equipo_visitante": "Xewkija",
       "cuotas_1x2": {
@@ -19226,8 +19198,8 @@
       "deporte": "Fútbol",
       "liga": "MARRUECOS: Botola Pro",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "IR Tanger",
       "equipo_visitante": "Union Touarga",
       "cuotas_1x2": {
@@ -20402,8 +20374,8 @@
       "deporte": "Fútbol",
       "liga": "PAÍSES BAJOS: Eredivisie",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Excelsior",
       "equipo_visitante": "AZ Alkmaar",
       "cuotas_1x2": {
@@ -20486,8 +20458,8 @@
       "deporte": "Fútbol",
       "liga": "PAÍSES BAJOS: Keuken Kampioen Divisie",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Venlo",
       "equipo_visitante": "Jong Utrecht",
       "cuotas_1x2": {
@@ -20766,8 +20738,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Liga 3",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Os Belenenses",
       "equipo_visitante": "Vitoria Sernache",
       "cuotas_1x2": {
@@ -20794,8 +20766,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Liga 3",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "AD Marco 09",
       "equipo_visitante": "S. Joao Ver",
       "cuotas_1x2": {
@@ -20822,8 +20794,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Liga 3",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Caldas",
       "equipo_visitante": "Santarem",
       "cuotas_1x2": {
@@ -20850,8 +20822,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Liga 3",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Lusitano GC",
       "equipo_visitante": "Louletano",
       "cuotas_1x2": {
@@ -20878,8 +20850,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Liga 3",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Trofense",
       "equipo_visitante": "Vitória Guimaraes B",
       "cuotas_1x2": {
@@ -20906,8 +20878,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Campeonato de Portugal - Group A",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Vila Mea",
       "equipo_visitante": "Tirsense",
       "cuotas_1x2": {
@@ -20934,8 +20906,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Campeonato Nacional Sub-19",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Benfica Sub-19",
       "equipo_visitante": "Santa Clara Sub-19",
       "cuotas_1x2": {
@@ -20962,8 +20934,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Campeonato Nacional Sub-19",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Alverca Sub-19",
       "equipo_visitante": "Leiria Sub-19",
       "cuotas_1x2": {
@@ -20990,8 +20962,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Campeonato Nacional Sub-19",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Farense Sub-19",
       "equipo_visitante": "Casa Pia Sub-19",
       "cuotas_1x2": {
@@ -21018,8 +20990,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Campeonato Nacional Sub-19",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Mafra Sub-19",
       "equipo_visitante": "Sporting CP Sub-19",
       "cuotas_1x2": {
@@ -21046,8 +21018,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Campeonato Nacional Sub-19",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Rio Ave Sub-19",
       "equipo_visitante": "Famalicao Sub-19",
       "cuotas_1x2": {
@@ -21074,8 +21046,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Campeonato Nacional Sub-19",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Torreense Sub-19",
       "equipo_visitante": "Oriental Sub-19",
       "cuotas_1x2": {
@@ -21102,8 +21074,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Campeonato Nacional Sub-19",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Vitória Guimaraes Sub-19",
       "equipo_visitante": "Gil Vicente Sub-19",
       "cuotas_1x2": {
@@ -21130,8 +21102,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Campeonato Nacional Sub-19",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Vizela Sub-19",
       "equipo_visitante": "Feirense Sub-19",
       "cuotas_1x2": {
@@ -21158,8 +21130,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Liga BPI Femenina",
       "fecha_local": "2026-12-19",
-      "hora_local": "11:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Marítimo F",
       "equipo_visitante": "Rio Ave F",
       "cuotas_1x2": {
@@ -21214,8 +21186,8 @@
       "deporte": "Fútbol",
       "liga": "RD CONGO: Ligue 1",
       "fecha_local": "2026-12-19",
-      "hora_local": "07:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Lubumbashi Sport",
       "equipo_visitante": "Tanganyika",
       "cuotas_1x2": {
@@ -21690,8 +21662,8 @@
       "deporte": "Fútbol",
       "liga": "SEYCHELLES: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:45",
+      "estado": "Programado",
       "equipo_local": "La Passe",
       "equipo_visitante": "Real Maldives",
       "cuotas_1x2": {
@@ -21746,8 +21718,8 @@
       "deporte": "Fútbol",
       "liga": "SIERRA LEONA: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:15",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "East End Lions",
       "equipo_visitante": "Wusum Stars",
       "cuotas_1x2": {
@@ -21774,8 +21746,8 @@
       "deporte": "Fútbol",
       "liga": "SIERRA LEONA: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:15",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Old Edwardians",
       "equipo_visitante": "Bhantal",
       "cuotas_1x2": {
@@ -21802,8 +21774,8 @@
       "deporte": "Fútbol",
       "liga": "SIERRA LEONA: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:15",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Star Sport Academy",
       "equipo_visitante": "Wilberforce Strikers",
       "cuotas_1x2": {
@@ -21970,7 +21942,7 @@
       "deporte": "Fútbol",
       "liga": "SUDÁFRICA: Betway Premiership",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "AmaZulu",
       "equipo_visitante": "Kruger United",
@@ -22306,8 +22278,8 @@
       "deporte": "Fútbol",
       "liga": "TAILANDIA: Thai League 1",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Rayong FC",
       "equipo_visitante": "Bangkok Utd",
       "cuotas_1x2": {
@@ -22418,8 +22390,8 @@
       "deporte": "Fútbol",
       "liga": "TAILANDIA: Thai League 2",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Nong Bua Pitchaya",
       "equipo_visitante": "Songkhla",
       "cuotas_1x2": {
@@ -22642,8 +22614,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: Süper Lig",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:30",
+      "estado": "Programado",
       "equipo_local": "Konyaspor",
       "equipo_visitante": "Eyupspor",
       "cuotas_1x2": {
@@ -22698,8 +22670,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: Süper Lig",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Galatasaray",
       "equipo_visitante": "Alanyaspor",
       "cuotas_1x2": {
@@ -22726,8 +22698,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 1. Lig",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:30",
+      "estado": "Programado",
       "equipo_local": "Batman Petrolspor",
       "equipo_visitante": "Antalyaspor",
       "cuotas_1x2": {
@@ -22810,8 +22782,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 1. Lig",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Karagumruk",
       "equipo_visitante": "Bodrumspor",
       "cuotas_1x2": {
@@ -22838,8 +22810,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 2. Lig Grupo Blanco",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Aksaray Bld.",
       "equipo_visitante": "Menemenspor",
       "cuotas_1x2": {
@@ -22866,8 +22838,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 2. Lig Grupo Blanco",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Musspor",
       "equipo_visitante": "Sanliurfaspor",
       "cuotas_1x2": {
@@ -22978,8 +22950,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 2. Lig Grupo Rojo",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "24 Erzincanspor",
       "equipo_visitante": "Trabzon FK",
       "cuotas_1x2": {
@@ -23034,8 +23006,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 3. Lig Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Fatsa Bld.",
       "equipo_visitante": "Bulvarspor",
       "cuotas_1x2": {
@@ -23062,8 +23034,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 3. Lig Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Kucukcekmece",
       "equipo_visitante": "Orduspor 1967",
       "cuotas_1x2": {
@@ -23090,8 +23062,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 3. Lig Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Pazarspor",
       "equipo_visitante": "Beykoz Anadolu",
       "cuotas_1x2": {
@@ -23118,8 +23090,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 3. Lig Grupo 1",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Zonguldak",
       "equipo_visitante": "Galata",
       "cuotas_1x2": {
@@ -23174,8 +23146,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 3. Lig Grupo 2",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Kepez Belediyespor",
       "equipo_visitante": "Bigaspor",
       "cuotas_1x2": {
@@ -23314,8 +23286,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 3. Lig Grupo 3",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Adana Adaletgucu",
       "equipo_visitante": "Kirikkale FK",
       "cuotas_1x2": {
@@ -23342,8 +23314,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 3. Lig Grupo 3",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Bitlis 1916",
       "equipo_visitante": "Agri 1970",
       "cuotas_1x2": {
@@ -23370,8 +23342,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 3. Lig Grupo 3",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Kirsehir SK",
       "equipo_visitante": "Adanaspor",
       "cuotas_1x2": {
@@ -23398,8 +23370,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: 3. Lig Grupo 3",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Malatya",
       "equipo_visitante": "Yeni Mersin Idmanyurdu",
       "cuotas_1x2": {
@@ -23426,8 +23398,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: U19 League",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Başakşehir Sub-19",
       "equipo_visitante": "Erzurumspor Sub-19",
       "cuotas_1x2": {
@@ -23454,8 +23426,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: U19 League",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Galatasaray Sub-19",
       "equipo_visitante": "Alanyaspor Sub-19",
       "cuotas_1x2": {
@@ -23510,8 +23482,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: U19 League",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Konyaspor Sub-19",
       "equipo_visitante": "Eyupspor Sub-19",
       "cuotas_1x2": {
@@ -23594,8 +23566,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: Super Lig Femenina",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Giresun F",
       "equipo_visitante": "Trabzonspor F",
       "cuotas_1x2": {
@@ -23678,8 +23650,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: Super Lig Femenina",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Unye Kadin F",
       "equipo_visitante": "Amed SK F",
       "cuotas_1x2": {
@@ -23790,8 +23762,8 @@
       "deporte": "Fútbol",
       "liga": "UGANDA: Premier League",
       "fecha_local": "2026-12-19",
-      "hora_local": "12:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "UPDF",
       "equipo_visitante": "Blacks Power",
       "cuotas_1x2": {
@@ -23846,8 +23818,8 @@
       "deporte": "Fútbol",
       "liga": "VIETNAM: V.League 2",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "06:00",
+      "estado": "Programado",
       "equipo_local": "Khanh Hoa",
       "equipo_visitante": "Van Hien",
       "cuotas_1x2": {
@@ -23874,8 +23846,8 @@
       "deporte": "Fútbol",
       "liga": "VIETNAM: V.League 2",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Hung Yen",
       "equipo_visitante": "Ho Chi Minh City",
       "cuotas_1x2": {
@@ -23902,8 +23874,8 @@
       "deporte": "Fútbol",
       "liga": "VIETNAM: V.League 2",
       "fecha_local": "2026-12-19",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "07:00",
+      "estado": "Programado",
       "equipo_local": "Thep Can Tho",
       "equipo_visitante": "Hue",
       "cuotas_1x2": {
@@ -24092,6 +24064,34 @@
       },
       "mid": "UcvwN6UH",
       "url": "http://m.flashscore.com.ve/partido/UcvwN6UH/?d=0"
+    },
+    {
+      "match_slug": "2026-12-19_andes_vs_langreo",
+      "deporte": "Fútbol",
+      "liga": "ESPAÑA: Tercera Federación - Grupo 2",
+      "fecha_local": "2026-12-19",
+      "hora_local": null,
+      "estado": "En Vivo",
+      "equipo_local": "Andes",
+      "equipo_visitante": "Langreo",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "bkEbgPXk",
+      "url": "https://www.flashscore.com.ve/partido/futbol/andes-cf-SMDY5lYP/langreo-4OH7ewrU/?mid=bkEbgPXk"
     }
   ]
 }

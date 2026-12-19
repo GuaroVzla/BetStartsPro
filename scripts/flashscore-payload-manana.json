@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-20",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-19T07:30:52-04:00",
-  "total_partidos": 689,
+  "capturado_en": "2026-12-19T12:32:32-04:00",
+  "total_partidos": 690,
   "partidos": [
     {
       "match_slug": "2026-12-20_friburgo_vs_stuttgart",
@@ -25,7 +25,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 4,
-        "posicion_visitante": 10,
+        "posicion_visitante": 11,
         "tabla_local": {
           "jugados": 13,
           "ganados": 8,
@@ -89,7 +89,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 17,
-        "posicion_visitante": 13,
+        "posicion_visitante": 14,
         "tabla_local": {
           "jugados": 13,
           "ganados": 1,
@@ -792,7 +792,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 16,
+        "posicion_local": 17,
         "posicion_visitante": 8,
         "tabla_local": {
           "jugados": 15,
@@ -920,7 +920,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 19,
+        "posicion_local": 18,
         "posicion_visitante": 14,
         "tabla_local": {
           "jugados": 15,
@@ -1572,7 +1572,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 10,
+        "posicion_local": 9,
         "posicion_visitante": 12,
         "tabla_local": {
           "jugados": 15,
@@ -1636,8 +1636,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 11,
-        "posicion_visitante": 6,
+        "posicion_local": 12,
+        "posicion_visitante": 7,
         "tabla_local": {
           "jugados": 17,
           "ganados": 6,
@@ -1700,7 +1700,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 16,
+        "posicion_local": 17,
         "posicion_visitante": 20,
         "tabla_local": {
           "jugados": 17,
@@ -1764,8 +1764,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 12,
-        "posicion_visitante": 2,
+        "posicion_local": 13,
+        "posicion_visitante": 3,
         "tabla_local": {
           "jugados": 17,
           "ganados": 5,
@@ -1828,8 +1828,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 2,
-        "posicion_visitante": 3,
+        "posicion_local": 3,
+        "posicion_visitante": 4,
         "tabla_local": {
           "jugados": 13,
           "ganados": 7,
@@ -2276,7 +2276,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 12,
+        "posicion_local": 13,
         "posicion_visitante": 1,
         "tabla_local": {
           "jugados": 12,
@@ -6566,7 +6566,7 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 8",
       "fecha_local": "2026-12-20",
-      "hora_local": "07:00",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "Burgos CF B",
       "equipo_visitante": "Unionistas B",
@@ -15998,14 +15998,14 @@
       "url": "http://m.flashscore.com.ve/partido/xnbS1EiM/?d=1"
     },
     {
-      "match_slug": "2026-12-20_kedia_vs_nouakchott-king-s",
+      "match_slug": "2026-12-20_nouakchott-king-s_vs_kedia",
       "deporte": "Fútbol",
       "liga": "MAURITANIA: Ligue 1",
       "fecha_local": "2026-12-20",
       "hora_local": "13:00",
       "estado": "Programado",
-      "equipo_local": "Kedia",
-      "equipo_visitante": "Nouakchott King's",
+      "equipo_local": "Nouakchott King's",
+      "equipo_visitante": "Kedia",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -16024,6 +16024,34 @@
       },
       "mid": "hUI8JprA",
       "url": "http://m.flashscore.com.ve/partido/hUI8JprA/?d=1"
+    },
+    {
+      "match_slug": "2026-12-20_nouakchott-academy_vs_gendrim",
+      "deporte": "Fútbol",
+      "liga": "MAURITANIA: Ligue 1",
+      "fecha_local": "2026-12-20",
+      "hora_local": "15:50",
+      "estado": "Programado",
+      "equipo_local": "Nouakchott Academy",
+      "equipo_visitante": "Gendrim",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "jwrYGxU7",
+      "url": "http://m.flashscore.com.ve/partido/jwrYGxU7/?d=1"
     },
     {
       "match_slug": "2026-12-20_tampere-fin_vs_tpv-fin",
