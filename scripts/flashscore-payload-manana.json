@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-20",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-19T12:32:32-04:00",
-  "total_partidos": 690,
+  "capturado_en": "2026-12-19T16:53:50-04:00",
+  "total_partidos": 695,
   "partidos": [
     {
       "match_slug": "2026-12-20_friburgo_vs_stuttgart",
@@ -344,7 +344,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 9,
+        "posicion_local": 10,
         "posicion_visitante": 19,
         "tabla_local": {
           "jugados": 16,
@@ -472,7 +472,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 11,
+        "posicion_local": 12,
         "posicion_visitante": 3,
         "tabla_local": {
           "jugados": 16,
@@ -536,7 +536,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 3,
+        "posicion_local": 4,
         "posicion_visitante": 18,
         "tabla_local": {
           "jugados": 15,
@@ -600,7 +600,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 14,
+        "posicion_local": 15,
         "posicion_visitante": 13,
         "tabla_local": {
           "jugados": 15,
@@ -1252,7 +1252,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 1,
+        "posicion_local": 2,
         "posicion_visitante": 5,
         "tabla_local": {
           "jugados": 16,
@@ -1637,7 +1637,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 12,
-        "posicion_visitante": 7,
+        "posicion_visitante": 8,
         "tabla_local": {
           "jugados": 17,
           "ganados": 6,
@@ -3650,6 +3650,34 @@
       "url": "http://m.flashscore.com.ve/partido/YHPxc757/?d=1"
     },
     {
+      "match_slug": "2026-12-20_espoir_vs_djeffa",
+      "deporte": "Fútbol",
+      "liga": "BENÍN: Ligue 1",
+      "fecha_local": "2026-12-20",
+      "hora_local": "11:00",
+      "estado": "Programado",
+      "equipo_local": "Espoir",
+      "equipo_visitante": "Djeffa",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "QmbnLyxi",
+      "url": "http://m.flashscore.com.ve/partido/QmbnLyxi/?d=1"
+    },
+    {
       "match_slug": "2026-12-20_academia-balompie_vs_mineros-potosi",
       "deporte": "Fútbol",
       "liga": "BOLIVIA: División Profesional - Descenso",
@@ -5194,7 +5222,7 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Segunda Federación - Grupo 1",
       "fecha_local": "2026-12-20",
-      "hora_local": "07:00",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "Rayo Cantabria",
       "equipo_visitante": "Bergantiños",
@@ -7514,34 +7542,6 @@
       "url": "http://m.flashscore.com.ve/partido/Wpg2f7ve/?d=1"
     },
     {
-      "match_slug": "2026-12-20_cd-sietamo_vs_zaragoza-b",
-      "deporte": "Fútbol",
-      "liga": "ESPAÑA: Tercera Federación - Grupo 17",
-      "fecha_local": "2026-12-20",
-      "hora_local": "07:00",
-      "estado": "Programado",
-      "equipo_local": "CD Sietamo",
-      "equipo_visitante": "Real Zaragoza B",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "fynZ3KBi",
-      "url": "http://m.flashscore.com.ve/partido/fynZ3KBi/?d=1"
-    },
-    {
       "match_slug": "2026-12-20_ejea_vs_cuarte",
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Tercera Federación - Grupo 17",
@@ -7568,6 +7568,34 @@
       },
       "mid": "ERDUu8P1",
       "url": "http://m.flashscore.com.ve/partido/ERDUu8P1/?d=1"
+    },
+    {
+      "match_slug": "2026-12-20_internacional-huesca_vs_zaragoza-b",
+      "deporte": "Fútbol",
+      "liga": "ESPAÑA: Tercera Federación - Grupo 17",
+      "fecha_local": "2026-12-20",
+      "hora_local": "07:00",
+      "estado": "Programado",
+      "equipo_local": "Internacional Huesca",
+      "equipo_visitante": "Real Zaragoza B",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "fynZ3KBi",
+      "url": "http://m.flashscore.com.ve/partido/fynZ3KBi/?d=1"
     },
     {
       "match_slug": "2026-12-20_la-almunia_vs_fraga",
@@ -9108,6 +9136,34 @@
       },
       "mid": "xfE6RuY8",
       "url": "http://m.flashscore.com.ve/partido/xfE6RuY8/?d=1"
+    },
+    {
+      "match_slug": "2026-12-20_bectero-sasana_vs_yapei",
+      "deporte": "Fútbol",
+      "liga": "GHANA: Division One League",
+      "fecha_local": "2026-12-20",
+      "hora_local": "11:00",
+      "estado": "Programado",
+      "equipo_local": "Bectero Sasana",
+      "equipo_visitante": "Yapei",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "SMcn4hdB",
+      "url": "http://m.flashscore.com.ve/partido/SMcn4hdB/?d=1"
     },
     {
       "match_slug": "2026-12-20_ebusua-dwarfs_vs_future-stars",
@@ -15998,6 +16054,34 @@
       "url": "http://m.flashscore.com.ve/partido/xnbS1EiM/?d=1"
     },
     {
+      "match_slug": "2026-12-20_nzeidane_vs_chemal",
+      "deporte": "Fútbol",
+      "liga": "MAURITANIA: Ligue 1",
+      "fecha_local": "2026-12-20",
+      "hora_local": "12:00",
+      "estado": "Programado",
+      "equipo_local": "Nzeidane",
+      "equipo_visitante": "Chemal",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "SUeVE7X9",
+      "url": "http://m.flashscore.com.ve/partido/SUeVE7X9/?d=1"
+    },
+    {
       "match_slug": "2026-12-20_nouakchott-king-s_vs_kedia",
       "deporte": "Fútbol",
       "liga": "MAURITANIA: Ligue 1",
@@ -16502,6 +16586,34 @@
       "url": "http://m.flashscore.com.ve/partido/I5JCMjFc/?d=1"
     },
     {
+      "match_slug": "2026-12-20_godswill-akpabio_vs_heartland",
+      "deporte": "Fútbol",
+      "liga": "NIGERIA: NNL",
+      "fecha_local": "2026-12-20",
+      "hora_local": "11:00",
+      "estado": "Programado",
+      "equipo_local": "Godswill Akpabio",
+      "equipo_visitante": "Heartland",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "6c6kNtyg",
+      "url": "http://m.flashscore.com.ve/partido/6c6kNtyg/?d=1"
+    },
+    {
       "match_slug": "2026-12-20_neurospark_vs_daurama",
       "deporte": "Fútbol",
       "liga": "NIGERIA: NNL",
@@ -16528,6 +16640,34 @@
       },
       "mid": "Kl6bjd9r",
       "url": "http://m.flashscore.com.ve/partido/Kl6bjd9r/?d=1"
+    },
+    {
+      "match_slug": "2026-12-20_stormers_vs_edel",
+      "deporte": "Fútbol",
+      "liga": "NIGERIA: NNL",
+      "fecha_local": "2026-12-20",
+      "hora_local": "11:00",
+      "estado": "Programado",
+      "equipo_local": "Stormers",
+      "equipo_visitante": "Edel",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "003sP26t",
+      "url": "http://m.flashscore.com.ve/partido/003sP26t/?d=1"
     },
     {
       "match_slug": "2026-12-20_nijmegen_vs_den-haag",
