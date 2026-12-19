@@ -6,7 +6,7 @@
   "fecha_local": "2026-12-19",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-18T17:36:52-04:00",
+  "capturado_en": "2026-12-18T23:52:32-04:00",
   "total_partidos": 816,
   "partidos": [
     {
@@ -19670,13 +19670,13 @@
       "url": "http://m.flashscore.com.ve/partido/xx59PZFL/?d=1"
     },
     {
-      "match_slug": "2026-12-19_cruz-azul-mex_vs_necaxa-mex",
+      "match_slug": "2026-12-19_cruz-azul-hidalgo-mex_vs_necaxa-mex",
       "deporte": "Fútbol",
       "liga": "MUNDIAL: Amistosos de Clubs",
       "fecha_local": "2026-12-19",
       "hora_local": "17:00",
       "estado": "Programado",
-      "equipo_local": "Cruz Azul (Mex)",
+      "equipo_local": "Cruz Azul Hidalgo (Mex)",
       "equipo_visitante": "Necaxa (Mex)",
       "cuotas_1x2": {
         "local_1": null,
