@@ -6,7 +6,7 @@
   "fecha_local": "2026-12-21",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-20T12:50:56-04:00",
+  "capturado_en": "2026-12-20T17:06:30-04:00",
   "total_partidos": 107,
   "partidos": [
     {
@@ -1016,8 +1016,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 5,
-        "posicion_visitante": 4,
+        "posicion_local": 6,
+        "posicion_visitante": 5,
         "tabla_local": {
           "jugados": 2,
           "ganados": 2,
@@ -1144,8 +1144,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 7,
-        "posicion_visitante": 8,
+        "posicion_local": 8,
+        "posicion_visitante": 10,
         "tabla_local": {
           "jugados": 2,
           "ganados": 1,
@@ -1174,9 +1174,9 @@
         "racha_visitante_ultimos_5": [
           "D",
           "D",
-          "V",
           "D",
-          "V"
+          "V",
+          "D"
         ],
         "goles_local_ultimos_5": {
           "favor": 10,
@@ -1184,7 +1184,7 @@
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 9,
+          "favor": 7,
           "contra": 10,
           "partidos": 5
         },
@@ -1337,7 +1337,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 20,
-        "posicion_visitante": 15,
+        "posicion_visitante": 16,
         "tabla_local": {
           "jugados": 18,
           "ganados": 3,
@@ -1465,7 +1465,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 5,
-        "posicion_visitante": 14,
+        "posicion_visitante": 15,
         "tabla_local": {
           "jugados": 9,
           "ganados": 4,
@@ -1592,8 +1592,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 9,
-        "posicion_visitante": 13,
+        "posicion_local": 10,
+        "posicion_visitante": 11,
         "tabla_local": null,
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
