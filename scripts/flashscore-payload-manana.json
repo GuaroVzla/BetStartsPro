@@ -6,7 +6,7 @@
   "fecha_local": "2026-12-21",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-20T07:39:30-04:00",
+  "capturado_en": "2026-12-20T12:50:56-04:00",
   "total_partidos": 107,
   "partidos": [
     {
@@ -153,7 +153,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 2,
-        "posicion_visitante": 9,
+        "posicion_visitante": 10,
         "tabla_local": {
           "jugados": 12,
           "ganados": 10,
@@ -953,7 +953,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 13,
-        "posicion_visitante": 5,
+        "posicion_visitante": 6,
         "tabla_local": {
           "jugados": 9,
           "ganados": 1,
@@ -1016,8 +1016,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 4,
-        "posicion_visitante": 3,
+        "posicion_local": 5,
+        "posicion_visitante": 4,
         "tabla_local": {
           "jugados": 2,
           "ganados": 2,
@@ -1144,7 +1144,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 6,
+        "posicion_local": 7,
         "posicion_visitante": 8,
         "tabla_local": {
           "jugados": 2,
@@ -1400,7 +1400,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 2,
+        "posicion_local": 3,
         "posicion_visitante": 17,
         "tabla_local": {
           "jugados": 9,
@@ -1893,7 +1893,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 11,
+        "posicion_local": 12,
         "posicion_visitante": 13,
         "tabla_local": {
           "jugados": 9,
@@ -1958,7 +1958,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 9,
-        "posicion_visitante": 5,
+        "posicion_visitante": 6,
         "tabla_local": {
           "jugados": 6,
           "ganados": 1,
