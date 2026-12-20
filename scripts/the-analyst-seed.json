@@ -2,10 +2,49 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-12-19",
+  "fecha_extraccion": "2026-12-20",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
+    {
+      "articulo_id": "273652",
+      "titulo": "Chelsea vs Aston Villa Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/chelsea-vs-aston-villa-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-20T11:24:20.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Chelsea",
+      "equipo_visitante": "Aston Villa",
+      "resumen": "We look ahead to Monday’s Premier League clash with our Chelsea vs Aston Villa prediction and preview. Can the Blues end Villa’s league-best unbeaten streak? ",
+      "insight": {
+        "match_slug": "2026-12-20_chelsea_vs_aston-villa",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Chelsea",
+        "equipo_visitante": "Aston Villa",
+        "probabilidades": {
+          "home": 0.469,
+          "draw": 0.237,
+          "away": 0.294,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "According to the Opta supercomputer’s pre-match simulations, Chelsea have a 46.9% chance of halting Aston Villa’s 11-game unbeaten run in the Premier League.",
+          "racha_visitante": "According to the Opta supercomputer’s pre-match simulations, Chelsea have a 46.9% chance of halting Aston Villa’s 11-game unbeaten run in the Premier League.",
+          "h2h_resumen": "Chelsea vs Aston Villa Head-to-Head Though they did win the most recent meeting in March, Chelsea have won just two of their last seven league games against Aston Villa (D1 L4)."
+        },
+        "resumen": "We look ahead to Monday’s Premier League clash with our Chelsea vs Aston Villa prediction and preview. Can the Blues end Villa’s league-best unbeaten streak? ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-20T11:39:34.522Z",
+      "notas": null
+    },
     {
       "articulo_id": "273487",
       "titulo": "Man Utd vs Tottenham Prediction: WSL Preview",
@@ -42,7 +81,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-20T03:40:22.419Z",
+      "capturado_en": "2026-12-20T11:39:34.523Z",
       "notas": null
     },
     {
@@ -56,7 +95,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 13 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2026-12-20T03:40:22.420Z",
+      "capturado_en": "2026-12-20T11:39:34.523Z",
       "notas": null
     },
     {
@@ -97,7 +136,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-20T03:40:22.420Z",
+      "capturado_en": "2026-12-20T11:39:34.524Z",
       "notas": null
     },
     {
@@ -138,7 +177,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-20T03:40:22.421Z",
+      "capturado_en": "2026-12-20T11:39:34.525Z",
       "notas": null
     },
     {
@@ -179,7 +218,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-20T03:40:22.421Z",
+      "capturado_en": "2026-12-20T11:39:34.525Z",
       "notas": null
     },
     {
@@ -193,7 +232,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 16 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2026-12-20T03:40:22.421Z",
+      "capturado_en": "2026-12-20T11:39:34.525Z",
       "notas": null
     },
     {
@@ -234,7 +273,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-20T03:40:22.421Z",
+      "capturado_en": "2026-12-20T11:39:34.526Z",
       "notas": null
     },
     {
@@ -248,7 +287,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 15 games of the 2026 NFL season . ",
       "insight": null,
-      "capturado_en": "2026-12-20T03:40:22.422Z",
+      "capturado_en": "2026-12-20T11:39:34.526Z",
       "notas": null
     },
     {
@@ -262,7 +301,7 @@
       "equipo_visitante": null,
       "resumen": "With the 2027 FIFA Women’s World Cup draw complete, the Opta supercomputer reveals that Spain are its early favourites to be crowned world champions in Brazil next summer. ",
       "insight": null,
-      "capturado_en": "2026-12-20T03:40:22.422Z",
+      "capturado_en": "2026-12-20T11:39:34.527Z",
       "notas": null
     },
     {
@@ -301,7 +340,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-20T03:40:22.422Z",
+      "capturado_en": "2026-12-20T11:39:34.530Z",
       "notas": null
     },
     {
@@ -340,7 +379,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-20T03:40:22.422Z",
+      "capturado_en": "2026-12-20T11:39:34.530Z",
       "notas": null
     },
     {
@@ -354,7 +393,7 @@
       "equipo_visitante": "South Dakota State",
       "resumen": "One of the goals for South Dakota and South Dakota State each season is to beat each other in their rivalry. This time, it’s different: A spot in the FCS championship game is on the line. ",
       "insight": null,
-      "capturado_en": "2026-12-20T03:40:22.425Z",
+      "capturado_en": "2026-12-20T11:39:34.530Z",
       "notas": null
     },
     {
@@ -368,7 +407,7 @@
       "equipo_visitante": null,
       "resumen": "Who will make it through to the semi-finals of the 2026-27 League Cup, and which team does the Opta supercomputer fancy to go all the way? ",
       "insight": null,
-      "capturado_en": "2026-12-20T03:40:22.425Z",
+      "capturado_en": "2026-12-20T11:39:34.531Z",
       "notas": null
     },
     {
@@ -382,7 +421,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our UEFA Women’s Champions League match predictions for Matchday 6 of 2026-27. ",
       "insight": null,
-      "capturado_en": "2026-12-20T03:40:22.425Z",
+      "capturado_en": "2026-12-20T11:39:34.531Z",
       "notas": null
     },
     {
@@ -396,7 +435,7 @@
       "equipo_visitante": null,
       "resumen": "The UEFA Women’s Champions League returns for the final matchday of the league phase on Wednesday. What are the key stories you should be keeping an eye on? ",
       "insight": null,
-      "capturado_en": "2026-12-20T03:40:22.425Z",
+      "capturado_en": "2026-12-20T11:39:34.531Z",
       "notas": null
     },
     {
@@ -410,7 +449,7 @@
       "equipo_visitante": null,
       "resumen": "Manchester United could be bottom of the Premier League on Christmas Day. The Red Devils surely can’t be relegated from the top flight, can they? ",
       "insight": null,
-      "capturado_en": "2026-12-20T03:40:22.425Z",
+      "capturado_en": "2026-12-20T11:39:34.531Z",
       "notas": null
     },
     {
@@ -424,7 +463,7 @@
       "equipo_visitante": null,
       "resumen": "Using the Opta projection model, we break down the chances of each team advancing by round in the College Football Playoff. ",
       "insight": null,
-      "capturado_en": "2026-12-20T03:40:22.425Z",
+      "capturado_en": "2026-12-20T11:39:34.531Z",
       "notas": null
     },
     {
@@ -438,7 +477,7 @@
       "equipo_visitante": null,
       "resumen": "Which teams will be relegated from the Premier League this season? Stay up to date with our live Opta supercomputer predictions for the 2026-27 Premier League relegation battle. ",
       "insight": null,
-      "capturado_en": "2026-12-20T03:40:22.425Z",
+      "capturado_en": "2026-12-20T11:39:34.531Z",
       "notas": null
     },
     {
@@ -477,46 +516,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-20T03:40:22.425Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272519",
-      "titulo": "Vancouver Whitecaps vs St. Louis City SC: MLS Cup Playoffs Preview",
-      "url": "https://theanalyst.com/articles/vancouver-whitecaps-vs-st-louis-city-sc-prediction-mls-cup-playoffs-preview-12-2026",
-      "fecha_publicacion": "2026-12-12T17:35:14.000Z",
-      "tipo": "stats",
-      "liga": "MLS Cup Playoffs",
-      "equipo_local": "Vancouver Whitecaps",
-      "equipo_visitante": "St. Louis City SC: MLS Cup Playoffs",
-      "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at BC Place with our Vancouver Whitecaps vs St. Louis City SC prediction and preview. Can the Whitecaps reach back-to-back MLS Cup finals? ",
-      "insight": {
-        "match_slug": "2026-12-12_vancouver-whitecaps_vs_st-louis-city-sc-mls-cup-playoffs",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "MLS Cup Playoffs",
-        "equipo_local": "Vancouver Whitecaps",
-        "equipo_visitante": "St. Louis City SC: MLS Cup Playoffs",
-        "probabilidades": {
-          "home": null,
-          "draw": 0.245,
-          "away": null,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "Louis Head-to-Head St."
-        },
-        "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at BC Place with our Vancouver Whitecaps vs St. Louis City SC prediction and preview. Can the Whitecaps reach back-to-back MLS Cup finals? ",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-20T03:40:22.426Z",
+      "capturado_en": "2026-12-20T11:39:34.532Z",
       "notas": null
     }
   ],
