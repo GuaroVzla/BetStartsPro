@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-20",
   "dia": "hoy",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-20T17:06:30-04:00",
-  "total_partidos": 697,
+  "capturado_en": "2026-12-20T23:57:55-04:00",
+  "total_partidos": 696,
   "partidos": [
     {
       "match_slug": "2026-12-20_friburgo_vs_stuttgart",
@@ -462,8 +462,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: LaLiga EA Sports",
       "fecha_local": "2026-12-20",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Deportivo de A Coruña",
       "equipo_visitante": "Real Madrid",
       "cuotas_1x2": {
@@ -475,12 +475,12 @@
         "posicion_local": 13,
         "posicion_visitante": 3,
         "tabla_local": {
-          "jugados": 16,
+          "jugados": 17,
           "ganados": 4,
           "empates": 7,
-          "perdidos": 5,
+          "perdidos": 6,
           "goles_favor": 20,
-          "goles_contra": 24,
+          "goles_contra": 27,
           "puntos": 19
         },
         "tabla_visitante": {
@@ -493,30 +493,30 @@
           "puntos": 38
         },
         "racha_local_ultimos_5": [
+          "D",
           "V",
           "E",
           "V",
-          "V",
-          "D"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
           "V",
           "V",
           "V",
-          "E",
-          "V"
+          "V",
+          "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 9,
-          "contra": 10,
+          "favor": 8,
+          "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 17,
+          "favor": 16,
           "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Deportivo de A Coruña 0-1 Real Madrid; Real Madrid 7-1 Deportivo de A Coruña; Deportivo de A Coruña 0-3 Real Madrid"
+        "h2h_resumen": "Últimos 3 H2H: Deportivo de A Coruña 0-3 Real Madrid; Deportivo de A Coruña 0-1 Real Madrid; Real Madrid 7-1 Deportivo de A Coruña"
       },
       "mid": "GvAmz4ct",
       "url": "http://m.flashscore.com.ve/partido/GvAmz4ct/?d=0"
@@ -1038,8 +1038,8 @@
       "deporte": "Fútbol",
       "liga": "ITALIA: Serie A",
       "fecha_local": "2026-12-20",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:45",
+      "estado": "Programado",
       "equipo_local": "Atalanta",
       "equipo_visitante": "Nápoles",
       "cuotas_1x2": {
@@ -1051,48 +1051,48 @@
         "posicion_local": 9,
         "posicion_visitante": 10,
         "tabla_local": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 6,
-          "empates": 4,
-          "perdidos": 5,
-          "goles_favor": 28,
-          "goles_contra": 27,
-          "puntos": 22
-        },
-        "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 5,
           "empates": 5,
           "perdidos": 5,
-          "goles_favor": 20,
-          "goles_contra": 16,
-          "puntos": 20
+          "goles_favor": 30,
+          "goles_contra": 29,
+          "puntos": 23
+        },
+        "tabla_visitante": {
+          "jugados": 16,
+          "ganados": 5,
+          "empates": 6,
+          "perdidos": 5,
+          "goles_favor": 22,
+          "goles_contra": 18,
+          "puntos": 21
         },
         "racha_local_ultimos_5": [
-          "V",
-          "V",
-          "V",
           "E",
-          "V"
+          "V",
+          "V",
+          "V",
+          "E"
         ],
         "racha_visitante_ultimos_5": [
           "E",
           "E",
+          "E",
           "V",
-          "D",
-          "E"
+          "D"
         ],
         "goles_local_ultimos_5": {
           "favor": 17,
-          "contra": 4,
+          "contra": 5,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 4,
-          "contra": 4,
+          "favor": 6,
+          "contra": 6,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Atalanta 2-1 Nápoles; Nápoles 3-1 Atalanta; Atalanta 2-3 Nápoles"
+        "h2h_resumen": "Últimos 3 H2H: Atalanta 2-2 Nápoles; Atalanta 2-1 Nápoles; Nápoles 3-1 Atalanta"
       },
       "mid": "tIgJWjbS",
       "url": "http://m.flashscore.com.ve/partido/tIgJWjbS/?d=0"
@@ -3038,8 +3038,8 @@
       "deporte": "Fútbol",
       "liga": "ARGENTINA: Primera B - Ascenso - Playoffs",
       "fecha_local": "2026-12-20",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Arsenal Sarandí",
       "equipo_visitante": "Deportivo Camioneros",
       "cuotas_1x2": {
@@ -4942,8 +4942,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: LaLiga Hypermotion",
       "fecha_local": "2026-12-20",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Castellón",
       "equipo_visitante": "Granada",
       "cuotas_1x2": {
@@ -5194,8 +5194,8 @@
       "deporte": "Fútbol",
       "liga": "ESPAÑA: Primera Federación - Grupo 2",
       "fecha_local": "2026-12-20",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:30",
+      "estado": "Programado",
       "equipo_local": "Villarreal B",
       "equipo_visitante": "Sant Andreu",
       "cuotas_1x2": {
@@ -8526,8 +8526,8 @@
       "deporte": "Fútbol",
       "liga": "FRANCIA: Copa de Francia",
       "fecha_local": "2026-12-20",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Lens",
       "equipo_visitante": "Reipertswiller",
       "cuotas_1x2": {
@@ -14770,8 +14770,8 @@
       "deporte": "Fútbol",
       "liga": "JAMAICA: Premier League",
       "fecha_local": "2026-12-20",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Cavalier",
       "equipo_visitante": "Dunbeholden",
       "cuotas_1x2": {
@@ -14798,8 +14798,8 @@
       "deporte": "Fútbol",
       "liga": "JAMAICA: Premier League",
       "fecha_local": "2026-12-20",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Humble Lions",
       "equipo_visitante": "Tivoli",
       "cuotas_1x2": {
@@ -14826,8 +14826,8 @@
       "deporte": "Fútbol",
       "liga": "JAMAICA: Premier League",
       "fecha_local": "2026-12-20",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:00",
+      "estado": "Programado",
       "equipo_local": "Mount Pleasant",
       "equipo_visitante": "Tru-Juice",
       "cuotas_1x2": {
@@ -16114,8 +16114,8 @@
       "deporte": "Fútbol",
       "liga": "MAURITANIA: Ligue 1",
       "fecha_local": "2026-12-20",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:50",
+      "estado": "Programado",
       "equipo_local": "Nouakchott Academy",
       "equipo_visitante": "Gendrim",
       "cuotas_1x2": {
@@ -16164,34 +16164,6 @@
       },
       "mid": "Cb71BPRj",
       "url": "http://m.flashscore.com.ve/partido/Cb71BPRj/?d=0"
-    },
-    {
-      "match_slug": "2026-12-20_brasiliense-bra_vs_anapolis-bra",
-      "deporte": "Fútbol",
-      "liga": "MUNDIAL: Amistosos de Clubs",
-      "fecha_local": "2026-12-20",
-      "hora_local": "17:00",
-      "estado": "Programado",
-      "equipo_local": "Brasiliense (Bra)",
-      "equipo_visitante": "Anapolis (Bra)",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "6wCKXwhe",
-      "url": "http://m.flashscore.com.ve/partido/6wCKXwhe/?d=0"
     },
     {
       "match_slug": "2026-12-20_hantharwady_vs_ispe",
@@ -16982,8 +16954,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Liga Portugal",
       "fecha_local": "2026-12-20",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "16:30",
+      "estado": "Programado",
       "equipo_local": "Santa Clara",
       "equipo_visitante": "Vitória Guimaraes",
       "cuotas_1x2": {
