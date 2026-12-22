@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-23",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-22T09:30:25-04:00",
-  "total_partidos": 130,
+  "capturado_en": "2026-12-22T16:42:08-04:00",
+  "total_partidos": 131,
   "partidos": [
     {
       "match_slug": "2026-12-23_laci_vs_skenderbeu",
@@ -472,7 +472,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 16,
+        "posicion_local": 17,
         "posicion_visitante": 7,
         "tabla_local": {
           "jugados": 15,
@@ -958,7 +958,7 @@
       "deporte": "Fútbol",
       "liga": "CAMERÚN: Elite One",
       "fecha_local": "2026-12-23",
-      "hora_local": "09:00",
+      "hora_local": "10:30",
       "estado": "Programado",
       "equipo_local": "Colombe",
       "equipo_visitante": "Canon Yaounde",
@@ -1082,6 +1082,70 @@
       "url": "http://m.flashscore.com.ve/partido/xhNmTPAC/?d=1"
     },
     {
+      "match_slug": "2026-12-23_fortuna-mfou_vs_elecsport",
+      "deporte": "Fútbol",
+      "liga": "CAMERÚN: Elite Two",
+      "fecha_local": "2026-12-23",
+      "hora_local": "11:00",
+      "estado": "Programado",
+      "equipo_local": "Fortuna Mfou",
+      "equipo_visitante": "Elecsport",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 12,
+        "posicion_visitante": 4,
+        "tabla_local": {
+          "jugados": 7,
+          "ganados": 1,
+          "empates": 1,
+          "perdidos": 5,
+          "goles_favor": 7,
+          "goles_contra": 15,
+          "puntos": 4
+        },
+        "tabla_visitante": {
+          "jugados": 8,
+          "ganados": 4,
+          "empates": 2,
+          "perdidos": 2,
+          "goles_favor": 8,
+          "goles_contra": 7,
+          "puntos": 14
+        },
+        "racha_local_ultimos_5": [
+          "D",
+          "D",
+          "D",
+          "V",
+          "D"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "D",
+          "V",
+          "V",
+          "V"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 7,
+          "contra": 13,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 3,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "Es8RsN8t",
+      "url": "http://m.flashscore.com.ve/partido/Es8RsN8t/?d=1"
+    },
+    {
       "match_slug": "2026-12-23_alajuelense_vs_cartagines",
       "deporte": "Fútbol",
       "liga": "COSTA RICA: Primera División - Apertura - Playoffs",
@@ -1144,7 +1208,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 11,
+        "posicion_local": 12,
         "posicion_visitante": 20,
         "tabla_local": {
           "jugados": 11,
@@ -1208,7 +1272,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 10,
+        "posicion_local": 11,
         "posicion_visitante": 1,
         "tabla_local": {
           "jugados": 11,
@@ -1273,7 +1337,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 3,
-        "posicion_visitante": 15,
+        "posicion_visitante": 16,
         "tabla_local": {
           "jugados": 11,
           "ganados": 7,
@@ -2296,7 +2360,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 10,
+        "posicion_local": 11,
         "posicion_visitante": 1,
         "tabla_local": {
           "jugados": 3,
@@ -2360,8 +2424,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 11,
-        "posicion_visitante": 8,
+        "posicion_local": 12,
+        "posicion_visitante": 9,
         "tabla_local": {
           "jugados": 3,
           "ganados": 0,
@@ -2424,7 +2488,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 4,
+        "posicion_local": 5,
         "posicion_visitante": 2,
         "tabla_local": {
           "jugados": 2,
@@ -2488,50 +2552,14 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 14,
-        "posicion_visitante": 9,
-        "tabla_local": {
-          "jugados": 2,
-          "ganados": 0,
-          "empates": 0,
-          "perdidos": 2,
-          "goles_favor": 0,
-          "goles_contra": 5,
-          "puntos": 0
-        },
-        "tabla_visitante": {
-          "jugados": 3,
-          "ganados": 0,
-          "empates": 3,
-          "perdidos": 0,
-          "goles_favor": 4,
-          "goles_contra": 4,
-          "puntos": 3
-        },
-        "racha_local_ultimos_5": [
-          "D",
-          "D",
-          "E",
-          "V",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "E",
-          "E",
-          "E",
-          "D",
-          "D"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 1,
-          "contra": 5,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 5,
-          "contra": 10,
-          "partidos": 5
-        },
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
       "mid": "2eIsU7mg",
