@@ -7,6 +7,182 @@
   "total_registros": 20,
   "registros": [
     {
+      "articulo_id": "83282",
+      "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
+      "url": "https://theanalyst.com/articles/premier-league-match-predictions",
+      "fecha_publicacion": "2026-12-23T15:14:35.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 17 of the 2026-27 season. ",
+      "insight": null,
+      "capturado_en": "2026-12-23T18:40:37.820Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "274228",
+      "titulo": "Newcastle vs Man City Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/newcastle-vs-man-city-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-23T15:08:33.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Newcastle",
+      "equipo_visitante": "Man City",
+      "resumen": "St. James’ Park plays host to the late Premier League kick-off on Boxing Day, which could have a major impact on the title race. Here, we look ahead to the game with our Newcastle vs Man City prediction and preview. ",
+      "insight": {
+        "match_slug": "2026-12-23_newcastle_vs_man-city",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Newcastle",
+        "equipo_visitante": "Man City",
+        "probabilidades": {
+          "home": 0.335,
+          "draw": 0.256,
+          "away": 0.409,
+          "inferidas": [
+            "draw"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": "W44 D15 L40",
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Newcastle vs Man City Head-to-Head Man City lost this exact fixture 2-1 last season, with Barnes scoring a brace either side of Rúben Dias finding the net."
+        },
+        "resumen": "St. James’ Park plays host to the late Premier League kick-off on Boxing Day, which could have a major impact on the title race. Here, we look ahead to the game with our Newcastle vs Man City prediction and preview. ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-23T18:40:37.823Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "274102",
+      "titulo": "Hull City vs Liverpool Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-23T15:07:07.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Hull City",
+      "equipo_visitante": "Liverpool",
+      "resumen": "We look ahead to this Premier League Boxing Day clash with our Hull City vs Liverpool prediction and preview. Can the Tigers tame the Reds? ",
+      "insight": {
+        "match_slug": "2026-12-23_hull-city_vs_liverpool",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Hull City",
+        "equipo_visitante": "Liverpool",
+        "probabilidades": {
+          "home": 0.317,
+          "draw": 0.253,
+          "away": 0.43,
+          "inferidas": [
+            "home"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": "Liverpool are unbeaten in their last 21 Premier League games against promoted sides (W16 D5) and are the Opta supercomputer’s favourites for victory here at 43%.",
+          "h2h_resumen": "Nevertheless, Hull will fancy their chances of getting back on track against Liverpool , who they have beaten in each of their last three Premier League meetings on home soil. Manchester United were the last side to beat the Reds in four st"
+        },
+        "resumen": "We look ahead to this Premier League Boxing Day clash with our Hull City vs Liverpool prediction and preview. Can the Tigers tame the Reds? ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-23T18:40:37.823Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "274010",
+      "titulo": "Aston Villa vs Leeds United Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/aston-villa-vs-leeds-united-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-23T11:54:31.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Aston Villa",
+      "equipo_visitante": "Leeds United",
+      "resumen": "We look ahead to this Boxing Day Premier League clash with our Aston Villa vs Leeds United prediction and preview. With both sides in red-hot form, who will come out on top and potentially move into a Champions League spot? ",
+      "insight": {
+        "match_slug": "2026-12-23_aston-villa_vs_leeds-united",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Aston Villa",
+        "equipo_visitante": "Leeds United",
+        "probabilidades": {
+          "home": 0.487,
+          "draw": 0.268,
+          "away": 0.256,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "Aston Villa are unbeaten in their last seven Premier League games against Leeds, winning on four occasions since a 3–0 home loss in October 2020.",
+          "racha_visitante": "Leeds, meanwhile, have won four of their last six Boxing Day matches as a Premier League side.",
+          "h2h_resumen": "Aston Villa vs Leeds United Head-to-Head Aston Villa are unbeaten in their last seven Premier League games against Leeds, winning on four occasions since a 3–0 home loss in October 2020."
+        },
+        "resumen": "We look ahead to this Boxing Day Premier League clash with our Aston Villa vs Leeds United prediction and preview. With both sides in red-hot form, who will come out on top and potentially move into a Champions League spot? ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-23T18:40:37.824Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "273993",
+      "titulo": "Man Utd vs Nottingham Forest Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/man-utd-vs-nottingham-forest-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-23T11:15:47.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Man Utd",
+      "equipo_visitante": "Nottingham Forest",
+      "resumen": "We look ahead to Sunday’s Premier League clash with our Manchester United vs Nottingham Forest prediction and preview. Can Mauricio Pochettino’s side climb off the foot of the table? ",
+      "insight": {
+        "match_slug": "2026-12-23_man-utd_vs_nottingham-forest",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Man Utd",
+        "equipo_visitante": "Nottingham Forest",
+        "probabilidades": {
+          "home": 0.427,
+          "draw": 0.267,
+          "away": 0.306,
+          "inferidas": [
+            "draw"
+          ]
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "They have scored in 17 of their 18 Premier League meetings with the Tricky Trees, only failing to find the net in a 1-0 defeat in April 2025. Forest, though, have won three of their last five against United and will hope to continue their c"
+        },
+        "resumen": "We look ahead to Sunday’s Premier League clash with our Manchester United vs Nottingham Forest prediction and preview. Can Mauricio Pochettino’s side climb off the foot of the table? ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-23T18:40:37.824Z",
+      "notas": null
+    },
+    {
       "articulo_id": "273652",
       "titulo": "Chelsea vs Aston Villa Prediction: Premier League Preview",
       "url": "https://theanalyst.com/articles/chelsea-vs-aston-villa-prediction-premier-league-preview-12-2026",
@@ -42,7 +218,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-23T09:35:06.994Z",
+      "capturado_en": "2026-12-23T18:40:37.825Z",
       "notas": null
     },
     {
@@ -81,7 +257,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-23T09:35:06.995Z",
+      "capturado_en": "2026-12-23T18:40:37.825Z",
       "notas": null
     },
     {
@@ -95,7 +271,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 13 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2026-12-23T09:35:06.995Z",
+      "capturado_en": "2026-12-23T18:40:37.825Z",
       "notas": null
     },
     {
@@ -136,7 +312,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-23T09:35:06.996Z",
+      "capturado_en": "2026-12-23T18:40:37.826Z",
       "notas": null
     },
     {
@@ -177,7 +353,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-23T09:35:06.997Z",
+      "capturado_en": "2026-12-23T18:40:37.829Z",
       "notas": null
     },
     {
@@ -218,21 +394,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-23T09:35:06.998Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "83282",
-      "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
-      "url": "https://theanalyst.com/articles/premier-league-match-predictions",
-      "fecha_publicacion": "2026-12-17T16:33:36.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 16 of the 2026-27 season. ",
-      "insight": null,
-      "capturado_en": "2026-12-23T09:35:06.998Z",
+      "capturado_en": "2026-12-23T18:40:37.829Z",
       "notas": null
     },
     {
@@ -273,7 +435,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-23T09:35:06.999Z",
+      "capturado_en": "2026-12-23T18:40:37.829Z",
       "notas": null
     },
     {
@@ -287,7 +449,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 15 games of the 2026 NFL season . ",
       "insight": null,
-      "capturado_en": "2026-12-23T09:35:06.999Z",
+      "capturado_en": "2026-12-23T18:40:37.830Z",
       "notas": null
     },
     {
@@ -301,7 +463,7 @@
       "equipo_visitante": null,
       "resumen": "With the 2027 FIFA Women’s World Cup draw complete, the Opta supercomputer reveals that Spain are its early favourites to be crowned world champions in Brazil next summer. ",
       "insight": null,
-      "capturado_en": "2026-12-23T09:35:07.000Z",
+      "capturado_en": "2026-12-23T18:40:37.830Z",
       "notas": null
     },
     {
@@ -340,7 +502,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-23T09:35:07.004Z",
+      "capturado_en": "2026-12-23T18:40:37.830Z",
       "notas": null
     },
     {
@@ -379,7 +541,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-23T09:35:07.004Z",
+      "capturado_en": "2026-12-23T18:40:37.830Z",
       "notas": null
     },
     {
@@ -393,7 +555,7 @@
       "equipo_visitante": "South Dakota State",
       "resumen": "One of the goals for South Dakota and South Dakota State each season is to beat each other in their rivalry. This time, it’s different: A spot in the FCS championship game is on the line. ",
       "insight": null,
-      "capturado_en": "2026-12-23T09:35:07.005Z",
+      "capturado_en": "2026-12-23T18:40:37.831Z",
       "notas": null
     },
     {
@@ -407,7 +569,7 @@
       "equipo_visitante": null,
       "resumen": "Who will make it through to the semi-finals of the 2026-27 League Cup, and which team does the Opta supercomputer fancy to go all the way? ",
       "insight": null,
-      "capturado_en": "2026-12-23T09:35:07.005Z",
+      "capturado_en": "2026-12-23T18:40:37.831Z",
       "notas": null
     },
     {
@@ -421,7 +583,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our UEFA Women’s Champions League match predictions for Matchday 6 of 2026-27. ",
       "insight": null,
-      "capturado_en": "2026-12-23T09:35:07.005Z",
+      "capturado_en": "2026-12-23T18:40:37.831Z",
       "notas": null
     },
     {
@@ -435,88 +597,7 @@
       "equipo_visitante": null,
       "resumen": "The UEFA Women’s Champions League returns for the final matchday of the league phase on Wednesday. What are the key stories you should be keeping an eye on? ",
       "insight": null,
-      "capturado_en": "2026-12-23T09:35:07.005Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "273098",
-      "titulo": "From Unthinkable to Sinkable: Man Utd’s Threat of Relegation Reaching Tipping Point",
-      "url": "https://theanalyst.com/articles/manchester-united-relegation-chances-premier-league",
-      "fecha_publicacion": "2026-12-14T12:01:52.000Z",
-      "tipo": "otro",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "Manchester United could be bottom of the Premier League on Christmas Day. The Red Devils surely can’t be relegated from the top flight, can they? ",
-      "insight": null,
-      "capturado_en": "2026-12-23T09:35:07.006Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272221",
-      "titulo": "Is It a ’Dawgs World? Round-By-Round Chances for Each Team in the CFP",
-      "url": "https://theanalyst.com/articles/cfp-round-by-round-chances-for-each-team-in-college-football-playoff",
-      "fecha_publicacion": "2026-12-14T10:15:51.000Z",
-      "tipo": "otro",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "Using the Opta projection model, we break down the chances of each team advancing by round in the College Football Playoff. ",
-      "insight": null,
-      "capturado_en": "2026-12-23T09:35:07.006Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "264049",
-      "titulo": "Who Will Be Relegated From the Premier League in 2026-27?",
-      "url": "https://theanalyst.com/articles/who-will-be-relegated-from-the-premier-league-in-2026-27-opta-supercomputer",
-      "fecha_publicacion": "2026-12-14T09:03:03.000Z",
-      "tipo": "otro",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "Which teams will be relegated from the Premier League this season? Stay up to date with our live Opta supercomputer predictions for the 2026-27 Premier League relegation battle. ",
-      "insight": null,
-      "capturado_en": "2026-12-23T09:35:07.006Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272463",
-      "titulo": "New England Revolution vs Charlotte FC: MLS Cup Playoffs Preview",
-      "url": "https://theanalyst.com/articles/new-england-revolution-vs-charlotte-fc-prediction-mls-cup-playoffs-preview-12-2026",
-      "fecha_publicacion": "2026-12-12T17:35:17.000Z",
-      "tipo": "stats",
-      "liga": "MLS Cup Playoffs",
-      "equipo_local": "New England Revolution",
-      "equipo_visitante": "Charlotte FC: MLS Cup Playoffs",
-      "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at Gillette Stadium with our New England Revolution vs Charlotte FC prediction and preview. Which team will prevail in their quest for MLS Cup glory? ",
-      "insight": {
-        "match_slug": "2026-12-12_new-england-revolution_vs_charlotte-fc-mls-cup-playoffs",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "MLS Cup Playoffs",
-        "equipo_local": "New England Revolution",
-        "equipo_visitante": "Charlotte FC: MLS Cup Playoffs",
-        "probabilidades": {
-          "home": null,
-          "draw": 0.246,
-          "away": null,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "New England Revolution vs Charlotte FC Head-to-Head New England and Charlotte each won at home against the other by a 1-0 scoreline during the 2026 regular season, making this one extremely difficult to call."
-        },
-        "resumen": "We look ahead to Saturday’s MLS Cup playoff clash at Gillette Stadium with our New England Revolution vs Charlotte FC prediction and preview. Which team will prevail in their quest for MLS Cup glory? ",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-23T09:35:07.007Z",
+      "capturado_en": "2026-12-23T18:40:37.831Z",
       "notas": null
     }
   ],

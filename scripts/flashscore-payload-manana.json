@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-24",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-23T05:35:05-04:00",
-  "total_partidos": 65,
+  "capturado_en": "2026-12-23T14:40:33-04:00",
+  "total_partidos": 69,
   "partidos": [
     {
       "match_slug": "2026-12-24_dinamo_vs_tirana",
@@ -24,7 +24,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 5,
+        "posicion_local": 6,
         "posicion_visitante": 3,
         "tabla_local": {
           "jugados": 17,
@@ -344,8 +344,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 7,
-        "posicion_visitante": 4,
+        "posicion_local": 8,
+        "posicion_visitante": 5,
         "tabla_local": {
           "jugados": 14,
           "ganados": 6,
@@ -536,8 +536,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 2,
-        "posicion_visitante": 13,
+        "posicion_local": 3,
+        "posicion_visitante": 14,
         "tabla_local": {
           "jugados": 14,
           "ganados": 8,
@@ -600,7 +600,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 9,
+        "posicion_local": 10,
         "posicion_visitante": 2,
         "tabla_local": {
           "jugados": 10,
@@ -1176,8 +1176,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 8,
-        "posicion_visitante": 11,
+        "posicion_local": 9,
+        "posicion_visitante": 10,
         "tabla_local": {
           "jugados": 10,
           "ganados": 3,
@@ -1802,6 +1802,262 @@
       "url": "http://m.flashscore.com.ve/partido/K8M9zub6/?d=1"
     },
     {
+      "match_slug": "2026-12-24_fajr-sepasi_vs_shams-azar-qazvin",
+      "deporte": "Fútbol",
+      "liga": "IRÁN: Persian Gulf Pro League",
+      "fecha_local": "2026-12-24",
+      "hora_local": "07:30",
+      "estado": "Programado",
+      "equipo_local": "Fajr Sepasi",
+      "equipo_visitante": "Shams Azar Qazvin",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 8,
+        "posicion_visitante": 16,
+        "tabla_local": {
+          "jugados": 16,
+          "ganados": 4,
+          "empates": 10,
+          "perdidos": 2,
+          "goles_favor": 16,
+          "goles_contra": 17,
+          "puntos": 22
+        },
+        "tabla_visitante": {
+          "jugados": 16,
+          "ganados": 2,
+          "empates": 5,
+          "perdidos": 9,
+          "goles_favor": 10,
+          "goles_contra": 21,
+          "puntos": 11
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "E",
+          "E",
+          "E",
+          "E"
+        ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "D",
+          "V",
+          "D",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 4,
+          "contra": 4,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 3,
+          "contra": 8,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Fajr Sepasi 1-0 Shams Azar Qazvin; Shams Azar Qazvin 0-1 Fajr Sepasi; Shams Azar Qazvin 3-1 Fajr Sepasi"
+      },
+      "mid": "xKTPUkgc",
+      "url": "http://m.flashscore.com.ve/partido/xKTPUkgc/?d=1"
+    },
+    {
+      "match_slug": "2026-12-24_zob-ahan_vs_kheybar-khorramabad",
+      "deporte": "Fútbol",
+      "liga": "IRÁN: Persian Gulf Pro League",
+      "fecha_local": "2026-12-24",
+      "hora_local": "07:30",
+      "estado": "Programado",
+      "equipo_local": "Zob Ahan",
+      "equipo_visitante": "Kheybar Khorramabad",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 11,
+        "posicion_visitante": 9,
+        "tabla_local": {
+          "jugados": 16,
+          "ganados": 3,
+          "empates": 8,
+          "perdidos": 5,
+          "goles_favor": 13,
+          "goles_contra": 13,
+          "puntos": 17
+        },
+        "tabla_visitante": {
+          "jugados": 15,
+          "ganados": 5,
+          "empates": 6,
+          "perdidos": 4,
+          "goles_favor": 18,
+          "goles_contra": 17,
+          "puntos": 21
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "D",
+          "V",
+          "V",
+          "E"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "E",
+          "V",
+          "D",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 7,
+          "contra": 3,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 6,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Zob Ahan 1-1 Kheybar Khorramabad; Zob Ahan 2-2 Kheybar Khorramabad; Kheybar Khorramabad 1-1 Zob Ahan"
+      },
+      "mid": "CE3ASaCT",
+      "url": "http://m.flashscore.com.ve/partido/CE3ASaCT/?d=1"
+    },
+    {
+      "match_slug": "2026-12-24_peykan_vs_sepahan",
+      "deporte": "Fútbol",
+      "liga": "IRÁN: Persian Gulf Pro League",
+      "fecha_local": "2026-12-24",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Peykan",
+      "equipo_visitante": "Sepahan",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 12,
+        "posicion_visitante": 4,
+        "tabla_local": {
+          "jugados": 16,
+          "ganados": 3,
+          "empates": 8,
+          "perdidos": 5,
+          "goles_favor": 14,
+          "goles_contra": 18,
+          "puntos": 17
+        },
+        "tabla_visitante": {
+          "jugados": 16,
+          "ganados": 9,
+          "empates": 3,
+          "perdidos": 4,
+          "goles_favor": 31,
+          "goles_contra": 14,
+          "puntos": 30
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "E",
+          "E",
+          "D",
+          "E"
+        ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "D",
+          "V",
+          "E",
+          "V"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 4,
+          "contra": 7,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 12,
+          "contra": 7,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Peykan 0-0 Sepahan; Sepahan 2-1 Peykan; Sepahan 2-3 Peykan"
+      },
+      "mid": "8pktNwzi",
+      "url": "http://m.flashscore.com.ve/partido/8pktNwzi/?d=1"
+    },
+    {
+      "match_slug": "2026-12-24_shenavarsazi-qeshm_vs_ario-eslamshahr",
+      "deporte": "Fútbol",
+      "liga": "IRÁN: Azadegan League",
+      "fecha_local": "2026-12-24",
+      "hora_local": "08:45",
+      "estado": "Programado",
+      "equipo_local": "Shenavarsazi Qeshm",
+      "equipo_visitante": "Ario Eslamshahr",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 4,
+        "posicion_visitante": 11,
+        "tabla_local": {
+          "jugados": 14,
+          "ganados": 6,
+          "empates": 5,
+          "perdidos": 3,
+          "goles_favor": 13,
+          "goles_contra": 11,
+          "puntos": 23
+        },
+        "tabla_visitante": {
+          "jugados": 14,
+          "ganados": 5,
+          "empates": 2,
+          "perdidos": 7,
+          "goles_favor": 11,
+          "goles_contra": 13,
+          "puntos": 17
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "V",
+          "D",
+          "E",
+          "D"
+        ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "V",
+          "D",
+          "D",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 5,
+          "contra": 7,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 2,
+          "contra": 4,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 2 H2H: Ario Eslamshahr 1-1 Shenavarsazi Qeshm; Shenavarsazi Qeshm 1-0 Ario Eslamshahr"
+      },
+      "mid": "YwcvQmxI",
+      "url": "http://m.flashscore.com.ve/partido/YwcvQmxI/?d=1"
+    },
+    {
       "match_slug": "2026-12-24_ramat-hasharon_vs_hapoel-hadera",
       "deporte": "Fútbol",
       "liga": "ISRAEL: Liga Alef Sur",
@@ -2234,6 +2490,34 @@
       "url": "http://m.flashscore.com.ve/partido/YwBYpUz8/?d=1"
     },
     {
+      "match_slug": "2026-12-24_molynes_vs_chapelton",
+      "deporte": "Fútbol",
+      "liga": "JAMAICA: Premier League",
+      "fecha_local": "2026-12-24",
+      "hora_local": "16:00",
+      "estado": "Programado",
+      "equipo_local": "Molynes",
+      "equipo_visitante": "Chapelton",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "ImOal3s0",
+      "url": "http://m.flashscore.com.ve/partido/ImOal3s0/?d=1"
+    },
+    {
       "match_slug": "2026-12-24_racing_vs_mount-pleasant",
       "deporte": "Fútbol",
       "liga": "JAMAICA: Premier League",
@@ -2248,51 +2532,15 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 7,
-        "posicion_visitante": 4,
-        "tabla_local": {
-          "jugados": 13,
-          "ganados": 5,
-          "empates": 4,
-          "perdidos": 4,
-          "goles_favor": 21,
-          "goles_contra": 17,
-          "puntos": 19
-        },
-        "tabla_visitante": {
-          "jugados": 12,
-          "ganados": 7,
-          "empates": 2,
-          "perdidos": 3,
-          "goles_favor": 23,
-          "goles_contra": 13,
-          "puntos": 23
-        },
-        "racha_local_ultimos_5": [
-          "D",
-          "E",
-          "E",
-          "D",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "V",
-          "V",
-          "D",
-          "V"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 2,
-          "contra": 6,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 16,
-          "contra": 4,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Mount Pleasant 0-1 Racing United; Mount Pleasant 0-0 Racing United; Mount Pleasant 1-1 Racing United"
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
       },
       "mid": "0p3K8XSE",
       "url": "http://m.flashscore.com.ve/partido/0p3K8XSE/?d=1"
@@ -2312,118 +2560,18 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 1,
-        "posicion_visitante": 2,
-        "tabla_local": {
-          "jugados": 13,
-          "ganados": 9,
-          "empates": 2,
-          "perdidos": 2,
-          "goles_favor": 24,
-          "goles_contra": 5,
-          "puntos": 29
-        },
-        "tabla_visitante": {
-          "jugados": 13,
-          "ganados": 7,
-          "empates": 4,
-          "perdidos": 2,
-          "goles_favor": 33,
-          "goles_contra": 12,
-          "puntos": 25
-        },
-        "racha_local_ultimos_5": [
-          "D",
-          "V",
-          "V",
-          "V",
-          "V"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "V",
-          "V",
-          "V",
-          "E"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 8,
-          "contra": 2,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 21,
-          "contra": 5,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 1 H2H: Montego Bay 0-0 Tru-Juice"
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
       },
       "mid": "WWPijPCm",
       "url": "http://m.flashscore.com.ve/partido/WWPijPCm/?d=1"
-    },
-    {
-      "match_slug": "2026-12-24_molynes_vs_chapelton",
-      "deporte": "Fútbol",
-      "liga": "JAMAICA: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "16:30",
-      "estado": "Programado",
-      "equipo_local": "Molynes",
-      "equipo_visitante": "Chapelton",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 11,
-        "posicion_visitante": 12,
-        "tabla_local": {
-          "jugados": 13,
-          "ganados": 4,
-          "empates": 2,
-          "perdidos": 7,
-          "goles_favor": 20,
-          "goles_contra": 26,
-          "puntos": 14
-        },
-        "tabla_visitante": {
-          "jugados": 13,
-          "ganados": 3,
-          "empates": 4,
-          "perdidos": 6,
-          "goles_favor": 7,
-          "goles_contra": 21,
-          "puntos": 13
-        },
-        "racha_local_ultimos_5": [
-          "V",
-          "V",
-          "E",
-          "D",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "D",
-          "D",
-          "D",
-          "E"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 13,
-          "contra": 8,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 3,
-          "contra": 10,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Chapelton 2-1 Molynes; Chapelton 2-2 Molynes; Chapelton 1-0 Molynes"
-      },
-      "mid": "ImOal3s0",
-      "url": "http://m.flashscore.com.ve/partido/ImOal3s0/?d=1"
     },
     {
       "match_slug": "2026-12-24_al-jazeera-amman_vs_al-arabi-irbid",
@@ -2440,51 +2588,15 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 5,
-        "posicion_visitante": 6,
-        "tabla_local": {
-          "jugados": 11,
-          "ganados": 4,
-          "empates": 4,
-          "perdidos": 3,
-          "goles_favor": 19,
-          "goles_contra": 10,
-          "puntos": 16
-        },
-        "tabla_visitante": {
-          "jugados": 11,
-          "ganados": 4,
-          "empates": 2,
-          "perdidos": 5,
-          "goles_favor": 11,
-          "goles_contra": 15,
-          "puntos": 14
-        },
-        "racha_local_ultimos_5": [
-          "V",
-          "D",
-          "V",
-          "D",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "V",
-          "V",
-          "D",
-          "E"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 5,
-          "contra": 5,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 7,
-          "contra": 6,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Al Arabi Irbid 0-0 Al Jazeera Amman; Al Arabi Irbid 0-1 Al Jazeera Amman; Al Jazeera Amman 1-0 Al Arabi Irbid"
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
       },
       "mid": "Es4Dep6j",
       "url": "http://m.flashscore.com.ve/partido/Es4Dep6j/?d=1"
@@ -3138,8 +3250,8 @@
       "deporte": "Fútbol",
       "liga": "ZAMBIA: Super League",
       "fecha_local": "2026-12-24",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Green Buffaloes",
       "equipo_visitante": "Kabwe",
       "cuotas_1x2": {
