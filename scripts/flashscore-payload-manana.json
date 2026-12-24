@@ -6,7 +6,7 @@
   "fecha_local": "2026-12-25",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-24T05:51:27-04:00",
+  "capturado_en": "2026-12-24T14:19:09-04:00",
   "total_partidos": 90,
   "partidos": [
     {
@@ -72,70 +72,6 @@
       },
       "mid": "OzxkNnJb",
       "url": "http://m.flashscore.com.ve/partido/OzxkNnJb/?d=1"
-    },
-    {
-      "match_slug": "2026-12-25_mudhar_vs_afief",
-      "deporte": "Fútbol",
-      "liga": "ARABIA SAUDÍ: Division 2",
-      "fecha_local": "2026-12-25",
-      "hora_local": "07:55",
-      "estado": "Programado",
-      "equipo_local": "Mudhar Club",
-      "equipo_visitante": "Afief",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 10,
-        "posicion_visitante": 16,
-        "tabla_local": {
-          "jugados": 10,
-          "ganados": 3,
-          "empates": 5,
-          "perdidos": 2,
-          "goles_favor": 17,
-          "goles_contra": 14,
-          "puntos": 14
-        },
-        "tabla_visitante": {
-          "jugados": 13,
-          "ganados": 2,
-          "empates": 3,
-          "perdidos": 8,
-          "goles_favor": 10,
-          "goles_contra": 20,
-          "puntos": 9
-        },
-        "racha_local_ultimos_5": [
-          "E",
-          "V",
-          "V",
-          "E",
-          "V"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "V",
-          "E",
-          "D",
-          "D"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 12,
-          "contra": 6,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 5,
-          "contra": 8,
-          "partidos": 5
-        },
-        "h2h_resumen": null
-      },
-      "mid": "jNwsP8ln",
-      "url": "http://m.flashscore.com.ve/partido/jNwsP8ln/?d=1"
     },
     {
       "match_slug": "2026-12-25_al-nairea_vs_arar",
@@ -392,6 +328,70 @@
       },
       "mid": "noyMynYi",
       "url": "http://m.flashscore.com.ve/partido/noyMynYi/?d=1"
+    },
+    {
+      "match_slug": "2026-12-25_mudhar_vs_afief",
+      "deporte": "Fútbol",
+      "liga": "ARABIA SAUDÍ: Division 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "11:40",
+      "estado": "Programado",
+      "equipo_local": "Mudhar Club",
+      "equipo_visitante": "Afief",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 10,
+        "posicion_visitante": 16,
+        "tabla_local": {
+          "jugados": 10,
+          "ganados": 3,
+          "empates": 5,
+          "perdidos": 2,
+          "goles_favor": 17,
+          "goles_contra": 14,
+          "puntos": 14
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 2,
+          "empates": 3,
+          "perdidos": 8,
+          "goles_favor": 10,
+          "goles_contra": 20,
+          "puntos": 9
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "V",
+          "V",
+          "E",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "V",
+          "E",
+          "D",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 12,
+          "contra": 6,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 8,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "jNwsP8ln",
+      "url": "http://m.flashscore.com.ve/partido/jNwsP8ln/?d=1"
     },
     {
       "match_slug": "2026-12-25_baish_vs_al-safa",
@@ -1497,7 +1497,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 9,
-        "posicion_visitante": 1,
+        "posicion_visitante": 2,
         "tabla_local": {
           "jugados": 11,
           "ganados": 1,
@@ -1880,8 +1880,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 10,
-        "posicion_visitante": 4,
+        "posicion_local": 12,
+        "posicion_visitante": 5,
         "tabla_local": {
           "jugados": 17,
           "ganados": 6,
@@ -1945,7 +1945,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 20,
-        "posicion_visitante": 7,
+        "posicion_visitante": 8,
         "tabla_local": {
           "jugados": 17,
           "ganados": 1,
@@ -2200,8 +2200,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 3,
-        "posicion_visitante": 7,
+        "posicion_local": 4,
+        "posicion_visitante": 8,
         "tabla_local": {
           "jugados": 10,
           "ganados": 7,
@@ -2456,7 +2456,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 13,
+        "posicion_local": 14,
         "posicion_visitante": 12,
         "tabla_local": {
           "jugados": 11,
@@ -2906,34 +2906,6 @@
       "url": "http://m.flashscore.com.ve/partido/SWGBLoGq/?d=1"
     },
     {
-      "match_slug": "2026-12-25_h-migdal-haemek_vs_ms-tira",
-      "deporte": "Fútbol",
-      "liga": "ISRAEL: Liga Alef Norte",
-      "fecha_local": "2026-12-25",
-      "hora_local": "05:30",
-      "estado": "Programado",
-      "equipo_local": "H. Migdal HaEmek",
-      "equipo_visitante": "MS Tira",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "lE3TDqYG",
-      "url": "http://m.flashscore.com.ve/partido/lE3TDqYG/?d=1"
-    },
-    {
       "match_slug": "2026-12-25_m-kiryat-ata-bialik_vs_nahariya",
       "deporte": "Fútbol",
       "liga": "ISRAEL: Liga Alef Norte",
@@ -2962,6 +2934,62 @@
       "url": "http://m.flashscore.com.ve/partido/MR1yCN2T/?d=1"
     },
     {
+      "match_slug": "2026-12-25_h-migdal-haemek_vs_ms-tira",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: Liga Alef Norte",
+      "fecha_local": "2026-12-25",
+      "hora_local": "06:30",
+      "estado": "Programado",
+      "equipo_local": "H. Migdal HaEmek",
+      "equipo_visitante": "MS Tira",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "lE3TDqYG",
+      "url": "http://m.flashscore.com.ve/partido/lE3TDqYG/?d=1"
+    },
+    {
+      "match_slug": "2026-12-25_hapoel-ihud-bnei-jatt_vs_ironi-baka",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: Liga Alef Norte",
+      "fecha_local": "2026-12-25",
+      "hora_local": "07:00",
+      "estado": "Programado",
+      "equipo_local": "Hapoel Ihud Bnei Jatt",
+      "equipo_visitante": "Ironi Baka",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "hUr1SrmA",
+      "url": "http://m.flashscore.com.ve/partido/hUr1SrmA/?d=1"
+    },
+    {
       "match_slug": "2026-12-25_maccabi-nujeidat-ahmad_vs_hapoel-karmiel",
       "deporte": "Fútbol",
       "liga": "ISRAEL: Liga Alef Norte",
@@ -2988,34 +3016,6 @@
       },
       "mid": "hAh761Qj",
       "url": "http://m.flashscore.com.ve/partido/hAh761Qj/?d=1"
-    },
-    {
-      "match_slug": "2026-12-25_hapoel-ihud-bnei-jatt_vs_ironi-baka",
-      "deporte": "Fútbol",
-      "liga": "ISRAEL: Liga Alef Norte",
-      "fecha_local": "2026-12-25",
-      "hora_local": "07:30",
-      "estado": "Programado",
-      "equipo_local": "Hapoel Ihud Bnei Jatt",
-      "equipo_visitante": "Ironi Baka",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "hUr1SrmA",
-      "url": "http://m.flashscore.com.ve/partido/hUr1SrmA/?d=1"
     },
     {
       "match_slug": "2026-12-25_hapoel-bnei-musmus_vs_tzeirey-tamra",
@@ -3498,7 +3498,7 @@
       "deporte": "Fútbol",
       "liga": "MARRUECOS: Botola Pro",
       "fecha_local": "2026-12-25",
-      "hora_local": "16:00",
+      "hora_local": "12:00",
       "estado": "Programado",
       "equipo_local": "Kawkab Marrakech",
       "equipo_visitante": "FUS Rabat",
