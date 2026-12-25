@@ -6,7 +6,7 @@
   "fecha_local": "2026-12-24",
   "dia": "hoy",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-24T14:19:09-04:00",
+  "capturado_en": "2026-12-24T21:05:41-04:00",
   "total_partidos": 70,
   "partidos": [
     {
@@ -14,8 +14,8 @@
       "deporte": "Fútbol",
       "liga": "ALBANIA: Superliga",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:30",
+      "estado": "Programado",
       "equipo_local": "Dinamo City",
       "equipo_visitante": "Tirana",
       "cuotas_1x2": {
@@ -24,51 +24,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 6,
-        "posicion_visitante": 3,
+        "posicion_local": 3,
+        "posicion_visitante": 4,
         "tabla_local": {
-          "jugados": 17,
-          "ganados": 6,
+          "jugados": 18,
+          "ganados": 7,
           "empates": 4,
           "perdidos": 7,
-          "goles_favor": 21,
+          "goles_favor": 22,
           "goles_contra": 22,
-          "puntos": 22
+          "puntos": 25
         },
         "tabla_visitante": {
-          "jugados": 17,
+          "jugados": 18,
           "ganados": 6,
           "empates": 6,
-          "perdidos": 5,
+          "perdidos": 6,
           "goles_favor": 21,
-          "goles_contra": 21,
+          "goles_contra": 22,
           "puntos": 24
         },
         "racha_local_ultimos_5": [
+          "V",
           "E",
           "D",
           "V",
-          "E",
-          "D"
+          "E"
         ],
         "racha_visitante_ultimos_5": [
+          "D",
           "E",
           "E",
           "D",
-          "V",
           "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 6,
-          "contra": 7,
+          "contra": 3,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 6,
-          "contra": 6,
+          "favor": 3,
+          "contra": 5,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Tirana 1-1 Dinamo City; Dinamo City 1-1 Tirana; Dinamo City 2-0 Tirana"
+        "h2h_resumen": "Últimos 3 H2H: Dinamo City 1-0 Tirana; Tirana 1-1 Dinamo City; Dinamo City 1-1 Tirana"
       },
       "mid": "GKFtNwQc",
       "url": "http://m.flashscore.com.ve/partido/GKFtNwQc/?d=0"
@@ -78,8 +78,8 @@
       "deporte": "Fútbol",
       "liga": "ALBANIA: Superliga",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:30",
+      "estado": "Programado",
       "equipo_local": "Teuta",
       "equipo_visitante": "Egnatia",
       "cuotas_1x2": {
@@ -88,51 +88,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 2,
-        "posicion_visitante": 1,
+        "posicion_local": 1,
+        "posicion_visitante": 2,
         "tabla_local": {
-          "jugados": 17,
-          "ganados": 11,
+          "jugados": 18,
+          "ganados": 12,
           "empates": 3,
           "perdidos": 3,
-          "goles_favor": 24,
+          "goles_favor": 27,
           "goles_contra": 9,
-          "puntos": 36
+          "puntos": 39
         },
         "tabla_visitante": {
-          "jugados": 17,
+          "jugados": 18,
           "ganados": 11,
           "empates": 3,
-          "perdidos": 3,
+          "perdidos": 4,
           "goles_favor": 33,
-          "goles_contra": 15,
+          "goles_contra": 18,
           "puntos": 36
         },
         "racha_local_ultimos_5": [
-          "E",
           "V",
+          "E",
           "V",
           "V",
           "V"
         ],
         "racha_visitante_ultimos_5": [
+          "D",
           "E",
           "D",
           "E",
-          "V",
-          "E"
+          "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 9,
-          "contra": 4,
+          "contra": 2,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 8,
-          "contra": 8,
+          "contra": 11,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Egnatia 1-0 Teuta; Teuta 3-2 Egnatia; Egnatia 4-2 Teuta"
+        "h2h_resumen": "Últimos 3 H2H: Teuta 3-0 Egnatia; Egnatia 1-0 Teuta; Teuta 3-2 Egnatia"
       },
       "mid": "OCDeazYj",
       "url": "http://m.flashscore.com.ve/partido/OCDeazYj/?d=0"
@@ -718,8 +718,8 @@
       "deporte": "Fútbol",
       "liga": "EGIPTO: Premier League",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Ceramica Cleopatra",
       "equipo_visitante": "Al Ahly",
       "cuotas_1x2": {
@@ -731,48 +731,48 @@
         "posicion_local": 5,
         "posicion_visitante": 2,
         "tabla_local": {
-          "jugados": 11,
+          "jugados": 12,
           "ganados": 6,
-          "empates": 2,
+          "empates": 3,
           "perdidos": 3,
-          "goles_favor": 16,
-          "goles_contra": 10,
-          "puntos": 20
+          "goles_favor": 18,
+          "goles_contra": 12,
+          "puntos": 21
         },
         "tabla_visitante": {
-          "jugados": 11,
+          "jugados": 12,
           "ganados": 8,
-          "empates": 2,
+          "empates": 3,
           "perdidos": 1,
-          "goles_favor": 21,
-          "goles_contra": 10,
-          "puntos": 26
+          "goles_favor": 23,
+          "goles_contra": 12,
+          "puntos": 27
         },
         "racha_local_ultimos_5": [
           "E",
           "E",
+          "E",
           "V",
-          "D",
-          "V"
+          "D"
         ],
         "racha_visitante_ultimos_5": [
-          "V",
+          "E",
           "V",
           "V",
           "V",
           "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 7,
+          "favor": 6,
           "contra": 4,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 15,
-          "contra": 3,
+          "favor": 13,
+          "contra": 5,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Ceramica Cleopatra 1-1 Al Ahly; Ceramica Cleopatra 0-1 Al Ahly; Al Ahly 2-1 Ceramica Cleopatra"
+        "h2h_resumen": "Últimos 3 H2H: Ceramica Cleopatra 2-2 Al Ahly; Ceramica Cleopatra 1-1 Al Ahly; Ceramica Cleopatra 0-1 Al Ahly"
       },
       "mid": "hISCkUQN",
       "url": "http://m.flashscore.com.ve/partido/hISCkUQN/?d=0"
@@ -782,8 +782,8 @@
       "deporte": "Fútbol",
       "liga": "EGIPTO: Premier League",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Petrojet",
       "equipo_visitante": "Modern Sport",
       "cuotas_1x2": {
@@ -795,48 +795,48 @@
         "posicion_local": 18,
         "posicion_visitante": 6,
         "tabla_local": {
-          "jugados": 11,
+          "jugados": 12,
           "ganados": 2,
           "empates": 3,
-          "perdidos": 6,
+          "perdidos": 7,
           "goles_favor": 13,
-          "goles_contra": 22,
+          "goles_contra": 23,
           "puntos": 9
         },
         "tabla_visitante": {
-          "jugados": 11,
-          "ganados": 5,
+          "jugados": 12,
+          "ganados": 6,
           "empates": 3,
           "perdidos": 3,
-          "goles_favor": 15,
+          "goles_favor": 16,
           "goles_contra": 11,
-          "puntos": 18
+          "puntos": 21
         },
         "racha_local_ultimos_5": [
           "D",
           "D",
           "D",
           "D",
-          "V"
+          "D"
         ],
         "racha_visitante_ultimos_5": [
           "V",
+          "V",
           "E",
           "D",
-          "E",
-          "D"
+          "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 4,
-          "contra": 11,
+          "favor": 2,
+          "contra": 12,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 5,
-          "contra": 6,
+          "favor": 6,
+          "contra": 5,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Petrojet 1-1 Modern Sport; Modern Sport 1-1 Petrojet; Petrojet 2-1 Modern Sport"
+        "h2h_resumen": "Últimos 3 H2H: Petrojet 0-1 Modern Sport; Petrojet 1-1 Modern Sport; Modern Sport 1-1 Petrojet"
       },
       "mid": "llErp8lo",
       "url": "http://m.flashscore.com.ve/partido/llErp8lo/?d=0"
@@ -2137,7 +2137,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 1,
-        "posicion_visitante": 3,
+        "posicion_visitante": 4,
         "tabla_local": {
           "jugados": 16,
           "ganados": 8,
@@ -2190,8 +2190,8 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: Liga Alef Sur",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Kfar Saba 1928",
       "equipo_visitante": "SC Dimona",
       "cuotas_1x2": {
@@ -2201,50 +2201,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 16,
-        "posicion_visitante": 4,
+        "posicion_visitante": 2,
         "tabla_local": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 2,
           "empates": 3,
-          "perdidos": 10,
-          "goles_favor": 11,
-          "goles_contra": 22,
+          "perdidos": 11,
+          "goles_favor": 13,
+          "goles_contra": 25,
           "puntos": 9
         },
         "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 8,
+          "jugados": 16,
+          "ganados": 9,
           "empates": 2,
           "perdidos": 5,
-          "goles_favor": 27,
-          "goles_contra": 20,
-          "puntos": 26
+          "goles_favor": 30,
+          "goles_contra": 22,
+          "puntos": 29
         },
         "racha_local_ultimos_5": [
+          "D",
           "E",
           "D",
           "D",
-          "E",
-          "V"
+          "E"
         ],
         "racha_visitante_ultimos_5": [
           "V",
+          "V",
           "E",
           "E",
-          "D",
           "D"
         ],
         "goles_local_ultimos_5": {
           "favor": 3,
-          "contra": 5,
+          "contra": 7,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 6,
+          "favor": 8,
           "contra": 8,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 2 H2H: SC Dimona 0-1 Kfar Saba 1928; Kfar Saba 1928 1-1 SC Dimona"
+        "h2h_resumen": "Últimos 3 H2H: Kfar Saba 1928 2-3 SC Dimona; SC Dimona 0-1 Kfar Saba 1928; Kfar Saba 1928 1-1 SC Dimona"
       },
       "mid": "KhlUcpOc",
       "url": "http://m.flashscore.com.ve/partido/KhlUcpOc/?d=0"
@@ -2254,8 +2254,8 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: State Cup",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:00",
+      "estado": "Programado",
       "equipo_local": "H. Akko",
       "equipo_visitante": "M. Nazareth",
       "cuotas_1x2": {
@@ -2269,22 +2269,22 @@
         "tabla_local": null,
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
+          "V",
           "D",
           "E",
           "E",
-          "D",
-          "E"
+          "D"
         ],
         "racha_visitante_ultimos_5": [
           "D",
           "D",
+          "D",
           "E",
-          "V",
-          "D"
+          "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 7,
-          "contra": 12,
+          "contra": 11,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
@@ -2292,7 +2292,7 @@
           "contra": 5,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: M. Nazareth 1-0 H. Akko; H. Akko 0-2 M. Nazareth; M. Nazareth 2-0 H. Akko"
+        "h2h_resumen": "Últimos 3 H2H: H. Akko 2-1 M. Nazareth; M. Nazareth 1-0 H. Akko; H. Akko 0-2 M. Nazareth"
       },
       "mid": "KOAlAJtQ",
       "url": "http://m.flashscore.com.ve/partido/KOAlAJtQ/?d=0"
@@ -2302,8 +2302,8 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: State Cup",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:00",
+      "estado": "Programado",
       "equipo_local": "Hapoel Azor",
       "equipo_visitante": "Kiryat Gat",
       "cuotas_1x2": {
@@ -2317,22 +2317,22 @@
         "tabla_local": null,
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
+          "D",
           "E",
           "V",
           "V",
-          "D",
-          "V"
+          "D"
         ],
         "racha_visitante_ultimos_5": [
           "V",
+          "V",
           "E",
           "V",
-          "D",
-          "V"
+          "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 10,
-          "contra": 6,
+          "favor": 9,
+          "contra": 7,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
@@ -2340,7 +2340,7 @@
           "contra": 6,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Kiryat Gat 1-1 Hapoel Azor; Hapoel Azor 4-0 Kiryat Gat; Kiryat Gat 0-6 Hapoel Azor"
+        "h2h_resumen": "Últimos 3 H2H: Hapoel Azor 1-2 Kiryat Gat; Kiryat Gat 1-1 Hapoel Azor; Hapoel Azor 4-0 Kiryat Gat"
       },
       "mid": "UH2K9qnp",
       "url": "http://m.flashscore.com.ve/partido/UH2K9qnp/?d=0"
@@ -2350,8 +2350,8 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: State Cup",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:00",
+      "estado": "Programado",
       "equipo_local": "Ironi Nesher",
       "equipo_visitante": "Maccabi Bnei Raina",
       "cuotas_1x2": {
@@ -2366,29 +2366,29 @@
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
           "D",
+          "D",
           "V",
           "E",
-          "D",
-          "V"
+          "D"
         ],
         "racha_visitante_ultimos_5": [
           "V",
+          "V",
           "D",
           "E",
-          "V",
           "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 12,
-          "contra": 10,
+          "favor": 11,
+          "contra": 15,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 7,
-          "contra": 7,
+          "favor": 10,
+          "contra": 8,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 1 H2H: Maccabi Bnei Raina 2-1 Ironi Nesher"
+        "h2h_resumen": "Últimos 2 H2H: Ironi Nesher 2-5 Maccabi Bnei Raina; Maccabi Bnei Raina 2-1 Ironi Nesher"
       },
       "mid": "zF5S7NGd",
       "url": "http://m.flashscore.com.ve/partido/zF5S7NGd/?d=0"
@@ -2398,8 +2398,8 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: State Cup",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:00",
+      "estado": "Programado",
       "equipo_local": "M. Ironi Kiryat Malachi",
       "equipo_visitante": "Ironi Tiberias",
       "cuotas_1x2": {
@@ -2413,30 +2413,30 @@
         "tabla_local": null,
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
+          "E",
           "V",
           "D",
           "V",
-          "E",
           "E"
         ],
         "racha_visitante_ultimos_5": [
+          "E",
           "D",
           "E",
           "D",
-          "V",
-          "E"
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 8,
-          "contra": 7,
+          "favor": 6,
+          "contra": 5,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 5,
-          "contra": 8,
+          "favor": 6,
+          "contra": 9,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: M. Ironi Kiryat Malachi 2-2 Ironi Tiberias"
       },
       "mid": "QLgaHzlg",
       "url": "http://m.flashscore.com.ve/partido/QLgaHzlg/?d=0"
@@ -2446,8 +2446,8 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: State Cup",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:00",
+      "estado": "Programado",
       "equipo_local": "Maccabi Yavne",
       "equipo_visitante": "M. Herzliya",
       "cuotas_1x2": {
@@ -2462,29 +2462,29 @@
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
           "D",
+          "D",
           "V",
           "D",
-          "E",
-          "D"
+          "E"
         ],
         "racha_visitante_ultimos_5": [
           "V",
           "V",
-          "D",
           "V",
-          "D"
+          "D",
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 7,
-          "contra": 10,
+          "favor": 4,
+          "contra": 6,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 7,
-          "contra": 4,
+          "favor": 8,
+          "contra": 3,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Maccabi Yavne 0-1 M. Herzliya; M. Herzliya 3-5 Maccabi Yavne; M. Herzliya 0-0 Maccabi Yavne"
+        "h2h_resumen": "Últimos 3 H2H: Maccabi Yavne 0-1 M. Herzliya; Maccabi Yavne 0-1 M. Herzliya; M. Herzliya 3-5 Maccabi Yavne"
       },
       "mid": "UcdK4c4m",
       "url": "http://m.flashscore.com.ve/partido/UcdK4c4m/?d=0"
@@ -2662,8 +2662,8 @@
       "deporte": "Fútbol",
       "liga": "KUWAIT: Emir Cup",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "12:45",
+      "estado": "Programado",
       "equipo_local": "Al Kuwait",
       "equipo_visitante": "Al Fahaheel",
       "cuotas_1x2": {
@@ -2858,8 +2858,8 @@
       "deporte": "Fútbol",
       "liga": "MARRUECOS: Botola Pro",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Raja Casablanca",
       "equipo_visitante": "Wydad AC",
       "cuotas_1x2": {
@@ -3082,8 +3082,8 @@
       "deporte": "Fútbol",
       "liga": "TANZANIA: Ligi Kuu Bara",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:30",
+      "estado": "Programado",
       "equipo_local": "Dodoma Jiji",
       "equipo_visitante": "Young Africans",
       "cuotas_1x2": {
@@ -3250,8 +3250,8 @@
       "deporte": "Fútbol",
       "liga": "TURQUÍA: Copa -",
       "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:30",
+      "estado": "Programado",
       "equipo_local": "Beşiktaş",
       "equipo_visitante": "Eskisehirspor",
       "cuotas_1x2": {
@@ -3306,8 +3306,8 @@
       "deporte": "Fútbol",
       "liga": "ZAMBIA: Super League",
       "fecha_local": "2026-12-24",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Makeni All Stars",
       "equipo_visitante": "Trident",
       "cuotas_1x2": {
