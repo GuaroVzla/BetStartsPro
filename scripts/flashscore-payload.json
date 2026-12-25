@@ -2,22 +2,22 @@
   "target_app": "BetStats Pro",
   "source": "flashscore_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-12-24",
-  "fecha_local": "2026-12-24",
+  "fecha_extraccion": "2026-12-25",
+  "fecha_local": "2026-12-25",
   "dia": "hoy",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-24T21:05:41-04:00",
-  "total_partidos": 70,
+  "capturado_en": "2026-12-25T05:54:14-04:00",
+  "total_partidos": 90,
   "partidos": [
     {
-      "match_slug": "2026-12-24_dinamo_vs_tirana",
+      "match_slug": "2026-12-25_al-sahel_vs_al-qalah",
       "deporte": "Fútbol",
-      "liga": "ALBANIA: Superliga",
-      "fecha_local": "2026-12-24",
-      "hora_local": "13:30",
+      "liga": "ARABIA SAUDÍ: Division 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "07:55",
       "estado": "Programado",
-      "equipo_local": "Dinamo City",
-      "equipo_visitante": "Tirana",
+      "equipo_local": "Al Sahel",
+      "equipo_visitante": "Al Qalah",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -25,319 +25,63 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 3,
-        "posicion_visitante": 4,
+        "posicion_visitante": 7,
         "tabla_local": {
-          "jugados": 18,
-          "ganados": 7,
-          "empates": 4,
-          "perdidos": 7,
-          "goles_favor": 22,
-          "goles_contra": 22,
-          "puntos": 25
+          "jugados": 13,
+          "ganados": 6,
+          "empates": 3,
+          "perdidos": 4,
+          "goles_favor": 14,
+          "goles_contra": 9,
+          "puntos": 21
         },
         "tabla_visitante": {
-          "jugados": 18,
-          "ganados": 6,
-          "empates": 6,
-          "perdidos": 6,
-          "goles_favor": 21,
-          "goles_contra": 22,
-          "puntos": 24
+          "jugados": 11,
+          "ganados": 4,
+          "empates": 5,
+          "perdidos": 2,
+          "goles_favor": 17,
+          "goles_contra": 11,
+          "puntos": 17
         },
         "racha_local_ultimos_5": [
-          "V",
-          "E",
           "D",
+          "E",
           "V",
+          "D",
           "E"
         ],
         "racha_visitante_ultimos_5": [
           "D",
+          "V",
           "E",
           "E",
-          "D",
-          "V"
+          "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 6,
+          "favor": 2,
           "contra": 3,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 3,
-          "contra": 5,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Dinamo City 1-0 Tirana; Tirana 1-1 Dinamo City; Dinamo City 1-1 Tirana"
-      },
-      "mid": "GKFtNwQc",
-      "url": "http://m.flashscore.com.ve/partido/GKFtNwQc/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_teuta_vs_egnatia",
-      "deporte": "Fútbol",
-      "liga": "ALBANIA: Superliga",
-      "fecha_local": "2026-12-24",
-      "hora_local": "13:30",
-      "estado": "Programado",
-      "equipo_local": "Teuta",
-      "equipo_visitante": "Egnatia",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 1,
-        "posicion_visitante": 2,
-        "tabla_local": {
-          "jugados": 18,
-          "ganados": 12,
-          "empates": 3,
-          "perdidos": 3,
-          "goles_favor": 27,
-          "goles_contra": 9,
-          "puntos": 39
-        },
-        "tabla_visitante": {
-          "jugados": 18,
-          "ganados": 11,
-          "empates": 3,
-          "perdidos": 4,
-          "goles_favor": 33,
-          "goles_contra": 18,
-          "puntos": 36
-        },
-        "racha_local_ultimos_5": [
-          "V",
-          "E",
-          "V",
-          "V",
-          "V"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "E",
-          "D",
-          "E",
-          "V"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 9,
-          "contra": 2,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 11,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Teuta 3-0 Egnatia; Egnatia 1-0 Teuta; Teuta 3-2 Egnatia"
-      },
-      "mid": "OCDeazYj",
-      "url": "http://m.flashscore.com.ve/partido/OCDeazYj/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_al-taraji_vs_al-rayan",
-      "deporte": "Fútbol",
-      "liga": "ARABIA SAUDÍ: Division 2",
-      "fecha_local": "2026-12-24",
-      "hora_local": "07:55",
-      "estado": "Programado",
-      "equipo_local": "Al Taraji",
-      "equipo_visitante": "Al Rayan",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 12,
-        "posicion_visitante": 13,
-        "tabla_local": {
-          "jugados": 14,
-          "ganados": 2,
-          "empates": 7,
-          "perdidos": 5,
-          "goles_favor": 14,
-          "goles_contra": 23,
-          "puntos": 13
-        },
-        "tabla_visitante": {
-          "jugados": 12,
-          "ganados": 2,
-          "empates": 6,
-          "perdidos": 4,
-          "goles_favor": 17,
-          "goles_contra": 20,
-          "puntos": 12
-        },
-        "racha_local_ultimos_5": [
-          "D",
-          "E",
-          "D",
-          "D",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "E",
-          "D",
-          "D",
-          "E"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 2,
-          "contra": 8,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 10,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 1 H2H: Al Taraji 1-3 Al Rayan"
-      },
-      "mid": "0bbX453U",
-      "url": "http://m.flashscore.com.ve/partido/0bbX453U/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_baku_vs_gancabasar",
-      "deporte": "Fútbol",
-      "liga": "AZERBAIYÁN: I Liqa",
-      "fecha_local": "2026-12-24",
-      "hora_local": "06:00",
-      "estado": "Programado",
-      "equipo_local": "Baku Sporting",
-      "equipo_visitante": "Gancabasar",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 10,
-        "posicion_visitante": 3,
-        "tabla_local": {
-          "jugados": 12,
-          "ganados": 1,
-          "empates": 1,
-          "perdidos": 10,
-          "goles_favor": 6,
-          "goles_contra": 25,
-          "puntos": 4
-        },
-        "tabla_visitante": {
-          "jugados": 12,
-          "ganados": 7,
-          "empates": 4,
-          "perdidos": 1,
-          "goles_favor": 22,
-          "goles_contra": 7,
-          "puntos": 25
-        },
-        "racha_local_ultimos_5": [
-          "D",
-          "D",
-          "V",
-          "D",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "E",
-          "V",
-          "D",
-          "E"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 2,
+          "favor": 7,
           "contra": 7,
           "partidos": 5
         },
-        "goles_visitante_ultimos_5": {
-          "favor": 4,
-          "contra": 4,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Baku Sporting 1-2 Gancabasar; Gancabasar 2-0 Baku Sporting; Gancabasar 2-3 Baku Sporting"
+        "h2h_resumen": null
       },
-      "mid": "MDno5oSq",
-      "url": "http://m.flashscore.com.ve/partido/MDno5oSq/?d=0"
+      "mid": "OzxkNnJb",
+      "url": "http://m.flashscore.com.ve/partido/OzxkNnJb/?d=0"
     },
     {
-      "match_slug": "2026-12-24_karvan_vs_sabail",
+      "match_slug": "2026-12-25_al-nairea_vs_arar",
       "deporte": "Fútbol",
-      "liga": "AZERBAIYÁN: I Liqa",
-      "fecha_local": "2026-12-24",
-      "hora_local": "06:00",
+      "liga": "ARABIA SAUDÍ: Division 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:00",
       "estado": "Programado",
-      "equipo_local": "Karvan",
-      "equipo_visitante": "Sabail",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 1,
-        "posicion_visitante": 4,
-        "tabla_local": {
-          "jugados": 12,
-          "ganados": 9,
-          "empates": 1,
-          "perdidos": 2,
-          "goles_favor": 28,
-          "goles_contra": 10,
-          "puntos": 28
-        },
-        "tabla_visitante": {
-          "jugados": 12,
-          "ganados": 6,
-          "empates": 4,
-          "perdidos": 2,
-          "goles_favor": 24,
-          "goles_contra": 15,
-          "puntos": 22
-        },
-        "racha_local_ultimos_5": [
-          "V",
-          "V",
-          "V",
-          "D",
-          "V"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "V",
-          "V",
-          "V",
-          "E"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 12,
-          "contra": 4,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 14,
-          "contra": 8,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 2 H2H: Karvan 4-0 Sabail; Sabail 1-1 Karvan"
-      },
-      "mid": "jVeFA74M",
-      "url": "http://m.flashscore.com.ve/partido/jVeFA74M/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_cffeb_vs_focusport",
-      "deporte": "Fútbol",
-      "liga": "BURKINA FASO: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "11:30",
-      "estado": "Programado",
-      "equipo_local": "CFFEB",
-      "equipo_visitante": "FocuSport",
+      "equipo_local": "Al Nairea",
+      "equipo_visitante": "Arar",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -345,670 +89,94 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 8,
-        "posicion_visitante": 4,
-        "tabla_local": {
-          "jugados": 15,
-          "ganados": 6,
-          "empates": 4,
-          "perdidos": 5,
-          "goles_favor": 20,
-          "goles_contra": 12,
-          "puntos": 22
-        },
-        "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 9,
-          "empates": 2,
-          "perdidos": 4,
-          "goles_favor": 22,
-          "goles_contra": 15,
-          "puntos": 29
-        },
-        "racha_local_ultimos_5": [
-          "D",
-          "V",
-          "E",
-          "E",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "E",
-          "D",
-          "V",
-          "E"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 7,
-          "contra": 7,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 4,
-          "contra": 2,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 1 H2H: CFFEB 0-2 FocuSport"
-      },
-      "mid": "fPB1zKiD",
-      "url": "http://m.flashscore.com.ve/partido/fPB1zKiD/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_sonabel-ouagadougou_vs_as-douanes",
-      "deporte": "Fútbol",
-      "liga": "BURKINA FASO: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "11:30",
-      "estado": "Programado",
-      "equipo_local": "Sonabel Ouagadougou",
-      "equipo_visitante": "AS Douanes",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 9,
-        "posicion_visitante": 6,
-        "tabla_local": {
-          "jugados": 15,
-          "ganados": 6,
-          "empates": 3,
-          "perdidos": 6,
-          "goles_favor": 17,
-          "goles_contra": 12,
-          "puntos": 21
-        },
-        "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 7,
-          "empates": 3,
-          "perdidos": 5,
-          "goles_favor": 17,
-          "goles_contra": 14,
-          "puntos": 24
-        },
-        "racha_local_ultimos_5": [
-          "V",
-          "D",
-          "E",
-          "V",
-          "V"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "D",
-          "V",
-          "V",
-          "E"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 6,
-          "contra": 2,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 4,
-          "contra": 6,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Sonabel Ouagadougou 2-0 AS Douanes; AS Douanes 2-1 Sonabel Ouagadougou; Sonabel Ouagadougou 0-0 AS Douanes"
-      },
-      "mid": "na8gxtN0",
-      "url": "http://m.flashscore.com.ve/partido/na8gxtN0/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_us-comoe_vs_kadiogo",
-      "deporte": "Fútbol",
-      "liga": "BURKINA FASO: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "11:30",
-      "estado": "Programado",
-      "equipo_local": "US Comoe",
-      "equipo_visitante": "Kadiogo",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 16,
-        "posicion_visitante": 15,
-        "tabla_local": {
-          "jugados": 15,
-          "ganados": 2,
-          "empates": 3,
-          "perdidos": 10,
-          "goles_favor": 7,
-          "goles_contra": 24,
-          "puntos": 9
-        },
-        "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 3,
-          "empates": 3,
-          "perdidos": 9,
-          "goles_favor": 11,
-          "goles_contra": 27,
-          "puntos": 12
-        },
-        "racha_local_ultimos_5": [
-          "D",
-          "D",
-          "E",
-          "D",
-          "V"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "E",
-          "D",
-          "D",
-          "V"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 4,
-          "contra": 10,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 4,
-          "contra": 7,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: US Comoe 1-2 Kadiogo; Kadiogo 2-3 US Comoe; US Comoe 0-2 Kadiogo"
-      },
-      "mid": "zqmKzTod",
-      "url": "http://m.flashscore.com.ve/partido/zqmKzTod/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_vitesse_vs_salitas",
-      "deporte": "Fútbol",
-      "liga": "BURKINA FASO: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "11:30",
-      "estado": "Programado",
-      "equipo_local": "Vitesse",
-      "equipo_visitante": "Salitas",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 3,
-        "posicion_visitante": 13,
-        "tabla_local": {
-          "jugados": 15,
-          "ganados": 8,
-          "empates": 5,
-          "perdidos": 2,
-          "goles_favor": 15,
-          "goles_contra": 7,
-          "puntos": 29
-        },
-        "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 3,
-          "empates": 4,
-          "perdidos": 8,
-          "goles_favor": 15,
-          "goles_contra": 24,
-          "puntos": 13
-        },
-        "racha_local_ultimos_5": [
-          "E",
-          "V",
-          "D",
-          "V",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "E",
-          "V",
-          "V",
-          "E",
-          "D"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 3,
-          "contra": 1,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 5,
-          "contra": 2,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Vitesse 0-0 Salitas; Vitesse 3-1 Salitas; Salitas 1-0 Vitesse"
-      },
-      "mid": "8nrEdA8F",
-      "url": "http://m.flashscore.com.ve/partido/8nrEdA8F/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_apejes-academy_vs_cotonsport",
-      "deporte": "Fútbol",
-      "liga": "CAMERÚN: Elite One",
-      "fecha_local": "2026-12-24",
-      "hora_local": "11:00",
-      "estado": "Programado",
-      "equipo_local": "APEJES Academy",
-      "equipo_visitante": "Cotonsport",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 10,
-        "posicion_visitante": 1,
-        "tabla_local": {
-          "jugados": 11,
-          "ganados": 3,
-          "empates": 2,
-          "perdidos": 6,
-          "goles_favor": 14,
-          "goles_contra": 22,
-          "puntos": 11
-        },
-        "tabla_visitante": {
-          "jugados": 10,
-          "ganados": 6,
-          "empates": 3,
-          "perdidos": 1,
-          "goles_favor": 19,
-          "goles_contra": 7,
-          "puntos": 21
-        },
-        "racha_local_ultimos_5": [
-          "D",
-          "V",
-          "V",
-          "D",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "V",
-          "E",
-          "E",
-          "E"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 9,
-          "contra": 11,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 4,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: APEJES Academy 0-1 Cotonsport; Cotonsport 2-0 APEJES Academy; APEJES Academy 0-4 Cotonsport"
-      },
-      "mid": "URJuVot0",
-      "url": "http://m.flashscore.com.ve/partido/URJuVot0/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_al-ittihad_vs_zed",
-      "deporte": "Fútbol",
-      "liga": "EGIPTO: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "11:00",
-      "estado": "Programado",
-      "equipo_local": "Al Ittihad",
-      "equipo_visitante": "ZED",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 4,
-        "posicion_visitante": 7,
+        "posicion_visitante": 5,
         "tabla_local": {
           "jugados": 12,
-          "ganados": 6,
-          "empates": 4,
-          "perdidos": 2,
-          "goles_favor": 16,
-          "goles_contra": 9,
-          "puntos": 22
+          "ganados": 5,
+          "empates": 2,
+          "perdidos": 5,
+          "goles_favor": 19,
+          "goles_contra": 15,
+          "puntos": 17
         },
         "tabla_visitante": {
           "jugados": 12,
           "ganados": 5,
           "empates": 3,
           "perdidos": 4,
-          "goles_favor": 16,
-          "goles_contra": 14,
+          "goles_favor": 18,
+          "goles_contra": 16,
           "puntos": 18
         },
         "racha_local_ultimos_5": [
           "V",
-          "V",
-          "E",
-          "E",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
           "D",
           "V",
           "V",
-          "E",
           "E"
         ],
-        "goles_local_ultimos_5": {
-          "favor": 8,
-          "contra": 4,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 5,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Al Ittihad 2-0 ZED; Al Ittihad 2-1 ZED; Al Ittihad 1-1 ZED"
-      },
-      "mid": "phP4ijdB",
-      "url": "http://m.flashscore.com.ve/partido/phP4ijdB/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_ceramica-cleopatra_vs_al-ahly",
-      "deporte": "Fútbol",
-      "liga": "EGIPTO: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "14:00",
-      "estado": "Programado",
-      "equipo_local": "Ceramica Cleopatra",
-      "equipo_visitante": "Al Ahly",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 5,
-        "posicion_visitante": 2,
-        "tabla_local": {
-          "jugados": 12,
-          "ganados": 6,
-          "empates": 3,
-          "perdidos": 3,
-          "goles_favor": 18,
-          "goles_contra": 12,
-          "puntos": 21
-        },
-        "tabla_visitante": {
-          "jugados": 12,
-          "ganados": 8,
-          "empates": 3,
-          "perdidos": 1,
-          "goles_favor": 23,
-          "goles_contra": 12,
-          "puntos": 27
-        },
-        "racha_local_ultimos_5": [
-          "E",
-          "E",
-          "E",
-          "V",
-          "D"
-        ],
         "racha_visitante_ultimos_5": [
+          "V",
+          "D",
           "E",
-          "V",
-          "V",
-          "V",
+          "D",
           "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 6,
+          "favor": 9,
           "contra": 4,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 13,
-          "contra": 5,
+          "favor": 8,
+          "contra": 6,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Ceramica Cleopatra 2-2 Al Ahly; Ceramica Cleopatra 1-1 Al Ahly; Ceramica Cleopatra 0-1 Al Ahly"
+        "h2h_resumen": "Últimos 2 H2H: Arar 2-3 Al Nairea; Al Nairea 2-3 Arar"
       },
-      "mid": "hISCkUQN",
-      "url": "http://m.flashscore.com.ve/partido/hISCkUQN/?d=0"
+      "mid": "W0ucLQmB",
+      "url": "http://m.flashscore.com.ve/partido/W0ucLQmB/?d=0"
     },
     {
-      "match_slug": "2026-12-24_petrojet_vs_modern-sport",
+      "match_slug": "2026-12-25_al-batin_vs_al-gottah",
       "deporte": "Fútbol",
-      "liga": "EGIPTO: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "14:00",
+      "liga": "ARABIA SAUDÍ: Division 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:10",
       "estado": "Programado",
-      "equipo_local": "Petrojet",
-      "equipo_visitante": "Modern Sport",
+      "equipo_local": "Al Batin",
+      "equipo_visitante": "Al Gottah",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 18,
-        "posicion_visitante": 6,
+        "posicion_local": 15,
+        "posicion_visitante": 11,
         "tabla_local": {
-          "jugados": 12,
-          "ganados": 2,
-          "empates": 3,
-          "perdidos": 7,
-          "goles_favor": 13,
-          "goles_contra": 23,
+          "jugados": 11,
+          "ganados": 1,
+          "empates": 6,
+          "perdidos": 4,
+          "goles_favor": 7,
+          "goles_contra": 15,
           "puntos": 9
         },
         "tabla_visitante": {
           "jugados": 12,
-          "ganados": 6,
-          "empates": 3,
-          "perdidos": 3,
-          "goles_favor": 16,
-          "goles_contra": 11,
-          "puntos": 21
-        },
-        "racha_local_ultimos_5": [
-          "D",
-          "D",
-          "D",
-          "D",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "V",
-          "E",
-          "D",
-          "E"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 2,
-          "contra": 12,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 6,
-          "contra": 5,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Petrojet 0-1 Modern Sport; Petrojet 1-1 Modern Sport; Modern Sport 1-1 Petrojet"
-      },
-      "mid": "llErp8lo",
-      "url": "http://m.flashscore.com.ve/partido/llErp8lo/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_al-nasr_vs_we",
-      "deporte": "Fútbol",
-      "liga": "EGIPTO: Division 2 A",
-      "fecha_local": "2026-12-24",
-      "hora_local": "08:30",
-      "estado": "Programado",
-      "equipo_local": "Al Nasr",
-      "equipo_visitante": "WE SC",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 9,
-        "posicion_visitante": 7,
-        "tabla_local": {
-          "jugados": 17,
-          "ganados": 6,
-          "empates": 7,
-          "perdidos": 4,
-          "goles_favor": 18,
-          "goles_contra": 15,
-          "puntos": 25
-        },
-        "tabla_visitante": {
-          "jugados": 18,
-          "ganados": 8,
-          "empates": 4,
-          "perdidos": 6,
-          "goles_favor": 22,
-          "goles_contra": 19,
-          "puntos": 28
-        },
-        "racha_local_ultimos_5": [
-          "E",
-          "D",
-          "E",
-          "V",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "E",
-          "E",
-          "E",
-          "D",
-          "D"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 2,
-          "contra": 5,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 4,
-          "contra": 7,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Al Nasr 1-1 WE SC; Al Nasr 2-5 WE SC; WE SC 2-0 Al Nasr"
-      },
-      "mid": "S2elDuWi",
-      "url": "http://m.flashscore.com.ve/partido/S2elDuWi/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_el-entag-el-harby_vs_masar",
-      "deporte": "Fútbol",
-      "liga": "EGIPTO: Division 2 A",
-      "fecha_local": "2026-12-24",
-      "hora_local": "08:30",
-      "estado": "Programado",
-      "equipo_local": "El Entag El Harby",
-      "equipo_visitante": "Masar",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 11,
-        "posicion_visitante": 1,
-        "tabla_local": {
-          "jugados": 18,
-          "ganados": 6,
-          "empates": 6,
-          "perdidos": 6,
-          "goles_favor": 25,
-          "goles_contra": 20,
-          "puntos": 24
-        },
-        "tabla_visitante": {
-          "jugados": 18,
-          "ganados": 11,
-          "empates": 3,
-          "perdidos": 4,
-          "goles_favor": 31,
-          "goles_contra": 15,
-          "puntos": 36
-        },
-        "racha_local_ultimos_5": [
-          "V",
-          "V",
-          "V",
-          "D",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "V",
-          "E",
-          "V",
-          "V"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 5,
-          "contra": 2,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 7,
-          "contra": 3,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: El Entag El Harby 1-0 Masar; Masar 0-1 El Entag El Harby; El Entag El Harby 1-4 Masar"
-      },
-      "mid": "n7xata1U",
-      "url": "http://m.flashscore.com.ve/partido/n7xata1U/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_haras-el-hodood_vs_maleyeit-kafr-el-zayiat",
-      "deporte": "Fútbol",
-      "liga": "EGIPTO: Division 2 A",
-      "fecha_local": "2026-12-24",
-      "hora_local": "08:30",
-      "estado": "Programado",
-      "equipo_local": "Haras El Hodood",
-      "equipo_visitante": "Maleyeit Kafr El Zayiat",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 3,
-        "posicion_visitante": 4,
-        "tabla_local": {
-          "jugados": 18,
-          "ganados": 9,
-          "empates": 6,
-          "perdidos": 3,
-          "goles_favor": 18,
-          "goles_contra": 10,
-          "puntos": 33
-        },
-        "tabla_visitante": {
-          "jugados": 18,
-          "ganados": 9,
+          "ganados": 3,
           "empates": 5,
           "perdidos": 4,
           "goles_favor": 17,
-          "goles_contra": 10,
-          "puntos": 32
+          "goles_contra": 20,
+          "puntos": 14
         },
         "racha_local_ultimos_5": [
           "D",
-          "V",
-          "V",
+          "E",
           "D",
+          "V",
           "E"
         ],
         "racha_visitante_ultimos_5": [
@@ -1019,157 +187,29 @@
           "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 2,
-          "contra": 3,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 3,
-          "contra": 3,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 2 H2H: Haras El Hodood 0-1 Maleyeit Kafr El Zayiat; Haras El Hodood 3-0 Maleyeit Kafr El Zayiat"
-      },
-      "mid": "xWH802nn",
-      "url": "http://m.flashscore.com.ve/partido/xWH802nn/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_ismaily_vs_team",
-      "deporte": "Fútbol",
-      "liga": "EGIPTO: Division 2 A",
-      "fecha_local": "2026-12-24",
-      "hora_local": "08:30",
-      "estado": "Programado",
-      "equipo_local": "Ismaily",
-      "equipo_visitante": "Team FC",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 18,
-        "posicion_visitante": 17,
-        "tabla_local": {
-          "jugados": 17,
-          "ganados": 3,
-          "empates": 6,
-          "perdidos": 8,
-          "goles_favor": 15,
-          "goles_contra": 23,
-          "puntos": 15
-        },
-        "tabla_visitante": {
-          "jugados": 18,
-          "ganados": 4,
-          "empates": 4,
-          "perdidos": 10,
-          "goles_favor": 14,
-          "goles_contra": 24,
-          "puntos": 16
-        },
-        "racha_local_ultimos_5": [
-          "E",
-          "D",
-          "D",
-          "D",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "E",
-          "D",
-          "D",
-          "D",
-          "V"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 2,
+          "favor": 5,
           "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 3,
-          "contra": 5,
+          "favor": 7,
+          "contra": 9,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 1 H2H: Ismaily 1-1 Team FC"
+        "h2h_resumen": null
       },
-      "mid": "AqGGbtHb",
-      "url": "http://m.flashscore.com.ve/partido/AqGGbtHb/?d=0"
+      "mid": "O8c4J4IN",
+      "url": "http://m.flashscore.com.ve/partido/O8c4J4IN/?d=0"
     },
     {
-      "match_slug": "2026-12-24_la-viena_vs_baladiyat-el-mahalla",
+      "match_slug": "2026-12-25_hottain_vs_al-qwarah",
       "deporte": "Fútbol",
-      "liga": "EGIPTO: Division 2 A",
-      "fecha_local": "2026-12-24",
-      "hora_local": "08:30",
+      "liga": "ARABIA SAUDÍ: Division 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:35",
       "estado": "Programado",
-      "equipo_local": "La Viena",
-      "equipo_visitante": "Baladiyat El Mahalla",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 13,
-        "posicion_visitante": 10,
-        "tabla_local": {
-          "jugados": 18,
-          "ganados": 4,
-          "empates": 8,
-          "perdidos": 6,
-          "goles_favor": 15,
-          "goles_contra": 18,
-          "puntos": 20
-        },
-        "tabla_visitante": {
-          "jugados": 18,
-          "ganados": 7,
-          "empates": 4,
-          "perdidos": 7,
-          "goles_favor": 15,
-          "goles_contra": 13,
-          "puntos": 25
-        },
-        "racha_local_ultimos_5": [
-          "E",
-          "V",
-          "V",
-          "E",
-          "V"
-        ],
-        "racha_visitante_ultimos_5": [
-          "E",
-          "V",
-          "D",
-          "V",
-          "V"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 6,
-          "contra": 2,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 5,
-          "contra": 1,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: La Viena 0-0 Baladiyat El Mahalla; Baladiyat El Mahalla 0-1 La Viena; La Viena 2-1 Baladiyat El Mahalla"
-      },
-      "mid": "4QHWfbGN",
-      "url": "http://m.flashscore.com.ve/partido/4QHWfbGN/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_tanta_vs_kahrabaa-ismailia",
-      "deporte": "Fútbol",
-      "liga": "EGIPTO: Division 2 A",
-      "fecha_local": "2026-12-24",
-      "hora_local": "08:30",
-      "estado": "Programado",
-      "equipo_local": "Tanta",
-      "equipo_visitante": "Kahrabaa Ismailia",
+      "equipo_local": "Hottain",
+      "equipo_visitante": "Al Qwarah",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -1179,36 +219,228 @@
         "posicion_local": 14,
         "posicion_visitante": 2,
         "tabla_local": {
-          "jugados": 18,
-          "ganados": 4,
-          "empates": 8,
-          "perdidos": 6,
-          "goles_favor": 14,
-          "goles_contra": 19,
-          "puntos": 20
+          "jugados": 9,
+          "ganados": 2,
+          "empates": 3,
+          "perdidos": 4,
+          "goles_favor": 9,
+          "goles_contra": 15,
+          "puntos": 9
         },
         "tabla_visitante": {
-          "jugados": 17,
-          "ganados": 10,
-          "empates": 4,
-          "perdidos": 3,
-          "goles_favor": 29,
-          "goles_contra": 14,
-          "puntos": 34
+          "jugados": 13,
+          "ganados": 6,
+          "empates": 3,
+          "perdidos": 4,
+          "goles_favor": 27,
+          "goles_contra": 22,
+          "puntos": 21
         },
         "racha_local_ultimos_5": [
-          "D",
-          "E",
           "V",
+          "V",
+          "D",
           "E",
           "E"
         ],
         "racha_visitante_ultimos_5": [
+          "D",
+          "V",
+          "E",
+          "V",
+          "V"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 6,
+          "contra": 7,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 12,
+          "contra": 10,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "KvqzErto",
+      "url": "http://m.flashscore.com.ve/partido/KvqzErto/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-ain_vs_wej",
+      "deporte": "Fútbol",
+      "liga": "ARABIA SAUDÍ: Division 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:40",
+      "estado": "Programado",
+      "equipo_local": "Al Ain",
+      "equipo_visitante": "Wej SC",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 1,
+        "posicion_visitante": 4,
+        "tabla_local": {
+          "jugados": 11,
+          "ganados": 7,
+          "empates": 2,
+          "perdidos": 2,
+          "goles_favor": 20,
+          "goles_contra": 8,
+          "puntos": 23
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 5,
+          "empates": 4,
+          "perdidos": 4,
+          "goles_favor": 18,
+          "goles_contra": 15,
+          "puntos": 19
+        },
+        "racha_local_ultimos_5": [
+          "V",
+          "D",
           "V",
           "V",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "D",
+          "V",
+          "D",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 10,
+          "contra": 4,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 7,
+          "contra": 8,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "noyMynYi",
+      "url": "http://m.flashscore.com.ve/partido/noyMynYi/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_mudhar_vs_afief",
+      "deporte": "Fútbol",
+      "liga": "ARABIA SAUDÍ: Division 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "11:40",
+      "estado": "Programado",
+      "equipo_local": "Mudhar Club",
+      "equipo_visitante": "Afief",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 10,
+        "posicion_visitante": 16,
+        "tabla_local": {
+          "jugados": 10,
+          "ganados": 3,
+          "empates": 5,
+          "perdidos": 2,
+          "goles_favor": 17,
+          "goles_contra": 14,
+          "puntos": 14
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 2,
+          "empates": 3,
+          "perdidos": 8,
+          "goles_favor": 10,
+          "goles_contra": 20,
+          "puntos": 9
+        },
+        "racha_local_ultimos_5": [
+          "E",
           "V",
           "V",
-          "E"
+          "E",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "V",
+          "E",
+          "D",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 12,
+          "contra": 6,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 8,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "jNwsP8ln",
+      "url": "http://m.flashscore.com.ve/partido/jNwsP8ln/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_baish_vs_al-safa",
+      "deporte": "Fútbol",
+      "liga": "ARABIA SAUDÍ: Division 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "12:20",
+      "estado": "Programado",
+      "equipo_local": "Baish",
+      "equipo_visitante": "Al Safa",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 9,
+        "posicion_visitante": 6,
+        "tabla_local": {
+          "jugados": 10,
+          "ganados": 5,
+          "empates": 2,
+          "perdidos": 3,
+          "goles_favor": 14,
+          "goles_contra": 12,
+          "puntos": 17
+        },
+        "tabla_visitante": {
+          "jugados": 12,
+          "ganados": 5,
+          "empates": 3,
+          "perdidos": 4,
+          "goles_favor": 17,
+          "goles_contra": 20,
+          "puntos": 18
+        },
+        "racha_local_ultimos_5": [
+          "D",
+          "V",
+          "D",
+          "E",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "V",
+          "E",
+          "D",
+          "D"
         ],
         "goles_local_ultimos_5": {
           "favor": 5,
@@ -1216,24 +448,1176 @@
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
+          "favor": 9,
+          "contra": 10,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "fBvUZP24",
+      "url": "http://m.flashscore.com.ve/partido/fBvUZP24/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_usm-alger_vs_mc-alger",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 1",
+      "fecha_local": "2026-12-25",
+      "hora_local": "13:00",
+      "estado": "Programado",
+      "equipo_local": "USM Alger",
+      "equipo_visitante": "MC Alger",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 3,
+        "posicion_visitante": 5,
+        "tabla_local": {
+          "jugados": 11,
+          "ganados": 6,
+          "empates": 3,
+          "perdidos": 2,
+          "goles_favor": 15,
+          "goles_contra": 9,
+          "puntos": 21
+        },
+        "tabla_visitante": {
+          "jugados": 11,
+          "ganados": 5,
+          "empates": 4,
+          "perdidos": 2,
+          "goles_favor": 11,
+          "goles_contra": 5,
+          "puntos": 19
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "E",
+          "V",
+          "V",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "E",
+          "E",
+          "D",
+          "V"
+        ],
+        "goles_local_ultimos_5": {
           "favor": 10,
+          "contra": 6,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 3,
+          "contra": 2,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: MC Alger 1-0 USM Alger; MC Alger 1-0 USM Alger; USM Alger 0-0 MC Alger"
+      },
+      "mid": "KrmX7yKj",
+      "url": "http://m.flashscore.com.ve/partido/KrmX7yKj/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_annaba_vs_msp-batna",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "Annaba",
+      "equipo_visitante": "MSP Batna",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 2,
+        "posicion_visitante": 1,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 6,
+          "empates": 4,
+          "perdidos": 3,
+          "goles_favor": 16,
+          "goles_contra": 9,
+          "puntos": 22
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 7,
+          "empates": 3,
+          "perdidos": 3,
+          "goles_favor": 16,
+          "goles_contra": 12,
+          "puntos": 24
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "V",
+          "D",
+          "V",
+          "E"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "V",
+          "E",
+          "D",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 5,
+          "contra": 4,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 7,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: MSP Batna 3-1 Annaba; Annaba 4-1 MSP Batna; MSP Batna 1-0 Annaba"
+      },
+      "mid": "bJspfaxo",
+      "url": "http://m.flashscore.com.ve/partido/bJspfaxo/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_batna_vs_cr-beni-thour",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "Batna",
+      "equipo_visitante": "CR Beni Thour",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 13,
+        "posicion_visitante": 16,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 3,
+          "empates": 7,
+          "perdidos": 3,
+          "goles_favor": 12,
+          "goles_contra": 8,
+          "puntos": 16
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 2,
+          "empates": 0,
+          "perdidos": 11,
+          "goles_favor": 13,
+          "goles_contra": 27,
+          "puntos": 6
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "V",
+          "D",
+          "E",
+          "E"
+        ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 6,
           "contra": 3,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Tanta 1-2 Kahrabaa Ismailia; Kahrabaa Ismailia 2-1 Tanta; Tanta 1-1 Kahrabaa Ismailia"
+        "goles_visitante_ultimos_5": {
+          "favor": 6,
+          "contra": 13,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 2 H2H: CR Beni Thour 0-0 Batna; Batna 1-0 CR Beni Thour"
       },
-      "mid": "d0EOdKoB",
-      "url": "http://m.flashscore.com.ve/partido/d0EOdKoB/?d=0"
+      "mid": "IN8YnrVH",
+      "url": "http://m.flashscore.com.ve/partido/IN8YnrVH/?d=0"
     },
     {
-      "match_slug": "2026-12-24_al-nasr_vs_khorfakkan",
+      "match_slug": "2026-12-25_djijel_vs_mo-bejaia",
       "deporte": "Fútbol",
-      "liga": "EMIRATOS ÁRABES UNIDOS: UAE League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "08:50",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
       "estado": "Programado",
-      "equipo_local": "Al Nasr",
-      "equipo_visitante": "Khorfakkan",
+      "equipo_local": "Djijel",
+      "equipo_visitante": "MO Bejaia",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 14,
+        "posicion_visitante": 5,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 2,
+          "empates": 6,
+          "perdidos": 5,
+          "goles_favor": 6,
+          "goles_contra": 11,
+          "puntos": 12
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 6,
+          "empates": 3,
+          "perdidos": 4,
+          "goles_favor": 16,
+          "goles_contra": 15,
+          "puntos": 21
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "E",
+          "E",
+          "D",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "D",
+          "V",
+          "D",
+          "V"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 3,
+          "contra": 3,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 6,
+          "contra": 9,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Djijel 0-0 MO Bejaia; MO Bejaia 2-1 Djijel; MO Bejaia 1-1 Djijel"
+      },
+      "mid": "nckb33Fb",
+      "url": "http://m.flashscore.com.ve/partido/nckb33Fb/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_gc-mascara_vs_taghit",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "GC Mascara",
+      "equipo_visitante": "Taghit",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 3,
+        "posicion_visitante": 16,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 8,
+          "empates": 3,
+          "perdidos": 2,
+          "goles_favor": 25,
+          "goles_contra": 9,
+          "puntos": 27
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 0,
+          "empates": 2,
+          "perdidos": 11,
+          "goles_favor": 5,
+          "goles_contra": 36,
+          "puntos": 2
+        },
+        "racha_local_ultimos_5": [
+          "D",
+          "D",
+          "V",
+          "V",
+          "E"
+        ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 8,
+          "contra": 5,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 3,
+          "contra": 11,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "0vSAUuEc",
+      "url": "http://m.flashscore.com.ve/partido/0vSAUuEc/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_hussein-dey_vs_asm-oran",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "Hussein Dey",
+      "equipo_visitante": "ASM Oran",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 10,
+        "posicion_visitante": 5,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 4,
+          "empates": 2,
+          "perdidos": 7,
+          "goles_favor": 15,
+          "goles_contra": 23,
+          "puntos": 14
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 6,
+          "empates": 4,
+          "perdidos": 3,
+          "goles_favor": 18,
+          "goles_contra": 9,
+          "puntos": 22
+        },
+        "racha_local_ultimos_5": [
+          "D",
+          "E",
+          "E",
+          "D",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "V",
+          "V",
+          "D",
+          "E"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 6,
+          "contra": 9,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 7,
+          "contra": 4,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: ASM Oran 1-0 Hussein Dey; Hussein Dey 2-0 ASM Oran; ASM Oran 1-1 Hussein Dey"
+      },
+      "mid": "8puP6xMj",
+      "url": "http://m.flashscore.com.ve/partido/8puP6xMj/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_khroub_vs_beni-oulbane",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "Khroub",
+      "equipo_visitante": "Beni Oulbane",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 8,
+        "posicion_visitante": 12,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 5,
+          "empates": 4,
+          "perdidos": 4,
+          "goles_favor": 10,
+          "goles_contra": 9,
+          "puntos": 19
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 4,
+          "empates": 5,
+          "perdidos": 4,
+          "goles_favor": 8,
+          "goles_contra": 9,
+          "puntos": 17
+        },
+        "racha_local_ultimos_5": [
+          "D",
+          "V",
+          "E",
+          "V",
+          "D"
+        ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "E",
+          "E",
+          "V",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 4,
+          "contra": 4,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 3,
+          "contra": 4,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 2 H2H: Khroub 2-1 Beni Oulbane; Beni Oulbane 2-1 Khroub"
+      },
+      "mid": "pAAQl405",
+      "url": "http://m.flashscore.com.ve/partido/pAAQl405/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_kolea_vs_jsm-tiaret",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "Kolea",
+      "equipo_visitante": "JSM Tiaret",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 9,
+        "posicion_visitante": 11,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 6,
+          "empates": 0,
+          "perdidos": 7,
+          "goles_favor": 19,
+          "goles_contra": 20,
+          "puntos": 18
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 3,
+          "empates": 4,
+          "perdidos": 6,
+          "goles_favor": 18,
+          "goles_contra": 17,
+          "puntos": 13
+        },
+        "racha_local_ultimos_5": [
+          "D",
+          "V",
+          "V",
+          "V",
+          "D"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "D",
+          "V",
+          "D",
+          "E"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 8,
+          "contra": 5,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 5,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Kolea 0-0 JSM Tiaret; JSM Tiaret 2-0 Kolea; Kolea 1-0 JSM Tiaret"
+      },
+      "mid": "vVlgCbbT",
+      "url": "http://m.flashscore.com.ve/partido/vVlgCbbT/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_mostaganem_vs_arba",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "Mostaganem",
+      "equipo_visitante": "Arba",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 4,
+        "posicion_visitante": 15,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 6,
+          "empates": 5,
+          "perdidos": 2,
+          "goles_favor": 15,
+          "goles_contra": 9,
+          "puntos": 23
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 3,
+          "empates": 2,
+          "perdidos": 8,
+          "goles_favor": 12,
+          "goles_contra": 21,
+          "puntos": 7
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "V",
+          "E",
+          "V",
+          "E"
+        ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "D",
+          "D",
+          "V",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 5,
+          "contra": 2,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 4,
+          "contra": 8,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Arba 0-1 Mostaganem; Arba 1-2 Mostaganem; Mostaganem 4-1 Arba"
+      },
+      "mid": "W4ooEKTG",
+      "url": "http://m.flashscore.com.ve/partido/W4ooEKTG/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_paradou_vs_magra",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "Paradou",
+      "equipo_visitante": "Magra",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 3,
+        "posicion_visitante": 11,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 6,
+          "empates": 3,
+          "perdidos": 4,
+          "goles_favor": 15,
+          "goles_contra": 10,
+          "puntos": 21
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 5,
+          "empates": 3,
+          "perdidos": 5,
+          "goles_favor": 14,
+          "goles_contra": 13,
+          "puntos": 18
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "D",
+          "V",
+          "V",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "E",
+          "D",
+          "V",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 4,
+          "contra": 2,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 6,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Paradou 2-0 Magra; Magra 1-1 Paradou; Magra 2-0 Paradou"
+      },
+      "mid": "fNh61spB",
+      "url": "http://m.flashscore.com.ve/partido/fNh61spB/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_sidi-benali_vs_rc-kouba",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "Sidi Benali",
+      "equipo_visitante": "RC Kouba",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 8,
+        "posicion_visitante": 2,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 6,
+          "empates": 3,
+          "perdidos": 4,
+          "goles_favor": 16,
+          "goles_contra": 16,
+          "puntos": 21
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 8,
+          "empates": 5,
+          "perdidos": 0,
+          "goles_favor": 22,
+          "goles_contra": 5,
+          "puntos": 29
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "V",
+          "D",
+          "V",
+          "D"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "V",
+          "E",
+          "V",
+          "E"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 3,
+          "contra": 4,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 2,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "bimwGta4",
+      "url": "http://m.flashscore.com.ve/partido/bimwGta4/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_skikda_vs_mo-constantine",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "Skikda",
+      "equipo_visitante": "MO Constantine",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 4,
+        "posicion_visitante": 9,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 6,
+          "empates": 3,
+          "perdidos": 4,
+          "goles_favor": 14,
+          "goles_contra": 11,
+          "puntos": 21
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 5,
+          "empates": 4,
+          "perdidos": 4,
+          "goles_favor": 14,
+          "goles_contra": 14,
+          "puntos": 19
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "E",
+          "V",
+          "E",
+          "D"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "D",
+          "V",
+          "D",
+          "V"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 2,
+          "contra": 2,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 7,
+          "contra": 5,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Skikda 0-2 MO Constantine; MO Constantine 4-0 Skikda; Skikda 0-0 MO Constantine"
+      },
+      "mid": "2mdEaLEN",
+      "url": "http://m.flashscore.com.ve/partido/2mdEaLEN/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_telaghema_vs_nezla",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "Telaghema",
+      "equipo_visitante": "Nezla",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 6,
+        "posicion_visitante": 15,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 5,
+          "empates": 4,
+          "perdidos": 4,
+          "goles_favor": 18,
+          "goles_contra": 16,
+          "puntos": 19
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 2,
+          "empates": 3,
+          "perdidos": 8,
+          "goles_favor": 10,
+          "goles_contra": 18,
+          "puntos": 9
+        },
+        "racha_local_ultimos_5": [
+          "V",
+          "V",
+          "E",
+          "V",
+          "D"
+        ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "D",
+          "E",
+          "D",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 9,
+          "contra": 6,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 3,
+          "contra": 6,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "QmCtoMaU",
+      "url": "http://m.flashscore.com.ve/partido/QmCtoMaU/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_tlemcen_vs_wa-mostaganem",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "Tlemcen",
+      "equipo_visitante": "WA Mostaganem",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 14,
+        "posicion_visitante": 12,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 2,
+          "empates": 4,
+          "perdidos": 7,
+          "goles_favor": 9,
+          "goles_contra": 18,
+          "puntos": 10
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 3,
+          "empates": 4,
+          "perdidos": 6,
+          "goles_favor": 11,
+          "goles_contra": 15,
+          "puntos": 13
+        },
+        "racha_local_ultimos_5": [
+          "D",
+          "D",
+          "E",
+          "D",
+          "E"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "D",
+          "D",
+          "D",
+          "V"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 2,
+          "contra": 7,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 3,
+          "contra": 5,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 2 H2H: Tlemcen 1-0 WA Mostaganem; WA Mostaganem 1-2 Tlemcen"
+      },
+      "mid": "84VISJrA",
+      "url": "http://m.flashscore.com.ve/partido/84VISJrA/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_us-chaouia_vs_azazga",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "US Chaouia",
+      "equipo_visitante": "Azazga",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 10,
+        "posicion_visitante": 7,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 5,
+          "empates": 4,
+          "perdidos": 4,
+          "goles_favor": 13,
+          "goles_contra": 14,
+          "puntos": 19
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 5,
+          "empates": 4,
+          "perdidos": 4,
+          "goles_favor": 14,
+          "goles_contra": 13,
+          "puntos": 19
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "V",
+          "E",
+          "V",
+          "D"
+        ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "D",
+          "E",
+          "D",
+          "V"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 7,
+          "contra": 5,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 6,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "Eqij5Ppn",
+      "url": "http://m.flashscore.com.ve/partido/Eqij5Ppn/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_usm-blida_vs_el-bayadh",
+      "deporte": "Fútbol",
+      "liga": "ARGELIA: Ligue 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "10:00",
+      "estado": "Programado",
+      "equipo_local": "USM Blida",
+      "equipo_visitante": "El Bayadh",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 1,
+        "posicion_visitante": 13,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 9,
+          "empates": 3,
+          "perdidos": 1,
+          "goles_favor": 20,
+          "goles_contra": 5,
+          "puntos": 30
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 2,
+          "empates": 4,
+          "perdidos": 7,
+          "goles_favor": 7,
+          "goles_contra": 14,
+          "puntos": 10
+        },
+        "racha_local_ultimos_5": [
+          "V",
+          "D",
+          "V",
+          "V",
+          "E"
+        ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "V",
+          "D",
+          "V",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 7,
+          "contra": 2,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 6,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "jRqVH2Ui",
+      "url": "http://m.flashscore.com.ve/partido/jRqVH2Ui/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_zaqatala_vs_sahdag-qusar",
+      "deporte": "Fútbol",
+      "liga": "AZERBAIYÁN: I Liqa",
+      "fecha_local": "2026-12-25",
+      "hora_local": "06:00",
+      "estado": "Programado",
+      "equipo_local": "Zaqatala",
+      "equipo_visitante": "Sahdag Qusar",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 9,
+        "posicion_visitante": 2,
+        "tabla_local": {
+          "jugados": 11,
+          "ganados": 1,
+          "empates": 2,
+          "perdidos": 8,
+          "goles_favor": 9,
+          "goles_contra": 33,
+          "puntos": 5
+        },
+        "tabla_visitante": {
+          "jugados": 11,
+          "ganados": 8,
+          "empates": 1,
+          "perdidos": 2,
+          "goles_favor": 20,
+          "goles_contra": 4,
+          "puntos": 25
+        },
+        "racha_local_ultimos_5": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "E"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "D",
+          "D",
+          "V",
+          "E"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 3,
+          "contra": 12,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 3,
+          "contra": 4,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Sahdag Qusar 6-0 Zaqatala; Zaqatala 0-1 Sahdag Qusar; Sahdag Qusar 1-0 Zaqatala"
+      },
+      "mid": "IHc7CTZ9",
+      "url": "http://m.flashscore.com.ve/partido/IHc7CTZ9/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-ittifaq_vs_aali",
+      "deporte": "Fútbol",
+      "liga": "BAHRÉIN: Premier League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "11:00",
+      "estado": "Programado",
+      "equipo_local": "Al Ittifaq",
+      "equipo_visitante": "Aali Club",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 3,
+        "posicion_visitante": 11,
+        "tabla_local": {
+          "jugados": 10,
+          "ganados": 6,
+          "empates": 2,
+          "perdidos": 2,
+          "goles_favor": 14,
+          "goles_contra": 8,
+          "puntos": 20
+        },
+        "tabla_visitante": {
+          "jugados": 10,
+          "ganados": 2,
+          "empates": 2,
+          "perdidos": 6,
+          "goles_favor": 7,
+          "goles_contra": 20,
+          "puntos": 8
+        },
+        "racha_local_ultimos_5": [
+          "D",
+          "V",
+          "D",
+          "V",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "D",
+          "D",
+          "D",
+          "E"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 6,
+          "contra": 3,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 13,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "rZot2Bu2",
+      "url": "http://m.flashscore.com.ve/partido/rZot2Bu2/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_manama_vs_al-najma",
+      "deporte": "Fútbol",
+      "liga": "BAHRÉIN: Premier League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "11:00",
+      "estado": "Programado",
+      "equipo_local": "Manama Club",
+      "equipo_visitante": "Al Najma",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -1243,189 +1627,189 @@
         "posicion_local": 7,
         "posicion_visitante": 10,
         "tabla_local": {
-          "jugados": 11,
-          "ganados": 4,
-          "empates": 2,
-          "perdidos": 5,
-          "goles_favor": 16,
-          "goles_contra": 13,
-          "puntos": 14
+          "jugados": 10,
+          "ganados": 3,
+          "empates": 4,
+          "perdidos": 3,
+          "goles_favor": 15,
+          "goles_contra": 17,
+          "puntos": 13
         },
         "tabla_visitante": {
-          "jugados": 11,
+          "jugados": 10,
           "ganados": 2,
           "empates": 3,
-          "perdidos": 6,
-          "goles_favor": 17,
-          "goles_contra": 27,
+          "perdidos": 5,
+          "goles_favor": 14,
+          "goles_contra": 21,
           "puntos": 9
         },
         "racha_local_ultimos_5": [
-          "V",
           "D",
           "V",
-          "D",
+          "E",
+          "V",
           "D"
         ],
         "racha_visitante_ultimos_5": [
-          "D",
-          "D",
           "E",
-          "E",
-          "D"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 6,
-          "contra": 6,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 9,
-          "contra": 14,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Al Nasr 3-1 Khorfakkan; Al Nasr 2-2 Khorfakkan; Khorfakkan 0-0 Al Nasr"
-      },
-      "mid": "GdVj9Yh2",
-      "url": "http://m.flashscore.com.ve/partido/GdVj9Yh2/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_al-sharjah_vs_al-ain",
-      "deporte": "Fútbol",
-      "liga": "EMIRATOS ÁRABES UNIDOS: UAE League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "11:35",
-      "estado": "Programado",
-      "equipo_local": "Al Sharjah",
-      "equipo_visitante": "Al-Ain",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 5,
-        "posicion_visitante": 3,
-        "tabla_local": {
-          "jugados": 11,
-          "ganados": 6,
-          "empates": 2,
-          "perdidos": 3,
-          "goles_favor": 22,
-          "goles_contra": 13,
-          "puntos": 20
-        },
-        "tabla_visitante": {
-          "jugados": 11,
-          "ganados": 7,
-          "empates": 2,
-          "perdidos": 2,
-          "goles_favor": 21,
-          "goles_contra": 11,
-          "puntos": 23
-        },
-        "racha_local_ultimos_5": [
           "D",
           "E",
-          "E",
-          "V",
+          "D",
           "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "E",
-          "V",
-          "D",
-          "D"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 8,
-          "contra": 6,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 5,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Al Sharjah 1-2 Al-Ain; Al Sharjah 0-5 Al-Ain; Al-Ain 1-0 Al Sharjah"
-      },
-      "mid": "v7UNNX7e",
-      "url": "http://m.flashscore.com.ve/partido/v7UNNX7e/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_al-wasl-sub-23_vs_ajman-sub-23",
-      "deporte": "Fútbol",
-      "liga": "EMIRATOS ÁRABES UNIDOS: Pro League U23",
-      "fecha_local": "2026-12-24",
-      "hora_local": "08:50",
-      "estado": "Programado",
-      "equipo_local": "Al Wasl Sub-23",
-      "equipo_visitante": "Ajman Sub-23",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 9,
-        "posicion_visitante": 3,
-        "tabla_local": {
-          "jugados": 12,
-          "ganados": 3,
-          "empates": 6,
-          "perdidos": 3,
-          "goles_favor": 13,
-          "goles_contra": 13,
-          "puntos": 15
-        },
-        "tabla_visitante": {
-          "jugados": 12,
-          "ganados": 6,
-          "empates": 3,
-          "perdidos": 3,
-          "goles_favor": 12,
-          "goles_contra": 9,
-          "puntos": 21
-        },
-        "racha_local_ultimos_5": [
-          "V",
-          "E",
-          "E",
-          "V",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "V",
-          "E",
-          "D",
-          "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 7,
-          "contra": 5,
+          "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 6,
-          "contra": 5,
+          "contra": 9,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Al Wasl Sub-23 1-0 Ajman Sub-23; Al Wasl Sub-23 0-1 Ajman Sub-23; Ajman Sub-23 2-2 Al Wasl Sub-23"
+        "h2h_resumen": "Últimos 3 H2H: Al Najma 3-2 Manama Club; Manama Club 1-1 Al Najma; Al Najma 1-2 Manama Club"
       },
-      "mid": "hbxE8np1",
-      "url": "http://m.flashscore.com.ve/partido/hbxE8np1/?d=0"
+      "mid": "lWYRPEX8",
+      "url": "http://m.flashscore.com.ve/partido/lWYRPEX8/?d=0"
     },
     {
-      "match_slug": "2026-12-24_bani-yas-sub-23_vs_ittihad-kalba-sub-23",
+      "match_slug": "2026-12-25_mohammedan_vs_chattogram",
       "deporte": "Fútbol",
-      "liga": "EMIRATOS ÁRABES UNIDOS: Pro League U23",
-      "fecha_local": "2026-12-24",
-      "hora_local": "08:50",
-      "estado": "Programado",
-      "equipo_local": "Bani Yas Sub-23",
-      "equipo_visitante": "Ittihad Kalba Sub-23",
+      "liga": "BANGLADÉS: BFL",
+      "fecha_local": "2026-12-25",
+      "hora_local": null,
+      "estado": "En Vivo",
+      "equipo_local": "Mohammedan",
+      "equipo_visitante": "Chattogram",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 3,
+        "posicion_visitante": 12,
+        "tabla_local": {
+          "jugados": 8,
+          "ganados": 5,
+          "empates": 2,
+          "perdidos": 1,
+          "goles_favor": 18,
+          "goles_contra": 5,
+          "puntos": 17
+        },
+        "tabla_visitante": {
+          "jugados": 8,
+          "ganados": 1,
+          "empates": 0,
+          "perdidos": 7,
+          "goles_favor": 9,
+          "goles_contra": 24,
+          "puntos": 3
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "V",
+          "V",
+          "E",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "D",
+          "V",
+          "D",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 11,
+          "contra": 6,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 8,
+          "contra": 9,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "AZW4J13t",
+      "url": "http://m.flashscore.com.ve/partido/AZW4J13t/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_pwd-sports_vs_bashundara-kings",
+      "deporte": "Fútbol",
+      "liga": "BANGLADÉS: BFL",
+      "fecha_local": "2026-12-25",
+      "hora_local": null,
+      "estado": "En Vivo",
+      "equipo_local": "PWD Sports Club",
+      "equipo_visitante": "Bashundara Kings",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 11,
+        "posicion_visitante": 1,
+        "tabla_local": {
+          "jugados": 8,
+          "ganados": 0,
+          "empates": 4,
+          "perdidos": 4,
+          "goles_favor": 4,
+          "goles_contra": 10,
+          "puntos": 4
+        },
+        "tabla_visitante": {
+          "jugados": 8,
+          "ganados": 7,
+          "empates": 1,
+          "perdidos": 0,
+          "goles_favor": 30,
+          "goles_contra": 5,
+          "puntos": 22
+        },
+        "racha_local_ultimos_5": [
+          "D",
+          "D",
+          "E",
+          "E",
+          "D"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "V",
+          "V",
+          "E",
+          "V"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 5,
+          "contra": 10,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 15,
+          "contra": 2,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 2 H2H: Bashundara Kings 2-0 PWD Sports Club; PWD Sports Club 2-2 Bashundara Kings"
+      },
+      "mid": "dp61AOQP",
+      "url": "http://m.flashscore.com.ve/partido/dp61AOQP/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_dhaka-wanderers_vs_bangladesh-police",
+      "deporte": "Fútbol",
+      "liga": "BANGLADÉS: BFL",
+      "fecha_local": "2026-12-25",
+      "hora_local": null,
+      "estado": "En Vivo",
+      "equipo_local": "Dhaka Wanderers",
+      "equipo_visitante": "Bangladesh Police",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -1433,319 +1817,63 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 13,
-        "posicion_visitante": 4,
+        "posicion_visitante": 2,
         "tabla_local": {
-          "jugados": 12,
-          "ganados": 2,
+          "jugados": 8,
+          "ganados": 0,
           "empates": 1,
-          "perdidos": 9,
-          "goles_favor": 18,
-          "goles_contra": 29,
-          "puntos": 7
+          "perdidos": 7,
+          "goles_favor": 7,
+          "goles_contra": 31,
+          "puntos": 1
         },
         "tabla_visitante": {
-          "jugados": 12,
+          "jugados": 8,
           "ganados": 6,
-          "empates": 1,
-          "perdidos": 5,
-          "goles_favor": 29,
-          "goles_contra": 26,
-          "puntos": 19
-        },
-        "racha_local_ultimos_5": [
-          "V",
-          "D",
-          "D",
-          "V",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "V",
-          "V",
-          "V",
-          "V"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 12,
-          "contra": 14,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 18,
-          "contra": 11,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Bani Yas Sub-23 3-2 Ittihad Kalba Sub-23; Bani Yas Sub-23 4-3 Ittihad Kalba Sub-23; Ittihad Kalba Sub-23 0-1 Bani Yas Sub-23"
-      },
-      "mid": "UmwsfmV7",
-      "url": "http://m.flashscore.com.ve/partido/UmwsfmV7/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_sub-23_vs_hatta-sub-23",
-      "deporte": "Fútbol",
-      "liga": "EMIRATOS ÁRABES UNIDOS: Pro League U23",
-      "fecha_local": "2026-12-24",
-      "hora_local": "08:50",
-      "estado": "Programado",
-      "equipo_local": "United FC Sub-23",
-      "equipo_visitante": "Hatta Sub-23",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 8,
-        "posicion_visitante": 10,
-        "tabla_local": {
-          "jugados": 12,
-          "ganados": 4,
-          "empates": 3,
-          "perdidos": 5,
-          "goles_favor": 16,
-          "goles_contra": 18,
-          "puntos": 15
-        },
-        "tabla_visitante": {
-          "jugados": 12,
-          "ganados": 4,
           "empates": 2,
-          "perdidos": 6,
-          "goles_favor": 21,
-          "goles_contra": 23,
-          "puntos": 14
-        },
-        "racha_local_ultimos_5": [
-          "D",
-          "E",
-          "E",
-          "V",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "D",
-          "D",
-          "D",
-          "V"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 4,
-          "contra": 4,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 7,
-          "contra": 12,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 1 H2H: United FC Sub-23 0-2 Hatta Sub-23"
-      },
-      "mid": "dzuZe90e",
-      "url": "http://m.flashscore.com.ve/partido/dzuZe90e/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_garhwal-f_vs_juba-sangha-f",
-      "deporte": "Fútbol",
-      "liga": "INDIA: IWL Femenina",
-      "fecha_local": "2026-12-24",
-      "hora_local": "09:30",
-      "estado": "Programado",
-      "equipo_local": "Garhwal United F",
-      "equipo_visitante": "Juba Sangha F",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 4,
-        "posicion_visitante": 8,
-        "tabla_local": {
-          "jugados": 9,
-          "ganados": 4,
-          "empates": 1,
-          "perdidos": 4,
-          "goles_favor": 23,
-          "goles_contra": 11,
-          "puntos": 13
-        },
-        "tabla_visitante": {
-          "jugados": 9,
-          "ganados": 1,
-          "empates": 0,
-          "perdidos": 8,
-          "goles_favor": 2,
-          "goles_contra": 42,
-          "puntos": 3
-        },
-        "racha_local_ultimos_5": [
-          "V",
-          "D",
-          "V",
-          "D",
-          "V"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "D",
-          "D",
-          "D",
-          "D"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 13,
-          "contra": 6,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 0,
-          "contra": 23,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 2 H2H: Garhwal United F 3-0 Juba Sangha F; Juba Sangha F 0-8 Garhwal United F"
-      },
-      "mid": "xrAvRKs1",
-      "url": "http://m.flashscore.com.ve/partido/xrAvRKs1/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_borneo_vs_arema",
-      "deporte": "Fútbol",
-      "liga": "INDONESIA: Super League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "04:30",
-      "estado": "Programado",
-      "equipo_local": "Borneo",
-      "equipo_visitante": "Arema",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 8,
-        "posicion_visitante": 13,
-        "tabla_local": {
-          "jugados": 15,
-          "ganados": 7,
-          "empates": 2,
-          "perdidos": 6,
-          "goles_favor": 20,
-          "goles_contra": 16,
-          "puntos": 23
-        },
-        "tabla_visitante": {
-          "jugados": 16,
-          "ganados": 5,
-          "empates": 3,
-          "perdidos": 8,
-          "goles_favor": 28,
-          "goles_contra": 37,
-          "puntos": 18
-        },
-        "racha_local_ultimos_5": [
-          "V",
-          "D",
-          "D",
-          "V",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "D",
-          "D",
-          "D",
-          "V"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 6,
-          "contra": 7,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 7,
-          "contra": 17,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Borneo 4-0 Arema; Borneo 3-1 Arema; Arema 1-3 Borneo"
-      },
-      "mid": "8dm5x7U0",
-      "url": "http://m.flashscore.com.ve/partido/8dm5x7U0/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_al-kahraba_vs_al-musel",
-      "deporte": "Fútbol",
-      "liga": "IRAK: Stars League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Al Kahraba",
-      "equipo_visitante": "Al Musel",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 14,
-        "posicion_visitante": 11,
-        "tabla_local": {
-          "jugados": 18,
-          "ganados": 4,
-          "empates": 8,
-          "perdidos": 6,
-          "goles_favor": 14,
-          "goles_contra": 18,
+          "perdidos": 0,
+          "goles_favor": 19,
+          "goles_contra": 3,
           "puntos": 20
         },
-        "tabla_visitante": {
-          "jugados": 18,
-          "ganados": 6,
-          "empates": 4,
-          "perdidos": 8,
-          "goles_favor": 19,
-          "goles_contra": 23,
-          "puntos": 22
-        },
         "racha_local_ultimos_5": [
-          "V",
-          "V",
-          "E",
-          "E",
+          "D",
+          "D",
+          "D",
+          "D",
           "E"
         ],
         "racha_visitante_ultimos_5": [
-          "D",
+          "V",
+          "V",
           "E",
-          "V",
-          "V",
+          "D",
           "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 5,
-          "contra": 3,
+          "contra": 19,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 6,
-          "contra": 2,
+          "favor": 13,
+          "contra": 6,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Al Kahraba 1-0 Al Musel; Al Musel 2-1 Al Kahraba; Al Kahraba 0-1 Al Musel"
+        "h2h_resumen": "Últimos 3 H2H: Dhaka Wanderers 0-6 Bangladesh Police; Bangladesh Police 1-0 Dhaka Wanderers; Dhaka Wanderers 1-2 Bangladesh Police"
       },
-      "mid": "roKOqqyK",
-      "url": "http://m.flashscore.com.ve/partido/roKOqqyK/?d=0"
+      "mid": "SSdX42lm",
+      "url": "http://m.flashscore.com.ve/partido/SSdX42lm/?d=0"
     },
     {
-      "match_slug": "2026-12-24_al-talaba_vs_erbil",
+      "match_slug": "2026-12-25_al-sekka_vs_pharco",
       "deporte": "Fútbol",
-      "liga": "IRAK: Stars League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "11:30",
+      "liga": "EGIPTO: Division 2 A",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:30",
       "estado": "Programado",
-      "equipo_local": "Al Talaba",
-      "equipo_visitante": "Erbil",
+      "equipo_local": "Al Sekka",
+      "equipo_visitante": "Pharco",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -1755,61 +1883,61 @@
         "posicion_local": 12,
         "posicion_visitante": 5,
         "tabla_local": {
-          "jugados": 18,
-          "ganados": 4,
-          "empates": 9,
+          "jugados": 17,
+          "ganados": 6,
+          "empates": 6,
           "perdidos": 5,
-          "goles_favor": 18,
+          "goles_favor": 24,
           "goles_contra": 22,
-          "puntos": 21
+          "puntos": 24
         },
         "tabla_visitante": {
-          "jugados": 18,
-          "ganados": 7,
-          "empates": 7,
+          "jugados": 17,
+          "ganados": 9,
+          "empates": 4,
           "perdidos": 4,
-          "goles_favor": 22,
+          "goles_favor": 23,
           "goles_contra": 14,
-          "puntos": 28
+          "puntos": 31
         },
         "racha_local_ultimos_5": [
           "D",
-          "D",
+          "V",
           "E",
           "E",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "V",
-          "D",
-          "D",
           "E"
         ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "E",
+          "V",
+          "E",
+          "V"
+        ],
         "goles_local_ultimos_5": {
-          "favor": 2,
-          "contra": 7,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
           "favor": 5,
           "contra": 6,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Al Talaba 0-1 Erbil; Al Talaba 2-3 Erbil; Erbil 0-2 Al Talaba"
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 2,
+          "partidos": 5
+        },
+        "h2h_resumen": null
       },
-      "mid": "KSC3dMKP",
-      "url": "http://m.flashscore.com.ve/partido/KSC3dMKP/?d=0"
+      "mid": "YabdBJ04",
+      "url": "http://m.flashscore.com.ve/partido/YabdBJ04/?d=0"
     },
     {
-      "match_slug": "2026-12-24_karbala_vs_diala",
+      "match_slug": "2026-12-25_dayrout_vs_tersana",
       "deporte": "Fútbol",
-      "liga": "IRAK: Stars League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "11:30",
+      "liga": "EGIPTO: Division 2 A",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:30",
       "estado": "Programado",
-      "equipo_local": "Karbala",
-      "equipo_visitante": "Diala",
+      "equipo_local": "Dayrout",
+      "equipo_visitante": "Tersana",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -1817,319 +1945,383 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 20,
-        "posicion_visitante": 15,
+        "posicion_visitante": 8,
         "tabla_local": {
-          "jugados": 18,
-          "ganados": 2,
+          "jugados": 17,
+          "ganados": 1,
           "empates": 5,
           "perdidos": 11,
-          "goles_favor": 17,
-          "goles_contra": 35,
-          "puntos": 11
+          "goles_favor": 7,
+          "goles_contra": 33,
+          "puntos": 8
         },
         "tabla_visitante": {
-          "jugados": 18,
-          "ganados": 4,
-          "empates": 8,
-          "perdidos": 6,
-          "goles_favor": 21,
-          "goles_contra": 26,
-          "puntos": 20
+          "jugados": 17,
+          "ganados": 7,
+          "empates": 6,
+          "perdidos": 4,
+          "goles_favor": 18,
+          "goles_contra": 12,
+          "puntos": 27
         },
         "racha_local_ultimos_5": [
+          "D",
           "E",
-          "V",
           "D",
           "D",
           "D"
         ],
         "racha_visitante_ultimos_5": [
-          "E",
           "V",
+          "D",
+          "V",
+          "V",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 2,
+          "contra": 11,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 3,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Dayrout 1-0 Tersana; Tersana 0-1 Dayrout; Tersana 3-0 Dayrout"
+      },
+      "mid": "0d32kxvo",
+      "url": "http://m.flashscore.com.ve/partido/0d32kxvo/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_delta_vs_el-mansoura",
+      "deporte": "Fútbol",
+      "liga": "EGIPTO: Division 2 A",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:30",
+      "estado": "Programado",
+      "equipo_local": "Delta United",
+      "equipo_visitante": "El Mansoura",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 19,
+        "posicion_visitante": 6,
+        "tabla_local": {
+          "jugados": 17,
+          "ganados": 1,
+          "empates": 6,
+          "perdidos": 10,
+          "goles_favor": 14,
+          "goles_contra": 29,
+          "puntos": 9
+        },
+        "tabla_visitante": {
+          "jugados": 16,
+          "ganados": 8,
+          "empates": 4,
+          "perdidos": 4,
+          "goles_favor": 23,
+          "goles_contra": 17,
+          "puntos": 28
+        },
+        "racha_local_ultimos_5": [
           "E",
+          "D",
+          "D",
           "D",
           "E"
         ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "D",
+          "E",
+          "E",
+          "V"
+        ],
         "goles_local_ultimos_5": {
-          "favor": 6,
+          "favor": 5,
           "contra": 10,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 6,
-          "contra": 8,
+          "favor": 8,
+          "contra": 5,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Karbala 1-1 Diala; Diala 1-0 Karbala; Karbala 2-2 Diala"
+        "h2h_resumen": null
       },
-      "mid": "K8M9zub6",
-      "url": "http://m.flashscore.com.ve/partido/K8M9zub6/?d=0"
+      "mid": "CCOyikFk",
+      "url": "http://m.flashscore.com.ve/partido/CCOyikFk/?d=0"
     },
     {
-      "match_slug": "2026-12-24_fajr-sepasi_vs_shams-azar-qazvin",
+      "match_slug": "2026-12-25_proxy_vs_el-daklyeh",
       "deporte": "Fútbol",
-      "liga": "IRÁN: Persian Gulf Pro League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "07:30",
+      "liga": "EGIPTO: Division 2 A",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:30",
       "estado": "Programado",
-      "equipo_local": "Fajr Sepasi",
-      "equipo_visitante": "Shams Azar Qazvin",
+      "equipo_local": "Proxy",
+      "equipo_visitante": "El Daklyeh",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 8,
+        "posicion_local": 15,
         "posicion_visitante": 16,
         "tabla_local": {
           "jugados": 17,
           "ganados": 4,
-          "empates": 11,
-          "perdidos": 2,
-          "goles_favor": 17,
-          "goles_contra": 18,
-          "puntos": 23
+          "empates": 5,
+          "perdidos": 8,
+          "goles_favor": 14,
+          "goles_contra": 21,
+          "puntos": 17
         },
         "tabla_visitante": {
           "jugados": 17,
-          "ganados": 2,
-          "empates": 6,
-          "perdidos": 9,
-          "goles_favor": 11,
+          "ganados": 3,
+          "empates": 7,
+          "perdidos": 7,
+          "goles_favor": 14,
           "goles_contra": 22,
-          "puntos": 12
+          "puntos": 16
         },
         "racha_local_ultimos_5": [
-          "E",
-          "E",
+          "D",
+          "V",
           "E",
           "E",
           "E"
         ],
         "racha_visitante_ultimos_5": [
-          "E",
-          "E",
           "D",
+          "D",
+          "E",
           "V",
-          "D"
+          "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 4,
+          "favor": 5,
           "contra": 4,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 4,
+          "favor": 5,
           "contra": 6,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Fajr Sepasi 1-1 Shams Azar Qazvin; Fajr Sepasi 1-0 Shams Azar Qazvin; Shams Azar Qazvin 0-1 Fajr Sepasi"
+        "h2h_resumen": "Últimos 3 H2H: El Daklyeh 0-1 Proxy; Proxy 1-1 El Daklyeh; El Daklyeh 3-4 Proxy"
       },
-      "mid": "xKTPUkgc",
-      "url": "http://m.flashscore.com.ve/partido/xKTPUkgc/?d=0"
+      "mid": "6Dd49cVG",
+      "url": "http://m.flashscore.com.ve/partido/6Dd49cVG/?d=0"
     },
     {
-      "match_slug": "2026-12-24_zob-ahan_vs_kheybar-khorramabad",
+      "match_slug": "2026-12-25_al-jazira_vs_al-dhafra",
       "deporte": "Fútbol",
-      "liga": "IRÁN: Persian Gulf Pro League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "07:30",
+      "liga": "EMIRATOS ÁRABES UNIDOS: UAE League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:50",
       "estado": "Programado",
-      "equipo_local": "Zob Ahan",
-      "equipo_visitante": "Kheybar Khorramabad",
+      "equipo_local": "Al-Jazira",
+      "equipo_visitante": "Al Dhafra",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 12,
-        "posicion_visitante": 6,
+        "posicion_local": 1,
+        "posicion_visitante": 11,
         "tabla_local": {
-          "jugados": 17,
-          "ganados": 3,
-          "empates": 8,
-          "perdidos": 6,
-          "goles_favor": 14,
-          "goles_contra": 15,
-          "puntos": 17
-        },
-        "tabla_visitante": {
-          "jugados": 16,
-          "ganados": 6,
-          "empates": 6,
-          "perdidos": 4,
-          "goles_favor": 20,
-          "goles_contra": 18,
+          "jugados": 10,
+          "ganados": 7,
+          "empates": 3,
+          "perdidos": 0,
+          "goles_favor": 19,
+          "goles_contra": 7,
           "puntos": 24
         },
+        "tabla_visitante": {
+          "jugados": 11,
+          "ganados": 3,
+          "empates": 0,
+          "perdidos": 8,
+          "goles_favor": 13,
+          "goles_contra": 20,
+          "puntos": 9
+        },
         "racha_local_ultimos_5": [
-          "D",
-          "E",
-          "D",
+          "V",
+          "V",
+          "V",
           "V",
           "V"
         ],
         "racha_visitante_ultimos_5": [
           "V",
-          "V",
-          "E",
-          "V",
-          "D"
+          "D",
+          "D",
+          "D",
+          "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 8,
-          "contra": 5,
+          "contra": 3,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 6,
-          "contra": 5,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Zob Ahan 1-2 Kheybar Khorramabad; Zob Ahan 1-1 Kheybar Khorramabad; Zob Ahan 2-2 Kheybar Khorramabad"
-      },
-      "mid": "CE3ASaCT",
-      "url": "http://m.flashscore.com.ve/partido/CE3ASaCT/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_peykan_vs_sepahan",
-      "deporte": "Fútbol",
-      "liga": "IRÁN: Persian Gulf Pro League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Peykan",
-      "equipo_visitante": "Sepahan",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 11,
-        "posicion_visitante": 3,
-        "tabla_local": {
-          "jugados": 17,
-          "ganados": 3,
-          "empates": 9,
-          "perdidos": 5,
-          "goles_favor": 14,
-          "goles_contra": 18,
-          "puntos": 18
-        },
-        "tabla_visitante": {
-          "jugados": 17,
-          "ganados": 9,
-          "empates": 4,
-          "perdidos": 4,
-          "goles_favor": 31,
-          "goles_contra": 14,
-          "puntos": 31
-        },
-        "racha_local_ultimos_5": [
-          "E",
-          "E",
-          "E",
-          "E",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "E",
-          "D",
-          "D",
-          "V",
-          "E"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 3,
-          "contra": 6,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 8,
+          "favor": 5,
           "contra": 7,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Peykan 0-0 Sepahan; Peykan 0-0 Sepahan; Sepahan 2-1 Peykan"
+        "h2h_resumen": "Últimos 3 H2H: Al Dhafra 1-2 Al-Jazira; Al-Jazira 4-2 Al Dhafra; Al Dhafra 4-1 Al-Jazira"
       },
-      "mid": "8pktNwzi",
-      "url": "http://m.flashscore.com.ve/partido/8pktNwzi/?d=0"
+      "mid": "SpxxXyo9",
+      "url": "http://m.flashscore.com.ve/partido/SpxxXyo9/?d=0"
     },
     {
-      "match_slug": "2026-12-24_shenavarsazi-qeshm_vs_ario-eslamshahr",
+      "match_slug": "2026-12-25_shabab-al-ahli-dubai_vs_al-wahda",
       "deporte": "Fútbol",
-      "liga": "IRÁN: Azadegan League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "08:45",
+      "liga": "EMIRATOS ÁRABES UNIDOS: UAE League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "11:35",
       "estado": "Programado",
-      "equipo_local": "Shenavarsazi Qeshm",
-      "equipo_visitante": "Ario Eslamshahr",
+      "equipo_local": "Shabab Al Ahli Dubai",
+      "equipo_visitante": "Al-Wahda",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 3,
-        "posicion_visitante": 11,
+        "posicion_local": 4,
+        "posicion_visitante": 8,
         "tabla_local": {
-          "jugados": 15,
+          "jugados": 10,
           "ganados": 7,
-          "empates": 5,
-          "perdidos": 3,
-          "goles_favor": 14,
-          "goles_contra": 11,
-          "puntos": 26
+          "empates": 1,
+          "perdidos": 2,
+          "goles_favor": 19,
+          "goles_contra": 9,
+          "puntos": 22
         },
         "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 5,
+          "jugados": 10,
+          "ganados": 4,
           "empates": 2,
-          "perdidos": 8,
+          "perdidos": 4,
           "goles_favor": 11,
-          "goles_contra": 14,
-          "puntos": 17
+          "goles_contra": 12,
+          "puntos": 14
+        },
+        "racha_local_ultimos_5": [
+          "D",
+          "V",
+          "D",
+          "V",
+          "D"
+        ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "D",
+          "V",
+          "D",
+          "V"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 7,
+          "contra": 11,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 10,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Shabab Al Ahli Dubai 1-1 Al-Wahda; Al-Wahda 0-0 Shabab Al Ahli Dubai; Al-Wahda 2-2 Shabab Al Ahli Dubai"
+      },
+      "mid": "0bzpVFFL",
+      "url": "http://m.flashscore.com.ve/partido/0bzpVFFL/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_emirates_vs_dibba-al-hisn",
+      "deporte": "Fútbol",
+      "liga": "EMIRATOS ÁRABES UNIDOS: Division 1",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:45",
+      "estado": "Programado",
+      "equipo_local": "Emirates Club",
+      "equipo_visitante": "Dibba Al Hisn",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 2,
+        "posicion_visitante": 7,
+        "tabla_local": {
+          "jugados": 13,
+          "ganados": 9,
+          "empates": 1,
+          "perdidos": 3,
+          "goles_favor": 29,
+          "goles_contra": 11,
+          "puntos": 28
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 6,
+          "empates": 4,
+          "perdidos": 3,
+          "goles_favor": 25,
+          "goles_contra": 16,
+          "puntos": 22
         },
         "racha_local_ultimos_5": [
           "V",
           "E",
           "V",
-          "D",
-          "E"
+          "V",
+          "V"
         ],
         "racha_visitante_ultimos_5": [
           "D",
-          "E",
           "V",
-          "D",
-          "D"
+          "V",
+          "V",
+          "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 4,
+          "favor": 9,
           "contra": 4,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 2,
-          "contra": 4,
+          "favor": 8,
+          "contra": 5,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Shenavarsazi Qeshm 1-0 Ario Eslamshahr; Ario Eslamshahr 1-1 Shenavarsazi Qeshm; Shenavarsazi Qeshm 1-0 Ario Eslamshahr"
+        "h2h_resumen": "Últimos 3 H2H: Dibba Al Hisn 2-3 Emirates Club; Emirates Club 2-2 Dibba Al Hisn; Emirates Club 4-1 Dibba Al Hisn"
       },
-      "mid": "YwcvQmxI",
-      "url": "http://m.flashscore.com.ve/partido/YwcvQmxI/?d=0"
+      "mid": "4GShfgNE",
+      "url": "http://m.flashscore.com.ve/partido/4GShfgNE/?d=0"
     },
     {
-      "match_slug": "2026-12-24_ramat-hasharon_vs_hapoel-hadera",
+      "match_slug": "2026-12-25_al-arabi_vs_forte-virtus",
       "deporte": "Fútbol",
-      "liga": "ISRAEL: Liga Alef Sur",
-      "fecha_local": "2026-12-24",
-      "hora_local": "10:00",
+      "liga": "EMIRATOS ÁRABES UNIDOS: Division 1",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:50",
       "estado": "Programado",
-      "equipo_local": "Ramat Hasharon",
-      "equipo_visitante": "Hapoel Hadera",
+      "equipo_local": "Al Arabi",
+      "equipo_visitante": "Forte Virtus",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -2139,340 +2331,228 @@
         "posicion_local": 1,
         "posicion_visitante": 4,
         "tabla_local": {
-          "jugados": 16,
-          "ganados": 8,
-          "empates": 7,
-          "perdidos": 1,
-          "goles_favor": 21,
-          "goles_contra": 12,
-          "puntos": 31
-        },
-        "tabla_visitante": {
-          "jugados": 16,
-          "ganados": 7,
-          "empates": 6,
-          "perdidos": 3,
-          "goles_favor": 25,
-          "goles_contra": 16,
-          "puntos": 27
-        },
-        "racha_local_ultimos_5": [
-          "E",
-          "V",
-          "V",
-          "V",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "E",
-          "E",
-          "V",
-          "E",
-          "V"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 9,
-          "contra": 3,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 10,
-          "contra": 7,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Ramat Hasharon 1-1 Hapoel Hadera; Hapoel Hadera 2-1 Ramat Hasharon; Ramat Hasharon 0-4 Hapoel Hadera"
-      },
-      "mid": "xnEdqo94",
-      "url": "http://m.flashscore.com.ve/partido/xnEdqo94/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_kfar-saba-1928_vs_dimona",
-      "deporte": "Fútbol",
-      "liga": "ISRAEL: Liga Alef Sur",
-      "fecha_local": "2026-12-24",
-      "hora_local": "14:00",
-      "estado": "Programado",
-      "equipo_local": "Kfar Saba 1928",
-      "equipo_visitante": "SC Dimona",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 16,
-        "posicion_visitante": 2,
-        "tabla_local": {
-          "jugados": 16,
-          "ganados": 2,
-          "empates": 3,
-          "perdidos": 11,
-          "goles_favor": 13,
-          "goles_contra": 25,
-          "puntos": 9
-        },
-        "tabla_visitante": {
-          "jugados": 16,
+          "jugados": 13,
           "ganados": 9,
           "empates": 2,
-          "perdidos": 5,
-          "goles_favor": 30,
-          "goles_contra": 22,
+          "perdidos": 2,
+          "goles_favor": 31,
+          "goles_contra": 14,
           "puntos": 29
         },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 7,
+          "empates": 4,
+          "perdidos": 2,
+          "goles_favor": 20,
+          "goles_contra": 14,
+          "puntos": 25
+        },
         "racha_local_ultimos_5": [
-          "D",
+          "V",
+          "V",
           "E",
+          "V",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "E",
+          "V",
+          "V",
+          "E"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 14,
+          "contra": 2,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 7,
+          "contra": 4,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "CtW0hXiR",
+      "url": "http://m.flashscore.com.ve/partido/CtW0hXiR/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-ain-sub-23_vs_al-sharjah-sub-23",
+      "deporte": "Fútbol",
+      "liga": "EMIRATOS ÁRABES UNIDOS: Pro League U23",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:50",
+      "estado": "Programado",
+      "equipo_local": "Al-Ain Sub-23",
+      "equipo_visitante": "Al Sharjah Sub-23",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 1,
+        "posicion_visitante": 5,
+        "tabla_local": {
+          "jugados": 11,
+          "ganados": 10,
+          "empates": 0,
+          "perdidos": 1,
+          "goles_favor": 32,
+          "goles_contra": 9,
+          "puntos": 30
+        },
+        "tabla_visitante": {
+          "jugados": 11,
+          "ganados": 4,
+          "empates": 5,
+          "perdidos": 2,
+          "goles_favor": 20,
+          "goles_contra": 15,
+          "puntos": 17
+        },
+        "racha_local_ultimos_5": [
+          "V",
+          "V",
+          "V",
+          "D",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "V",
           "D",
           "D",
           "E"
         ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "V",
-          "E",
-          "E",
-          "D"
-        ],
         "goles_local_ultimos_5": {
-          "favor": 3,
-          "contra": 7,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 8,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Kfar Saba 1928 2-3 SC Dimona; SC Dimona 0-1 Kfar Saba 1928; Kfar Saba 1928 1-1 SC Dimona"
-      },
-      "mid": "KhlUcpOc",
-      "url": "http://m.flashscore.com.ve/partido/KhlUcpOc/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_h-akko_vs_m-nazareth",
-      "deporte": "Fútbol",
-      "liga": "ISRAEL: State Cup",
-      "fecha_local": "2026-12-24",
-      "hora_local": "13:00",
-      "estado": "Programado",
-      "equipo_local": "H. Akko",
-      "equipo_visitante": "M. Nazareth",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": [
-          "V",
-          "D",
-          "E",
-          "E",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "D",
-          "D",
-          "E",
-          "V"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 7,
-          "contra": 11,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 3,
-          "contra": 5,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: H. Akko 2-1 M. Nazareth; M. Nazareth 1-0 H. Akko; H. Akko 0-2 M. Nazareth"
-      },
-      "mid": "KOAlAJtQ",
-      "url": "http://m.flashscore.com.ve/partido/KOAlAJtQ/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_hapoel-azor_vs_kiryat-gat",
-      "deporte": "Fútbol",
-      "liga": "ISRAEL: State Cup",
-      "fecha_local": "2026-12-24",
-      "hora_local": "13:00",
-      "estado": "Programado",
-      "equipo_local": "Hapoel Azor",
-      "equipo_visitante": "Kiryat Gat",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": [
-          "D",
-          "E",
-          "V",
-          "V",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "V",
-          "E",
-          "V",
-          "D"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 9,
-          "contra": 7,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 11,
+          "favor": 16,
           "contra": 6,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Hapoel Azor 1-2 Kiryat Gat; Kiryat Gat 1-1 Hapoel Azor; Hapoel Azor 4-0 Kiryat Gat"
+        "goles_visitante_ultimos_5": {
+          "favor": 10,
+          "contra": 12,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 2 H2H: Al-Ain Sub-23 1-1 Al Sharjah Sub-23; Al Sharjah Sub-23 0-2 Al-Ain Sub-23"
       },
-      "mid": "UH2K9qnp",
-      "url": "http://m.flashscore.com.ve/partido/UH2K9qnp/?d=0"
+      "mid": "pYY5A8Fl",
+      "url": "http://m.flashscore.com.ve/partido/pYY5A8Fl/?d=0"
     },
     {
-      "match_slug": "2026-12-24_ironi-nesher_vs_maccabi-bnei-raina",
+      "match_slug": "2026-12-25_khorfakkan-sub-23_vs_al-nasr-sub-23",
       "deporte": "Fútbol",
-      "liga": "ISRAEL: State Cup",
-      "fecha_local": "2026-12-24",
-      "hora_local": "13:00",
+      "liga": "EMIRATOS ÁRABES UNIDOS: Pro League U23",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:50",
       "estado": "Programado",
-      "equipo_local": "Ironi Nesher",
-      "equipo_visitante": "Maccabi Bnei Raina",
+      "equipo_local": "Khorfakkan Sub-23",
+      "equipo_visitante": "Al Nasr Sub-23",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
+        "posicion_local": 14,
+        "posicion_visitante": 12,
+        "tabla_local": {
+          "jugados": 11,
+          "ganados": 1,
+          "empates": 1,
+          "perdidos": 9,
+          "goles_favor": 5,
+          "goles_contra": 28,
+          "puntos": 4
+        },
+        "tabla_visitante": {
+          "jugados": 11,
+          "ganados": 2,
+          "empates": 3,
+          "perdidos": 6,
+          "goles_favor": 20,
+          "goles_contra": 26,
+          "puntos": 9
+        },
         "racha_local_ultimos_5": [
           "D",
           "D",
-          "V",
-          "E",
+          "D",
+          "D",
           "D"
         ],
         "racha_visitante_ultimos_5": [
           "V",
-          "V",
+          "D",
           "D",
           "E",
-          "V"
+          "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 11,
-          "contra": 15,
+          "favor": 2,
+          "contra": 18,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 10,
-          "contra": 8,
+          "contra": 11,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 2 H2H: Ironi Nesher 2-5 Maccabi Bnei Raina; Maccabi Bnei Raina 2-1 Ironi Nesher"
+        "h2h_resumen": "Últimos 2 H2H: Khorfakkan Sub-23 1-1 Al Nasr Sub-23; Al Nasr Sub-23 1-0 Khorfakkan Sub-23"
       },
-      "mid": "zF5S7NGd",
-      "url": "http://m.flashscore.com.ve/partido/zF5S7NGd/?d=0"
+      "mid": "lAyRcVVr",
+      "url": "http://m.flashscore.com.ve/partido/lAyRcVVr/?d=0"
     },
     {
-      "match_slug": "2026-12-24_m-ironi-kiryat-malachi_vs_ironi-tiberias",
+      "match_slug": "2026-12-25_port_vs_swedru-all-blacks",
       "deporte": "Fútbol",
-      "liga": "ISRAEL: State Cup",
-      "fecha_local": "2026-12-24",
-      "hora_local": "13:00",
+      "liga": "GHANA: Premier League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "11:00",
       "estado": "Programado",
-      "equipo_local": "M. Ironi Kiryat Malachi",
-      "equipo_visitante": "Ironi Tiberias",
+      "equipo_local": "Port City",
+      "equipo_visitante": "Swedru All Blacks",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
+        "posicion_local": 5,
+        "posicion_visitante": 6,
+        "tabla_local": {
+          "jugados": 15,
+          "ganados": 7,
+          "empates": 4,
+          "perdidos": 4,
+          "goles_favor": 16,
+          "goles_contra": 13,
+          "puntos": 25
+        },
+        "tabla_visitante": {
+          "jugados": 15,
+          "ganados": 6,
+          "empates": 4,
+          "perdidos": 5,
+          "goles_favor": 12,
+          "goles_contra": 9,
+          "puntos": 22
+        },
         "racha_local_ultimos_5": [
-          "E",
-          "V",
           "D",
           "V",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "E",
           "D",
           "E",
-          "D",
           "V"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 6,
-          "contra": 5,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 6,
-          "contra": 9,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 1 H2H: M. Ironi Kiryat Malachi 2-2 Ironi Tiberias"
-      },
-      "mid": "QLgaHzlg",
-      "url": "http://m.flashscore.com.ve/partido/QLgaHzlg/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_maccabi-yavne_vs_m-herzliya",
-      "deporte": "Fútbol",
-      "liga": "ISRAEL: State Cup",
-      "fecha_local": "2026-12-24",
-      "hora_local": "13:00",
-      "estado": "Programado",
-      "equipo_local": "Maccabi Yavne",
-      "equipo_visitante": "M. Herzliya",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": [
-          "D",
-          "D",
-          "V",
-          "D",
-          "E"
         ],
         "racha_visitante_ultimos_5": [
           "V",
-          "V",
-          "V",
           "D",
-          "V"
+          "V",
+          "E",
+          "E"
         ],
         "goles_local_ultimos_5": {
           "favor": 4,
@@ -2480,24 +2560,24 @@
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 3,
+          "favor": 3,
+          "contra": 1,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Maccabi Yavne 0-1 M. Herzliya; Maccabi Yavne 0-1 M. Herzliya; M. Herzliya 3-5 Maccabi Yavne"
+        "h2h_resumen": null
       },
-      "mid": "UcdK4c4m",
-      "url": "http://m.flashscore.com.ve/partido/UcdK4c4m/?d=0"
+      "mid": "4ATLXGFK",
+      "url": "http://m.flashscore.com.ve/partido/4ATLXGFK/?d=0"
     },
     {
-      "match_slug": "2026-12-24_dunbeholden_vs_arnett-gardens",
+      "match_slug": "2026-12-25_advsa_vs_home-stars",
       "deporte": "Fútbol",
-      "liga": "JAMAICA: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "16:00",
+      "liga": "GHANA: Division One League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "11:00",
       "estado": "Programado",
-      "equipo_local": "Dunbeholden",
-      "equipo_visitante": "Arnett Gardens",
+      "equipo_local": "ADVSA",
+      "equipo_visitante": "Home Stars",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -2514,18 +2594,18 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "YwBYpUz8",
-      "url": "http://m.flashscore.com.ve/partido/YwBYpUz8/?d=0"
+      "mid": "E1xDshO6",
+      "url": "http://m.flashscore.com.ve/partido/E1xDshO6/?d=0"
     },
     {
-      "match_slug": "2026-12-24_molynes_vs_chapelton",
+      "match_slug": "2026-12-25_northern_vs_wa-power",
       "deporte": "Fútbol",
-      "liga": "JAMAICA: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "16:00",
+      "liga": "GHANA: Division One League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "11:00",
       "estado": "Programado",
-      "equipo_local": "Molynes",
-      "equipo_visitante": "Chapelton",
+      "equipo_local": "Northern City",
+      "equipo_visitante": "Wa Power",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -2542,18 +2622,18 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "ImOal3s0",
-      "url": "http://m.flashscore.com.ve/partido/ImOal3s0/?d=0"
+      "mid": "dzoT2Eu2",
+      "url": "http://m.flashscore.com.ve/partido/dzoT2Eu2/?d=0"
     },
     {
-      "match_slug": "2026-12-24_racing_vs_mount-pleasant",
+      "match_slug": "2026-12-25_tai-po_vs_eastern-aa",
       "deporte": "Fútbol",
-      "liga": "JAMAICA: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "16:00",
+      "liga": "HONG KONG: Senior Shield",
+      "fecha_local": "2026-12-25",
+      "hora_local": "03:00",
       "estado": "Programado",
-      "equipo_local": "Racing United",
-      "equipo_visitante": "Mount Pleasant",
+      "equipo_local": "Tai Po",
+      "equipo_visitante": "Eastern AA",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -2570,18 +2650,18 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "0p3K8XSE",
-      "url": "http://m.flashscore.com.ve/partido/0p3K8XSE/?d=0"
+      "mid": "p2GMNjOr",
+      "url": "http://m.flashscore.com.ve/partido/p2GMNjOr/?d=0"
     },
     {
-      "match_slug": "2026-12-24_tru-juice_vs_montego-bay",
+      "match_slug": "2026-12-25_east-bengal-f_vs_nita-fa-f",
       "deporte": "Fútbol",
-      "liga": "JAMAICA: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "16:00",
-      "estado": "Programado",
-      "equipo_local": "Tru-Juice",
-      "equipo_visitante": "Montego Bay",
+      "liga": "INDIA: IWL Femenina",
+      "fecha_local": "2026-12-25",
+      "hora_local": null,
+      "estado": "En Vivo",
+      "equipo_local": "East Bengal F",
+      "equipo_visitante": "Nita FA F",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -2598,158 +2678,18 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "WWPijPCm",
-      "url": "http://m.flashscore.com.ve/partido/WWPijPCm/?d=0"
+      "mid": "Ae8nPbCD",
+      "url": "http://m.flashscore.com.ve/partido/Ae8nPbCD/?d=0"
     },
     {
-      "match_slug": "2026-12-24_al-jazeera-amman_vs_al-arabi-irbid",
+      "match_slug": "2026-12-25_hops-f_vs_kickstart-f",
       "deporte": "Fútbol",
-      "liga": "JORDANIA: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "08:00",
-      "estado": "Programado",
-      "equipo_local": "Al Jazeera Amman",
-      "equipo_visitante": "Al Arabi Irbid",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "Es4Dep6j",
-      "url": "http://m.flashscore.com.ve/partido/Es4Dep6j/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_khaitan_vs_al-tadamon",
-      "deporte": "Fútbol",
-      "liga": "KUWAIT: Emir Cup",
-      "fecha_local": "2026-12-24",
-      "hora_local": "10:25",
-      "estado": "Programado",
-      "equipo_local": "Khaitan",
-      "equipo_visitante": "Al Tadamon",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "YFd7wrtQ",
-      "url": "http://m.flashscore.com.ve/partido/YFd7wrtQ/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_al-kuwait_vs_al-fahaheel",
-      "deporte": "Fútbol",
-      "liga": "KUWAIT: Emir Cup",
-      "fecha_local": "2026-12-24",
-      "hora_local": "12:45",
-      "estado": "Programado",
-      "equipo_local": "Al Kuwait",
-      "equipo_visitante": "Al Fahaheel",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "rkrwYL3m",
-      "url": "http://m.flashscore.com.ve/partido/rkrwYL3m/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_al-taawun_vs_military-union",
-      "deporte": "Fútbol",
-      "liga": "LIBIA: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Al Taawun",
-      "equipo_visitante": "Military Union",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "EFTvn5Qq",
-      "url": "http://m.flashscore.com.ve/partido/EFTvn5Qq/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_darnes_vs_al-akhdar",
-      "deporte": "Fútbol",
-      "liga": "LIBIA: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Darnes",
-      "equipo_visitante": "Al Akhdar",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "MuXnpqed",
-      "url": "http://m.flashscore.com.ve/partido/MuXnpqed/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_al-ahly-tripoli_vs_al-madina",
-      "deporte": "Fútbol",
-      "liga": "LIBIA: Premier League",
-      "fecha_local": "2026-12-24",
+      "liga": "INDIA: IWL Femenina",
+      "fecha_local": "2026-12-25",
       "hora_local": "09:30",
       "estado": "Programado",
-      "equipo_local": "Al Ahly Tripoli",
-      "equipo_visitante": "Al Madina",
+      "equipo_local": "HOPS F",
+      "equipo_visitante": "Kickstart F",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -2766,270 +2706,18 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "0nKqSkID",
-      "url": "http://m.flashscore.com.ve/partido/0nKqSkID/?d=0"
+      "mid": "x20Yn24K",
+      "url": "http://m.flashscore.com.ve/partido/x20Yn24K/?d=0"
     },
     {
-      "match_slug": "2026-12-24_al-tahaddi_vs_al-batnan",
+      "match_slug": "2026-12-25_al-shorta_vs_al-quwa-al-jawiya",
       "deporte": "Fútbol",
-      "liga": "LIBIA: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "12:00",
-      "estado": "Programado",
-      "equipo_local": "Al Tahaddi",
-      "equipo_visitante": "Al Batnan",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "ln5i8esn",
-      "url": "http://m.flashscore.com.ve/partido/ln5i8esn/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_bakaridjan_vs_cs-bamako",
-      "deporte": "Fútbol",
-      "liga": "MALI: Premiere Division",
-      "fecha_local": "2026-12-24",
-      "hora_local": "12:00",
-      "estado": "Programado",
-      "equipo_local": "Bakaridjan",
-      "equipo_visitante": "CS Bamako",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "GIprBui2",
-      "url": "http://m.flashscore.com.ve/partido/GIprBui2/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_djoliba_vs_as-kayes",
-      "deporte": "Fútbol",
-      "liga": "MALI: Premiere Division",
-      "fecha_local": "2026-12-24",
-      "hora_local": "12:00",
-      "estado": "Programado",
-      "equipo_local": "Djoliba",
-      "equipo_visitante": "AS Kayes",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "QBM7R0yq",
-      "url": "http://m.flashscore.com.ve/partido/QBM7R0yq/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_raja-casablanca_vs_wydad",
-      "deporte": "Fútbol",
-      "liga": "MARRUECOS: Botola Pro",
-      "fecha_local": "2026-12-24",
-      "hora_local": "14:00",
-      "estado": "Programado",
-      "equipo_local": "Raja Casablanca",
-      "equipo_visitante": "Wydad AC",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "E7LVDH8b",
-      "url": "http://m.flashscore.com.ve/partido/E7LVDH8b/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_renaissance_vs_aigles-du-congo",
-      "deporte": "Fútbol",
-      "liga": "RD CONGO: Ligue 1",
-      "fecha_local": "2026-12-24",
-      "hora_local": "10:00",
-      "estado": "Programado",
-      "equipo_local": "FC Renaissance",
-      "equipo_visitante": "Aigles du Congo",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "zNyc2fZp",
-      "url": "http://m.flashscore.com.ve/partido/zNyc2fZp/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_al-hilal-manaqil_vs_al-shabab-al-managil",
-      "deporte": "Fútbol",
-      "liga": "SUDÁN: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "10:00",
-      "estado": "Programado",
-      "equipo_local": "Al Hilal Manaqil",
-      "equipo_visitante": "Al Shabab Al Managil",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "nXH9Gbfd",
-      "url": "http://m.flashscore.com.ve/partido/nXH9Gbfd/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_al-merreikh-obeid_vs_umm-mughad",
-      "deporte": "Fútbol",
-      "liga": "SUDÁN: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "10:00",
-      "estado": "Programado",
-      "equipo_local": "Al Merreikh Obeid",
-      "equipo_visitante": "Umm Mughad",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "AmhUzTuB",
-      "url": "http://m.flashscore.com.ve/partido/AmhUzTuB/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_merikh-kosti_vs_rabita-kosti",
-      "deporte": "Fútbol",
-      "liga": "SUDÁN: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "10:00",
-      "estado": "Programado",
-      "equipo_local": "Merikh Kosti",
-      "equipo_visitante": "Rabita Kosti",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "EJJ1IKPq",
-      "url": "http://m.flashscore.com.ve/partido/EJJ1IKPq/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_zamala-ruwaba_vs_madani",
-      "deporte": "Fútbol",
-      "liga": "SUDÁN: Premier League",
-      "fecha_local": "2026-12-24",
-      "hora_local": "10:00",
-      "estado": "Programado",
-      "equipo_local": "Zamala Ruwaba",
-      "equipo_visitante": "Madani",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "2NlMxkBb",
-      "url": "http://m.flashscore.com.ve/partido/2NlMxkBb/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_pattani_vs_chonburi",
-      "deporte": "Fútbol",
-      "liga": "TAILANDIA: Thai League 1",
-      "fecha_local": "2026-12-24",
+      "liga": "IRAK: Stars League",
+      "fecha_local": "2026-12-25",
       "hora_local": "07:00",
       "estado": "Programado",
-      "equipo_local": "Pattani",
-      "equipo_visitante": "Chonburi",
+      "equipo_local": "Al Shorta",
+      "equipo_visitante": "Al Quwa Al Jawiya",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -3046,18 +2734,298 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "WSLNwW33",
-      "url": "http://m.flashscore.com.ve/partido/WSLNwW33/?d=0"
+      "mid": "lr3Zj0rm",
+      "url": "http://m.flashscore.com.ve/partido/lr3Zj0rm/?d=0"
     },
     {
-      "match_slug": "2026-12-24_lamphun-warrior_vs_ratchaburi",
+      "match_slug": "2026-12-25_al-naft_vs_ghaz-al-shamal",
       "deporte": "Fútbol",
-      "liga": "TAILANDIA: Thai League 1",
-      "fecha_local": "2026-12-24",
+      "liga": "IRAK: Stars League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:30",
+      "estado": "Programado",
+      "equipo_local": "Al Naft",
+      "equipo_visitante": "Ghaz Al Shamal",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "UL4kmIsC",
+      "url": "http://m.flashscore.com.ve/partido/UL4kmIsC/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-zawraa_vs_al-karma",
+      "deporte": "Fútbol",
+      "liga": "IRAK: Stars League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "09:30",
+      "estado": "Programado",
+      "equipo_local": "Al Zawraa",
+      "equipo_visitante": "Al Karma",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "zLWMU9Rp",
+      "url": "http://m.flashscore.com.ve/partido/zLWMU9Rp/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-minaa_vs_al-golan",
+      "deporte": "Fútbol",
+      "liga": "IRAK: Stars League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "11:00",
+      "estado": "Programado",
+      "equipo_local": "Al Minaa",
+      "equipo_visitante": "Al Golan",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "Me1skvDa",
+      "url": "http://m.flashscore.com.ve/partido/Me1skvDa/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_nassaji-mazandaran_vs_sanat-naft",
+      "deporte": "Fútbol",
+      "liga": "IRÁN: Persian Gulf Pro League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "07:30",
+      "estado": "Programado",
+      "equipo_local": "Nassaji Mazandaran",
+      "equipo_visitante": "Sanat-Naft",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "ppXXSTN9",
+      "url": "http://m.flashscore.com.ve/partido/ppXXSTN9/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_persepolis_vs_chadormalu",
+      "deporte": "Fútbol",
+      "liga": "IRÁN: Persian Gulf Pro League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:45",
+      "estado": "Programado",
+      "equipo_local": "Persepolis",
+      "equipo_visitante": "Chadormalu",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "IcVuR7hM",
+      "url": "http://m.flashscore.com.ve/partido/IcVuR7hM/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_foolad_vs_gol-gohar",
+      "deporte": "Fútbol",
+      "liga": "IRÁN: Persian Gulf Pro League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "09:30",
+      "estado": "Programado",
+      "equipo_local": "Foolad",
+      "equipo_visitante": "Gol Gohar",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "SWGBLoGq",
+      "url": "http://m.flashscore.com.ve/partido/SWGBLoGq/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_m-kiryat-ata-bialik_vs_nahariya",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: Liga Alef Norte",
+      "fecha_local": "2026-12-25",
+      "hora_local": null,
+      "estado": "En Vivo",
+      "equipo_local": "M. Kiryat Ata-Bialik",
+      "equipo_visitante": "Nahariya",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "MR1yCN2T",
+      "url": "http://m.flashscore.com.ve/partido/MR1yCN2T/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_h-migdal-haemek_vs_ms-tira",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: Liga Alef Norte",
+      "fecha_local": "2026-12-25",
+      "hora_local": "06:30",
+      "estado": "Programado",
+      "equipo_local": "H. Migdal HaEmek",
+      "equipo_visitante": "MS Tira",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "lE3TDqYG",
+      "url": "http://m.flashscore.com.ve/partido/lE3TDqYG/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_hapoel-ihud-bnei-jatt_vs_ironi-baka",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: Liga Alef Norte",
+      "fecha_local": "2026-12-25",
+      "hora_local": "07:00",
+      "estado": "Programado",
+      "equipo_local": "Hapoel Ihud Bnei Jatt",
+      "equipo_visitante": "Ironi Baka",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "hUr1SrmA",
+      "url": "http://m.flashscore.com.ve/partido/hUr1SrmA/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_maccabi-nujeidat-ahmad_vs_hapoel-karmiel",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: Liga Alef Norte",
+      "fecha_local": "2026-12-25",
+      "hora_local": "07:00",
+      "estado": "Programado",
+      "equipo_local": "Maccabi Nujeidat Ahmad",
+      "equipo_visitante": "Hapoel Karmiel",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "hAh761Qj",
+      "url": "http://m.flashscore.com.ve/partido/hAh761Qj/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_hapoel-bnei-musmus_vs_tzeirey-tamra",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: Liga Alef Norte",
+      "fecha_local": "2026-12-25",
       "hora_local": "08:00",
       "estado": "Programado",
-      "equipo_local": "Lamphun Warrior",
-      "equipo_visitante": "Ratchaburi",
+      "equipo_local": "Hapoel Bnei Musmus",
+      "equipo_visitante": "Tzeirey Tamra",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -3074,74 +3042,18 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "vgPVyAYF",
-      "url": "http://m.flashscore.com.ve/partido/vgPVyAYF/?d=0"
+      "mid": "vos9QMHM",
+      "url": "http://m.flashscore.com.ve/partido/vos9QMHM/?d=0"
     },
     {
-      "match_slug": "2026-12-24_dodoma-jiji_vs_young-africans",
+      "match_slug": "2026-12-25_h-marmorek_vs_jerusalem",
       "deporte": "Fútbol",
-      "liga": "TANZANIA: Ligi Kuu Bara",
-      "fecha_local": "2026-12-24",
-      "hora_local": "13:30",
-      "estado": "Programado",
-      "equipo_local": "Dodoma Jiji",
-      "equipo_visitante": "Young Africans",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "C0xO0Xz1",
-      "url": "http://m.flashscore.com.ve/partido/C0xO0Xz1/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_olympique-beja_vs_cs-sfaxien",
-      "deporte": "Fútbol",
-      "liga": "TÚNEZ: Ligue 1",
-      "fecha_local": "2026-12-24",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Olympique Beja",
-      "equipo_visitante": "CS Sfaxien",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "A7l1oFde",
-      "url": "http://m.flashscore.com.ve/partido/A7l1oFde/?d=0"
-    },
-    {
-      "match_slug": "2026-12-24_gaziantep_vs_balikesirspor",
-      "deporte": "Fútbol",
-      "liga": "TURQUÍA: Copa -",
-      "fecha_local": "2026-12-24",
+      "liga": "ISRAEL: Liga Alef Sur",
+      "fecha_local": "2026-12-25",
       "hora_local": "06:00",
       "estado": "Programado",
-      "equipo_local": "Gaziantep",
-      "equipo_visitante": "Balikesirspor",
+      "equipo_local": "H. Marmorek",
+      "equipo_visitante": "Jerusalem FC",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -3158,18 +3070,102 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "vylYXEPF",
-      "url": "http://m.flashscore.com.ve/partido/vylYXEPF/?d=0"
+      "mid": "dGACu38T",
+      "url": "http://m.flashscore.com.ve/partido/dGACu38T/?d=0"
     },
     {
-      "match_slug": "2026-12-24_keciorengucu_vs_kocaelispor",
+      "match_slug": "2026-12-25_nordia-jerusalem_vs_hapoel-sderot",
       "deporte": "Fútbol",
-      "liga": "TURQUÍA: Copa -",
-      "fecha_local": "2026-12-24",
+      "liga": "ISRAEL: Liga Alef Sur",
+      "fecha_local": "2026-12-25",
+      "hora_local": "06:00",
+      "estado": "Programado",
+      "equipo_local": "Nordia Jerusalem",
+      "equipo_visitante": "Hapoel Sderot",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "SIixdOhA",
+      "url": "http://m.flashscore.com.ve/partido/SIixdOhA/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_shimshon-tel-aviv_vs_h-herzliya",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: Liga Alef Sur",
+      "fecha_local": "2026-12-25",
+      "hora_local": "06:30",
+      "estado": "Programado",
+      "equipo_local": "Shimshon Tel Aviv",
+      "equipo_visitante": "H. Herzliya",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "Sb1rzsWj",
+      "url": "http://m.flashscore.com.ve/partido/Sb1rzsWj/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_holon-yermiyahu_vs_ironi-beit-shemesh",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: Liga Alef Sur",
+      "fecha_local": "2026-12-25",
+      "hora_local": "06:40",
+      "estado": "Programado",
+      "equipo_local": "Holon Yermiyahu",
+      "equipo_visitante": "Ironi Beit Shemesh",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "Gx1AUqbn",
+      "url": "http://m.flashscore.com.ve/partido/Gx1AUqbn/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_h-ironi-rishon_vs_h-petah-tikva",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: State Cup",
+      "fecha_local": "2026-12-25",
       "hora_local": "08:00",
       "estado": "Programado",
-      "equipo_local": "Keciorengucu",
-      "equipo_visitante": "Kocaelispor",
+      "equipo_local": "H. Ironi Rishon",
+      "equipo_visitante": "H. Petah Tikva",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -3186,18 +3182,186 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "0OwaylW7",
-      "url": "http://m.flashscore.com.ve/partido/0OwaylW7/?d=0"
+      "mid": "Aybz1F3C",
+      "url": "http://m.flashscore.com.ve/partido/Aybz1F3C/?d=0"
     },
     {
-      "match_slug": "2026-12-24_goztepe_vs_corum",
+      "match_slug": "2026-12-25_hapoel-jerusalem_vs_hapoel-haifa",
       "deporte": "Fútbol",
-      "liga": "TURQUÍA: Copa -",
-      "fecha_local": "2026-12-24",
+      "liga": "ISRAEL: State Cup",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "Hapoel Jerusalem",
+      "equipo_visitante": "Hapoel Haifa",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "UyuCFZZ2",
+      "url": "http://m.flashscore.com.ve/partido/UyuCFZZ2/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_hapoel-kfar-shalem_vs_hapoel-afula",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: State Cup",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "Hapoel Kfar Shalem",
+      "equipo_visitante": "Hapoel Afula",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "Yoc7FEI5",
+      "url": "http://m.flashscore.com.ve/partido/Yoc7FEI5/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_ironi-modiin_vs_hap-ramat-gan",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: State Cup",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "Ironi Modiin",
+      "equipo_visitante": "Hap. Ramat Gan",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "h8eiJdJt",
+      "url": "http://m.flashscore.com.ve/partido/h8eiJdJt/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_kiryat-yam_vs_kiryat-shmona",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: State Cup",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "Kiryat Yam",
+      "equipo_visitante": "Kiryat Shmona",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "QLDtHRgA",
+      "url": "http://m.flashscore.com.ve/partido/QLDtHRgA/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_ms-kafr-qasim_vs_maccabi-petah-tikva",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: State Cup",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "MS Kafr Qasim",
+      "equipo_visitante": "Maccabi Petah Tikva",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "tC0FDhmI",
+      "url": "http://m.flashscore.com.ve/partido/tC0FDhmI/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_netanya_vs_h-kfar-saba",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: State Cup",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "Netanya",
+      "equipo_visitante": "H. Kfar Saba",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "xOaS2yZa",
+      "url": "http://m.flashscore.com.ve/partido/xOaS2yZa/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-ramtha_vs_al-wehdat",
+      "deporte": "Fútbol",
+      "liga": "JORDANIA: Premier League",
+      "fecha_local": "2026-12-25",
       "hora_local": "10:00",
       "estado": "Programado",
-      "equipo_local": "Göztepe",
-      "equipo_visitante": "Corum",
+      "equipo_local": "Al Ramtha",
+      "equipo_visitante": "Al Wehdat",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -3214,18 +3378,102 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "dfT5nEv9",
-      "url": "http://m.flashscore.com.ve/partido/dfT5nEv9/?d=0"
+      "mid": "KviaJmbc",
+      "url": "http://m.flashscore.com.ve/partido/KviaJmbc/?d=0"
     },
     {
-      "match_slug": "2026-12-24_trabzonspor_vs_sebat-spor-kulubu",
+      "match_slug": "2026-12-25_al-sharara_vs_al-nasr",
       "deporte": "Fútbol",
-      "liga": "TURQUÍA: Copa -",
-      "fecha_local": "2026-12-24",
+      "liga": "LIBIA: Premier League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "09:30",
+      "estado": "Programado",
+      "equipo_local": "Al Sharara",
+      "equipo_visitante": "Al-Nasr",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "z33a6ZBb",
+      "url": "http://m.flashscore.com.ve/partido/z33a6ZBb/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-watan_vs_al-majd",
+      "deporte": "Fútbol",
+      "liga": "LIBIA: Premier League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "09:30",
+      "estado": "Programado",
+      "equipo_local": "Al Watan",
+      "equipo_visitante": "Al Majd",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "2aS2yFCO",
+      "url": "http://m.flashscore.com.ve/partido/2aS2yFCO/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_assabah_vs_al-ittihad",
+      "deporte": "Fútbol",
+      "liga": "LIBIA: Premier League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "11:00",
+      "estado": "Programado",
+      "equipo_local": "Assabah",
+      "equipo_visitante": "Al Ittihad",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "pWPJgdSh",
+      "url": "http://m.flashscore.com.ve/partido/pWPJgdSh/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-ahly-benghazi_vs_al-sadaqa",
+      "deporte": "Fútbol",
+      "liga": "LIBIA: Premier League",
+      "fecha_local": "2026-12-25",
       "hora_local": "12:00",
       "estado": "Programado",
-      "equipo_local": "Trabzonspor",
-      "equipo_visitante": "Sebat Spor Kulubu",
+      "equipo_local": "Al Ahly Benghazi",
+      "equipo_visitante": "Al Sadaqa",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -3242,18 +3490,18 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "6NkQZze3",
-      "url": "http://m.flashscore.com.ve/partido/6NkQZze3/?d=0"
+      "mid": "KWMt6QHF",
+      "url": "http://m.flashscore.com.ve/partido/KWMt6QHF/?d=0"
     },
     {
-      "match_slug": "2026-12-24_besiktas_vs_eskisehirspor",
+      "match_slug": "2026-12-25_kawkab-marrakech_vs_fus-rabat",
       "deporte": "Fútbol",
-      "liga": "TURQUÍA: Copa -",
-      "fecha_local": "2026-12-24",
-      "hora_local": "13:30",
+      "liga": "MARRUECOS: Botola Pro",
+      "fecha_local": "2026-12-25",
+      "hora_local": "12:00",
       "estado": "Programado",
-      "equipo_local": "Beşiktaş",
-      "equipo_visitante": "Eskisehirspor",
+      "equipo_local": "Kawkab Marrakech",
+      "equipo_visitante": "FUS Rabat",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -3270,18 +3518,18 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "IokYx17C",
-      "url": "http://m.flashscore.com.ve/partido/IokYx17C/?d=0"
+      "mid": "MXOwCewB",
+      "url": "http://m.flashscore.com.ve/partido/MXOwCewB/?d=0"
     },
     {
-      "match_slug": "2026-12-24_green-buffaloes_vs_kabwe",
+      "match_slug": "2026-12-25_douane_vs_police",
       "deporte": "Fútbol",
-      "liga": "ZAMBIA: Super League",
-      "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
-      "equipo_local": "Green Buffaloes",
-      "equipo_visitante": "Kabwe",
+      "liga": "MAURITANIA: Ligue 1",
+      "fecha_local": "2026-12-25",
+      "hora_local": "13:00",
+      "estado": "Programado",
+      "equipo_local": "Douane",
+      "equipo_visitante": "Police",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -3298,18 +3546,18 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "YLHkWvrC",
-      "url": "http://m.flashscore.com.ve/partido/YLHkWvrC/?d=0"
+      "mid": "GdR83xuf",
+      "url": "http://m.flashscore.com.ve/partido/GdR83xuf/?d=0"
     },
     {
-      "match_slug": "2026-12-24_makeni-all-stars_vs_trident",
+      "match_slug": "2026-12-25_gendrim_vs_nouakchott-king-s",
       "deporte": "Fútbol",
-      "liga": "ZAMBIA: Super League",
-      "fecha_local": "2026-12-24",
-      "hora_local": null,
-      "estado": "En Vivo",
-      "equipo_local": "Makeni All Stars",
-      "equipo_visitante": "Trident",
+      "liga": "MAURITANIA: Ligue 1",
+      "fecha_local": "2026-12-25",
+      "hora_local": "15:50",
+      "estado": "Programado",
+      "equipo_local": "Gendrim",
+      "equipo_visitante": "Nouakchott King's",
       "cuotas_1x2": {
         "local_1": null,
         "empate_x": null,
@@ -3326,8 +3574,400 @@
         "goles_visitante_ultimos_5": null,
         "h2h_resumen": null
       },
-      "mid": "x05zhRTi",
-      "url": "http://m.flashscore.com.ve/partido/x05zhRTi/?d=0"
+      "mid": "84qG1G96",
+      "url": "http://m.flashscore.com.ve/partido/84qG1G96/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_ayeyawady_vs_shan",
+      "deporte": "Fútbol",
+      "liga": "MYANMAR: M League",
+      "fecha_local": "2026-12-25",
+      "hora_local": null,
+      "estado": "En Vivo",
+      "equipo_local": "Ayeyawady",
+      "equipo_visitante": "Shan Utd",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "SvVT9Ltf",
+      "url": "http://m.flashscore.com.ve/partido/SvVT9Ltf/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-shabab_vs_majees",
+      "deporte": "Fútbol",
+      "liga": "OMÁN: Sultan Cup",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:45",
+      "estado": "Programado",
+      "equipo_local": "Al Shabab",
+      "equipo_visitante": "Majees SC",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "ILgvFjG6",
+      "url": "http://m.flashscore.com.ve/partido/ILgvFjG6/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-nasr_vs_fanja",
+      "deporte": "Fútbol",
+      "liga": "OMÁN: Sultan Cup",
+      "fecha_local": "2026-12-25",
+      "hora_local": "11:45",
+      "estado": "Programado",
+      "equipo_local": "Al Nasr",
+      "equipo_visitante": "Fanja SC",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "dWvYzYxQ",
+      "url": "http://m.flashscore.com.ve/partido/dWvYzYxQ/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-ittihad-aleppo_vs_damascus-al-ahli",
+      "deporte": "Fútbol",
+      "liga": "SIRIA: Premier League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "Al Ittihad Aleppo",
+      "equipo_visitante": "Damascus Al Ahli",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "bu9pAhzg",
+      "url": "http://m.flashscore.com.ve/partido/bu9pAhzg/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-karamah_vs_al-shorta",
+      "deporte": "Fútbol",
+      "liga": "SIRIA: Premier League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "Al Karamah",
+      "equipo_visitante": "Al Shorta",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "CpO74l4U",
+      "url": "http://m.flashscore.com.ve/partido/CpO74l4U/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-nawaeir_vs_foutoua",
+      "deporte": "Fútbol",
+      "liga": "SIRIA: Premier League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "Al Nawaeir",
+      "equipo_visitante": "Foutoua",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "jF5xCE5t",
+      "url": "http://m.flashscore.com.ve/partido/jF5xCE5t/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_al-wahda_vs_horriya",
+      "deporte": "Fútbol",
+      "liga": "SIRIA: Premier League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "Al Wahda",
+      "equipo_visitante": "Horriya",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "vJA06AZH",
+      "url": "http://m.flashscore.com.ve/partido/vJA06AZH/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_hottin_vs_al-taliya",
+      "deporte": "Fútbol",
+      "liga": "SIRIA: Premier League",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "Hottin",
+      "equipo_visitante": "Al Taliya",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "65Ch8W45",
+      "url": "http://m.flashscore.com.ve/partido/65Ch8W45/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_chainat_vs_police-tero",
+      "deporte": "Fútbol",
+      "liga": "TAILANDIA: Thai League 2",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "Chainat",
+      "equipo_visitante": "Police Tero",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "bi9aB5st",
+      "url": "http://m.flashscore.com.ve/partido/bi9aB5st/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_valkyrie-f_vs_taipei-f",
+      "deporte": "Fútbol",
+      "liga": "TAIWÁN: Mulan Football League Femenina",
+      "fecha_local": "2026-12-25",
+      "hora_local": "00:30",
+      "estado": "Programado",
+      "equipo_local": "Valkyrie F",
+      "equipo_visitante": "AC Taipei F",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "lYFjZRXH",
+      "url": "http://m.flashscore.com.ve/partido/lYFjZRXH/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_singida-black-stars_vs_tra",
+      "deporte": "Fútbol",
+      "liga": "TANZANIA: Ligi Kuu Bara",
+      "fecha_local": "2026-12-25",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Singida Black Stars",
+      "equipo_visitante": "TRA United",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "4zZF2g6l",
+      "url": "http://m.flashscore.com.ve/partido/4zZF2g6l/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_ca-bizertin_vs_ps-sakiet-eddaier",
+      "deporte": "Fútbol",
+      "liga": "TÚNEZ: Ligue 1",
+      "fecha_local": "2026-12-25",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "CA Bizertin",
+      "equipo_visitante": "PS Sakiet Eddaier",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "z5nmE4Wb",
+      "url": "http://m.flashscore.com.ve/partido/z5nmE4Wb/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_stade-tunisien_vs_js-omrane",
+      "deporte": "Fútbol",
+      "liga": "TÚNEZ: Ligue 1",
+      "fecha_local": "2026-12-25",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Stade Tunisien",
+      "equipo_visitante": "JS Omrane",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "tpb2AMVN",
+      "url": "http://m.flashscore.com.ve/partido/tpb2AMVN/?d=0"
+    },
+    {
+      "match_slug": "2026-12-25_cong-an-ha-noi_vs_bac-ninh",
+      "deporte": "Fútbol",
+      "liga": "VIETNAM: V.League 1",
+      "fecha_local": "2026-12-25",
+      "hora_local": "08:15",
+      "estado": "Programado",
+      "equipo_local": "Cong An Ha Noi",
+      "equipo_visitante": "Bac Ninh",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "8rC1tG5s",
+      "url": "http://m.flashscore.com.ve/partido/8rC1tG5s/?d=0"
     }
   ]
 }
