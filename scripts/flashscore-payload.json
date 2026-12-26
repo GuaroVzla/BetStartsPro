@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-26",
   "dia": "hoy",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-26T13:19:52-04:00",
-  "total_partidos": 326,
+  "capturado_en": "2026-12-26T17:24:30-04:00",
+  "total_partidos": 325,
   "partidos": [
     {
       "match_slug": "2026-12-26_aston-villa_vs_leeds",
@@ -344,51 +344,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 9,
+        "posicion_local": 8,
         "posicion_visitante": 4,
         "tabla_local": {
-          "jugados": 16,
+          "jugados": 17,
           "ganados": 6,
-          "empates": 6,
+          "empates": 7,
           "perdidos": 4,
-          "goles_favor": 22,
-          "goles_contra": 16,
-          "puntos": 24
+          "goles_favor": 23,
+          "goles_contra": 17,
+          "puntos": 25
         },
         "tabla_visitante": {
-          "jugados": 16,
+          "jugados": 17,
           "ganados": 8,
-          "empates": 5,
+          "empates": 6,
           "perdidos": 3,
-          "goles_favor": 23,
-          "goles_contra": 16,
-          "puntos": 29
+          "goles_favor": 24,
+          "goles_contra": 17,
+          "puntos": 30
         },
         "racha_local_ultimos_5": [
+          "E",
           "D",
           "V",
           "V",
-          "E",
-          "V"
+          "E"
         ],
         "racha_visitante_ultimos_5": [
+          "E",
           "V",
           "V",
           "E",
-          "D",
           "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 9,
-          "contra": 5,
+          "favor": 7,
+          "contra": 4,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 7,
-          "contra": 8,
+          "favor": 8,
+          "contra": 6,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Hull 2-0 Liverpool; Liverpool 5-1 Hull; Hull 1-0 Liverpool"
+        "h2h_resumen": "Últimos 3 H2H: Hull 1-1 Liverpool; Hull 2-0 Liverpool; Liverpool 5-1 Hull"
       },
       "mid": "hxTNa4T7",
       "url": "http://m.flashscore.com.ve/partido/hxTNa4T7/?d=0"
@@ -398,8 +398,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Premier League",
       "fecha_local": "2026-12-26",
-      "hora_local": "16:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Newcastle",
       "equipo_visitante": "Manchester City",
       "cuotas_1x2": {
@@ -408,7 +408,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 8,
+        "posicion_local": 9,
         "posicion_visitante": 20,
         "tabla_local": {
           "jugados": 16,
@@ -1230,8 +1230,8 @@
       "deporte": "Fútbol",
       "liga": "ARGELIA: Ligue 1",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:00",
+      "estado": "Programado",
       "equipo_local": "Belouizdad",
       "equipo_visitante": "Olympique Akbou",
       "cuotas_1x2": {
@@ -1243,48 +1243,48 @@
         "posicion_local": 4,
         "posicion_visitante": 3,
         "tabla_local": {
-          "jugados": 10,
-          "ganados": 6,
-          "empates": 3,
-          "perdidos": 1,
-          "goles_favor": 14,
-          "goles_contra": 9,
-          "puntos": 21
-        },
-        "tabla_visitante": {
-          "jugados": 12,
+          "jugados": 11,
           "ganados": 7,
           "empates": 3,
-          "perdidos": 2,
-          "goles_favor": 15,
-          "goles_contra": 7,
+          "perdidos": 1,
+          "goles_favor": 16,
+          "goles_contra": 10,
+          "puntos": 24
+        },
+        "tabla_visitante": {
+          "jugados": 13,
+          "ganados": 7,
+          "empates": 3,
+          "perdidos": 3,
+          "goles_favor": 16,
+          "goles_contra": 9,
           "puntos": 24
         },
         "racha_local_ultimos_5": [
+          "V",
           "E",
           "V",
           "V",
-          "D",
-          "V"
+          "D"
         ],
         "racha_visitante_ultimos_5": [
+          "D",
           "V",
           "V",
           "V",
-          "V",
-          "E"
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 13,
-          "contra": 5,
+          "favor": 9,
+          "contra": 6,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 6,
-          "contra": 1,
+          "favor": 7,
+          "contra": 3,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Olympique Akbou 0-1 Belouizdad; Belouizdad 3-2 Olympique Akbou; Olympique Akbou 0-0 Belouizdad"
+        "h2h_resumen": "Últimos 3 H2H: Belouizdad 2-1 Olympique Akbou; Olympique Akbou 0-1 Belouizdad; Belouizdad 3-2 Olympique Akbou"
       },
       "mid": "vil9LuWa",
       "url": "http://m.flashscore.com.ve/partido/vil9LuWa/?d=0"
@@ -1999,7 +1999,7 @@
       "liga": "BÉLGICA: Jupiler Pro League",
       "fecha_local": "2026-12-26",
       "hora_local": "13:15",
-      "estado": "En Vivo",
+      "estado": "Programado",
       "equipo_local": "Leuven",
       "equipo_visitante": "Westerlo",
       "cuotas_1x2": {
@@ -2009,50 +2009,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 14,
-        "posicion_visitante": 12,
+        "posicion_visitante": 11,
         "tabla_local": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 4,
-          "empates": 4,
+          "empates": 5,
           "perdidos": 7,
           "goles_favor": 16,
           "goles_contra": 21,
-          "puntos": 16
+          "puntos": 17
         },
         "tabla_visitante": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 5,
-          "empates": 2,
+          "empates": 3,
           "perdidos": 8,
           "goles_favor": 30,
           "goles_contra": 37,
-          "puntos": 17
+          "puntos": 18
         },
         "racha_local_ultimos_5": [
+          "E",
           "D",
           "V",
           "V",
-          "E",
-          "D"
+          "E"
         ],
         "racha_visitante_ultimos_5": [
+          "E",
           "V",
-          "D",
           "D",
           "D",
           "D"
         ],
         "goles_local_ultimos_5": {
           "favor": 6,
-          "contra": 5,
+          "contra": 4,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 6,
-          "contra": 10,
+          "contra": 9,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Westerlo 3-3 Leuven; Leuven 0-2 Westerlo; Leuven 0-1 Westerlo"
+        "h2h_resumen": "Últimos 3 H2H: Leuven 0-0 Westerlo; Westerlo 3-3 Leuven; Leuven 0-2 Westerlo"
       },
       "mid": "61Y88i86",
       "url": "http://m.flashscore.com.ve/partido/61Y88i86/?d=0"
@@ -2062,8 +2062,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Jupiler Pro League",
       "fecha_local": "2026-12-26",
-      "hora_local": "15:45",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "RAAL La Louviere",
       "equipo_visitante": "Beveren",
       "cuotas_1x2": {
@@ -2126,8 +2126,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Jupiler Pro League",
       "fecha_local": "2026-12-26",
-      "hora_local": "15:45",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "St. Lieja",
       "equipo_visitante": "Royale Union SG",
       "cuotas_1x2": {
@@ -2200,51 +2200,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 12,
+        "posicion_local": 11,
         "posicion_visitante": 4,
         "tabla_local": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 4,
-          "empates": 5,
+          "empates": 6,
           "perdidos": 4,
           "goles_favor": 9,
           "goles_contra": 13,
-          "puntos": 17
+          "puntos": 18
         },
         "tabla_visitante": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 7,
-          "empates": 3,
+          "empates": 4,
           "perdidos": 3,
           "goles_favor": 14,
           "goles_contra": 7,
-          "puntos": 24
+          "puntos": 25
         },
         "racha_local_ultimos_5": [
           "E",
+          "E",
           "D",
           "E",
-          "V",
           "V"
         ],
         "racha_visitante_ultimos_5": [
+          "E",
           "V",
           "E",
           "D",
-          "V",
           "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 4,
+          "favor": 3,
           "contra": 4,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 3,
+          "favor": 2,
           "contra": 1,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: AS Cotonou 2-0 Bani Ganse; Bani Ganse 0-0 AS Cotonou; Bani Ganse 0-0 AS Cotonou"
+        "h2h_resumen": "Últimos 3 H2H: AS Cotonou 0-0 Bani Ganse; AS Cotonou 2-0 Bani Ganse; Bani Ganse 0-0 AS Cotonou"
       },
       "mid": "4K62DSkl",
       "url": "http://m.flashscore.com.ve/partido/4K62DSkl/?d=0"
@@ -2265,50 +2265,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 16,
-        "posicion_visitante": 8,
+        "posicion_visitante": 7,
         "tabla_local": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 3,
-          "empates": 3,
+          "empates": 4,
           "perdidos": 7,
-          "goles_favor": 14,
-          "goles_contra": 17,
-          "puntos": 12
+          "goles_favor": 15,
+          "goles_contra": 18,
+          "puntos": 13
         },
         "tabla_visitante": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 4,
-          "empates": 6,
+          "empates": 7,
           "perdidos": 3,
-          "goles_favor": 13,
-          "goles_contra": 12,
-          "puntos": 18
+          "goles_favor": 14,
+          "goles_contra": 13,
+          "puntos": 19
         },
         "racha_local_ultimos_5": [
           "E",
-          "V",
-          "E",
-          "E",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
           "E",
           "V",
-          "V",
+          "E",
           "E"
         ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "V",
+          "E",
+          "V",
+          "V"
+        ],
         "goles_local_ultimos_5": {
-          "favor": 8,
-          "contra": 6,
+          "favor": 9,
+          "contra": 4,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 6,
-          "contra": 2,
+          "favor": 7,
+          "contra": 3,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Ayema 2-1 Djeffa; Djeffa 0-1 Ayema; Ayema 1-1 Djeffa"
+        "h2h_resumen": "Últimos 3 H2H: Djeffa 1-1 Ayema; Ayema 2-1 Djeffa; Djeffa 0-1 Ayema"
       },
       "mid": "YyGWIlSQ",
       "url": "http://m.flashscore.com.ve/partido/YyGWIlSQ/?d=0"
@@ -2329,117 +2329,53 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 18,
-        "posicion_visitante": 3,
+        "posicion_visitante": 2,
         "tabla_local": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 0,
           "empates": 4,
-          "perdidos": 9,
+          "perdidos": 10,
           "goles_favor": 4,
-          "goles_contra": 20,
+          "goles_contra": 21,
           "puntos": 4
         },
         "tabla_visitante": {
-          "jugados": 13,
-          "ganados": 7,
+          "jugados": 14,
+          "ganados": 8,
           "empates": 3,
           "perdidos": 3,
-          "goles_favor": 23,
+          "goles_favor": 24,
           "goles_contra": 10,
-          "puntos": 24
+          "puntos": 27
         },
         "racha_local_ultimos_5": [
+          "D",
           "E",
           "D",
           "D",
-          "D",
-          "E"
+          "D"
         ],
         "racha_visitante_ultimos_5": [
+          "V",
           "D",
           "V",
           "V",
-          "D",
-          "V"
+          "D"
         ],
         "goles_local_ultimos_5": {
           "favor": 1,
-          "contra": 9,
+          "contra": 10,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 8,
+          "favor": 6,
           "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Cavaliers 2-1 Dragons; Dragons 3-1 Cavaliers; Dragons 3-1 Cavaliers"
+        "h2h_resumen": "Últimos 3 H2H: Dragons 0-1 Cavaliers; Cavaliers 2-1 Dragons; Dragons 3-1 Cavaliers"
       },
       "mid": "rV7I9pkD",
       "url": "http://m.flashscore.com.ve/partido/rV7I9pkD/?d=0"
-    },
-    {
-      "match_slug": "2026-12-26_loto_vs_as-sobemap",
-      "deporte": "Fútbol",
-      "liga": "BENÍN: Ligue 1",
-      "fecha_local": "2026-12-26",
-      "hora_local": "11:00",
-      "estado": "Programado",
-      "equipo_local": "FC Loto",
-      "equipo_visitante": "AS Sobemap",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 14,
-        "posicion_visitante": 11,
-        "tabla_local": {
-          "jugados": 13,
-          "ganados": 3,
-          "empates": 6,
-          "perdidos": 4,
-          "goles_favor": 11,
-          "goles_contra": 14,
-          "puntos": 15
-        },
-        "tabla_visitante": {
-          "jugados": 13,
-          "ganados": 3,
-          "empates": 8,
-          "perdidos": 2,
-          "goles_favor": 9,
-          "goles_contra": 12,
-          "puntos": 17
-        },
-        "racha_local_ultimos_5": [
-          "E",
-          "E",
-          "D",
-          "V",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "E",
-          "D",
-          "E",
-          "D",
-          "E"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 3,
-          "contra": 3,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 1,
-          "contra": 8,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: FC Loto 0-1 AS Sobemap; AS Sobemap 1-0 FC Loto; FC Loto 1-1 AS Sobemap"
-      },
-      "mid": "AH9AB6K0",
-      "url": "http://m.flashscore.com.ve/partido/AH9AB6K0/?d=0"
     },
     {
       "match_slug": "2026-12-26_pantheres_vs_buffles-du-borgou",
@@ -2457,50 +2393,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 13,
-        "posicion_visitante": 2,
+        "posicion_visitante": 1,
         "tabla_local": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 4,
           "empates": 4,
-          "perdidos": 5,
-          "goles_favor": 13,
-          "goles_contra": 15,
+          "perdidos": 6,
+          "goles_favor": 14,
+          "goles_contra": 18,
           "puntos": 16
         },
         "tabla_visitante": {
-          "jugados": 13,
-          "ganados": 7,
+          "jugados": 14,
+          "ganados": 8,
           "empates": 4,
           "perdidos": 2,
-          "goles_favor": 19,
-          "goles_contra": 10,
-          "puntos": 25
+          "goles_favor": 22,
+          "goles_contra": 11,
+          "puntos": 28
         },
         "racha_local_ultimos_5": [
+          "D",
           "V",
           "D",
           "E",
-          "D",
-          "V"
+          "D"
         ],
         "racha_visitante_ultimos_5": [
+          "V",
           "E",
           "D",
           "V",
-          "V",
-          "E"
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 6,
-          "contra": 6,
+          "favor": 5,
+          "contra": 8,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 7,
-          "contra": 5,
+          "favor": 8,
+          "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Buffles du Borgou 2-0 Pantheres; Pantheres 0-0 Buffles du Borgou; Buffles du Borgou 1-1 Pantheres"
+        "h2h_resumen": "Últimos 3 H2H: Pantheres 1-3 Buffles du Borgou; Buffles du Borgou 2-0 Pantheres; Pantheres 0-0 Buffles du Borgou"
       },
       "mid": "0OHOKAcE",
       "url": "http://m.flashscore.com.ve/partido/0OHOKAcE/?d=0"
@@ -2584,15 +2520,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
+        "posicion_local": 11,
+        "posicion_visitante": 1,
+        "tabla_local": {
+          "jugados": 12,
+          "ganados": 1,
+          "empates": 0,
+          "perdidos": 11,
+          "goles_favor": 12,
+          "goles_contra": 49,
+          "puntos": 3
+        },
+        "tabla_visitante": {
+          "jugados": 11,
+          "ganados": 8,
+          "empates": 3,
+          "perdidos": 0,
+          "goles_favor": 31,
+          "goles_contra": 8,
+          "puntos": 27
+        },
+        "racha_local_ultimos_5": [
+          "D",
+          "D",
+          "D",
+          "V",
+          "D"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "V",
+          "E",
+          "E",
+          "E"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 5,
+          "contra": 20,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 10,
+          "contra": 6,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Tiffy Army 1-4 Svay Rieng; Svay Rieng 4-0 Tiffy Army; Svay Rieng 6-3 Tiffy Army"
       },
       "mid": "WSFyMWSE",
       "url": "http://m.flashscore.com.ve/partido/WSFyMWSE/?d=0"
@@ -2658,8 +2630,8 @@
       "deporte": "Fútbol",
       "liga": "CATAR: QSL Cup",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "11:30",
+      "estado": "Programado",
       "equipo_local": "Shamal",
       "equipo_visitante": "Al Wakrah",
       "cuotas_1x2": {
@@ -2798,8 +2770,8 @@
       "deporte": "Fútbol",
       "liga": "COSTA DE MARFIL: Ligue 1",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "11:30",
+      "estado": "Programado",
       "equipo_local": "SOL",
       "equipo_visitante": "Stella Adjame",
       "cuotas_1x2": {
@@ -3862,8 +3834,8 @@
       "deporte": "Fútbol",
       "liga": "GABÓN: Championnat D1",
       "fecha_local": "2026-12-26",
-      "hora_local": "10:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "CF Mounana",
       "equipo_visitante": "Oyem AC",
       "cuotas_1x2": {
@@ -6074,8 +6046,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League Two",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "11:00",
+      "estado": "Programado",
       "equipo_local": "Fleetwood",
       "equipo_visitante": "Crewe",
       "cuotas_1x2": {
@@ -6130,8 +6102,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: League Two",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "11:00",
+      "estado": "Programado",
       "equipo_local": "Rotherham",
       "equipo_visitante": "Rochdale",
       "cuotas_1x2": {
@@ -7810,8 +7782,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Southern League Premier Central",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "11:30",
+      "estado": "Programado",
       "equipo_local": "Real Bedford",
       "equipo_visitante": "Hitchin",
       "cuotas_1x2": {
@@ -8118,8 +8090,8 @@
       "deporte": "Fútbol",
       "liga": "IRAK: Stars League",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "11:30",
+      "estado": "Programado",
       "equipo_local": "Newroz",
       "equipo_visitante": "Al Karkh",
       "cuotas_1x2": {
@@ -8146,8 +8118,8 @@
       "deporte": "Fútbol",
       "liga": "IRAK: Stars League",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "12:30",
+      "estado": "Programado",
       "equipo_local": "Zakho",
       "equipo_visitante": "Duhok",
       "cuotas_1x2": {
@@ -8650,8 +8622,8 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: State Cup",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "11:30",
+      "estado": "Programado",
       "equipo_local": "Maccabi Haifa",
       "equipo_visitante": "H. Raanana",
       "cuotas_1x2": {
@@ -8706,8 +8678,8 @@
       "deporte": "Fútbol",
       "liga": "ITALIA: Serie B",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "12:15",
+      "estado": "Programado",
       "equipo_local": "Avellino",
       "equipo_visitante": "Juve Stabia",
       "cuotas_1x2": {
@@ -8902,8 +8874,8 @@
       "deporte": "Fútbol",
       "liga": "MALI: Premiere Division",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "12:00",
+      "estado": "Programado",
       "equipo_local": "Bougouba",
       "equipo_visitante": "Binga",
       "cuotas_1x2": {
@@ -8930,8 +8902,8 @@
       "deporte": "Fútbol",
       "liga": "MALI: Premiere Division",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "12:00",
+      "estado": "Programado",
       "equipo_local": "Korofina",
       "equipo_visitante": "USFAS Bamako",
       "cuotas_1x2": {
@@ -8986,8 +8958,8 @@
       "deporte": "Fútbol",
       "liga": "MARRUECOS: Botola Pro",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "12:00",
+      "estado": "Programado",
       "equipo_local": "Union Touarga",
       "equipo_visitante": "Renaissance Zemamra",
       "cuotas_1x2": {
@@ -9042,8 +9014,8 @@
       "deporte": "Fútbol",
       "liga": "MARRUECOS: Botola Pro",
       "fecha_local": "2026-12-26",
-      "hora_local": "16:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "COD Meknes",
       "equipo_visitante": "Maghreb Fez",
       "cuotas_1x2": {
@@ -9154,8 +9126,8 @@
       "deporte": "Fútbol",
       "liga": "MARRUECOS: Botola 2",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:00",
+      "estado": "Programado",
       "equipo_local": "Yacoub El Mansour",
       "equipo_visitante": "Safi",
       "cuotas_1x2": {
@@ -9266,8 +9238,8 @@
       "deporte": "Fútbol",
       "liga": "MAURITANIA: Ligue 1",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:00",
+      "estado": "Programado",
       "equipo_local": "Chemal",
       "equipo_visitante": "Pompiers",
       "cuotas_1x2": {
@@ -9294,8 +9266,8 @@
       "deporte": "Fútbol",
       "liga": "MAURITANIA: Ligue 1",
       "fecha_local": "2026-12-26",
-      "hora_local": "15:50",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Nouadhibou",
       "equipo_visitante": "Armee",
       "cuotas_1x2": {
@@ -9378,8 +9350,8 @@
       "deporte": "Fútbol",
       "liga": "OMÁN: Sultan Cup",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "11:45",
+      "estado": "Programado",
       "equipo_local": "Sohar",
       "equipo_visitante": "Al Nahda",
       "cuotas_1x2": {
@@ -9630,8 +9602,8 @@
       "deporte": "Fútbol",
       "liga": "SENEGAL: Ligue 1",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "12:30",
+      "estado": "Programado",
       "equipo_local": "Wally Daan",
       "equipo_visitante": "Teungueth",
       "cuotas_1x2": {
@@ -9658,8 +9630,8 @@
       "deporte": "Fútbol",
       "liga": "SENEGAL: Ligue 1",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "13:00",
+      "estado": "Programado",
       "equipo_local": "US Goree",
       "equipo_visitante": "Guediawaye",
       "cuotas_1x2": {
@@ -9686,8 +9658,8 @@
       "deporte": "Fútbol",
       "liga": "SIERRA LEONA: Premier League",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "12:15",
+      "estado": "Programado",
       "equipo_local": "Bai Bureh Warriors",
       "equipo_visitante": "Star Sport Academy",
       "cuotas_1x2": {
@@ -9714,8 +9686,8 @@
       "deporte": "Fútbol",
       "liga": "SIERRA LEONA: Premier League",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "12:15",
+      "estado": "Programado",
       "equipo_local": "Bhantal",
       "equipo_visitante": "Ports Authority",
       "cuotas_1x2": {
@@ -9742,8 +9714,8 @@
       "deporte": "Fútbol",
       "liga": "SIERRA LEONA: Premier League",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "12:15",
+      "estado": "Programado",
       "equipo_local": "Bo Rangers",
       "equipo_visitante": "Old Edwardians",
       "cuotas_1x2": {
@@ -9770,8 +9742,8 @@
       "deporte": "Fútbol",
       "liga": "SIERRA LEONA: Premier League",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "12:15",
+      "estado": "Programado",
       "equipo_local": "Bullom Stars",
       "equipo_visitante": "Mighty Blackpool",
       "cuotas_1x2": {
@@ -9798,8 +9770,8 @@
       "deporte": "Fútbol",
       "liga": "SIERRA LEONA: Premier League",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "12:15",
+      "estado": "Programado",
       "equipo_local": "Wilberforce Strikers",
       "equipo_visitante": "Waterloo",
       "cuotas_1x2": {
@@ -9826,8 +9798,8 @@
       "deporte": "Fútbol",
       "liga": "SIERRA LEONA: Premier League",
       "fecha_local": "2026-12-26",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "12:15",
+      "estado": "Programado",
       "equipo_local": "Wusum Stars",
       "equipo_visitante": "Western United",
       "cuotas_1x2": {
