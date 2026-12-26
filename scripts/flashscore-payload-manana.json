@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-27",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-26T05:27:28-04:00",
-  "total_partidos": 146,
+  "capturado_en": "2026-12-26T13:19:52-04:00",
+  "total_partidos": 141,
   "partidos": [
     {
       "match_slug": "2026-12-27_coventry_vs_chelsea",
@@ -24,7 +24,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 15,
+        "posicion_local": 16,
         "posicion_visitante": 10,
         "tabla_local": {
           "jugados": 16,
@@ -152,7 +152,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 18,
+        "posicion_local": 19,
         "posicion_visitante": 1,
         "tabla_local": {
           "jugados": 16,
@@ -456,8 +456,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 7,
-        "posicion_visitante": 10,
+        "posicion_local": 9,
+        "posicion_visitante": 11,
         "tabla_local": {
           "jugados": 12,
           "ganados": 4,
@@ -868,7 +868,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 1,
+        "posicion_local": 2,
         "posicion_visitante": 6,
         "tabla_local": {
           "jugados": 10,
@@ -933,7 +933,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 4,
-        "posicion_visitante": 8,
+        "posicion_visitante": 9,
         "tabla_local": {
           "jugados": 10,
           "ganados": 5,
@@ -997,7 +997,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 3,
-        "posicion_visitante": 12,
+        "posicion_visitante": 13,
         "tabla_local": {
           "jugados": 15,
           "ganados": 10,
@@ -1061,7 +1061,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 6,
-        "posicion_visitante": 10,
+        "posicion_visitante": 11,
         "tabla_local": {
           "jugados": 15,
           "ganados": 6,
@@ -1124,8 +1124,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 4,
-        "posicion_visitante": 14,
+        "posicion_local": 5,
+        "posicion_visitante": 15,
         "tabla_local": {
           "jugados": 15,
           "ganados": 9,
@@ -1684,7 +1684,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 1,
+        "posicion_local": 2,
         "posicion_visitante": 3,
         "tabla_local": {
           "jugados": 11,
@@ -2133,7 +2133,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 16,
-        "posicion_visitante": 7,
+        "posicion_visitante": 8,
         "tabla_local": {
           "jugados": 3,
           "ganados": 0,
@@ -2197,7 +2197,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 9,
-        "posicion_visitante": 5,
+        "posicion_visitante": 6,
         "tabla_local": {
           "jugados": 3,
           "ganados": 1,
@@ -4350,6 +4350,34 @@
       "url": "http://m.flashscore.com.ve/partido/zgYGTZv1/?d=1"
     },
     {
+      "match_slug": "2026-12-27_etoile-kivu_vs_ufalya-simba",
+      "deporte": "Fútbol",
+      "liga": "RD CONGO: Ligue 1",
+      "fecha_local": "2026-12-27",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Etoile de Kivu",
+      "equipo_visitante": "Ufalya Simba",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "I3t3DKsn",
+      "url": "http://m.flashscore.com.ve/partido/I3t3DKsn/?d=1"
+    },
+    {
       "match_slug": "2026-12-27_new-jack_vs_dauphins-noirs",
       "deporte": "Fútbol",
       "liga": "RD CONGO: Ligue 1",
@@ -4656,90 +4684,6 @@
       },
       "mid": "IPLbwsKi",
       "url": "http://m.flashscore.com.ve/partido/IPLbwsKi/?d=1"
-    },
-    {
-      "match_slug": "2026-12-27_al-ittihad-aleppo_vs_homs-al-fidaa",
-      "deporte": "Fútbol",
-      "liga": "SIRIA: Premier League",
-      "fecha_local": "2026-12-27",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Al Ittihad Aleppo",
-      "equipo_visitante": "Homs Al Fidaa",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "vHoLVQ2T",
-      "url": "http://m.flashscore.com.ve/partido/vHoLVQ2T/?d=1"
-    },
-    {
-      "match_slug": "2026-12-27_al-karamah_vs_horriya",
-      "deporte": "Fútbol",
-      "liga": "SIRIA: Premier League",
-      "fecha_local": "2026-12-27",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Al Karamah",
-      "equipo_visitante": "Horriya",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "AaxiQ4Qj",
-      "url": "http://m.flashscore.com.ve/partido/AaxiQ4Qj/?d=1"
-    },
-    {
-      "match_slug": "2026-12-27_al-wahda_vs_al-nawaeir",
-      "deporte": "Fútbol",
-      "liga": "SIRIA: Premier League",
-      "fecha_local": "2026-12-27",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Al Wahda",
-      "equipo_visitante": "Al Nawaeir",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "2gPxl8Ic",
-      "url": "http://m.flashscore.com.ve/partido/2gPxl8Ic/?d=1"
     },
     {
       "match_slug": "2026-12-27_alfalah-atbra_vs_al-hilal-karima",
@@ -5162,62 +5106,6 @@
       "url": "http://m.flashscore.com.ve/partido/MmiMZjN0/?d=1"
     },
     {
-      "match_slug": "2026-12-27_morvant-caledonia_vs_san-juan-jabloteh",
-      "deporte": "Fútbol",
-      "liga": "TRINIDAD Y TOBAGO: TT Premier League",
-      "fecha_local": "2026-12-27",
-      "hora_local": "18:00",
-      "estado": "Programado",
-      "equipo_local": "Morvant Caledonia Utd",
-      "equipo_visitante": "San Juan Jabloteh",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "UDfUXUiD",
-      "url": "http://m.flashscore.com.ve/partido/UDfUXUiD/?d=1"
-    },
-    {
-      "match_slug": "2026-12-27_point-fortin_vs_eagles",
-      "deporte": "Fútbol",
-      "liga": "TRINIDAD Y TOBAGO: TT Premier League",
-      "fecha_local": "2026-12-27",
-      "hora_local": "18:00",
-      "estado": "Programado",
-      "equipo_local": "Point Fortin",
-      "equipo_visitante": "Eagles FC",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "dKnGeYqK",
-      "url": "http://m.flashscore.com.ve/partido/dKnGeYqK/?d=1"
-    },
-    {
       "match_slug": "2026-12-27_carnbee-mt-pleasant_vs_1976-phoenix",
       "deporte": "Fútbol",
       "liga": "TRINIDAD Y TOBAGO: TT Premier League",
@@ -5272,34 +5160,6 @@
       },
       "mid": "nXZ1nU66",
       "url": "http://m.flashscore.com.ve/partido/nXZ1nU66/?d=1"
-    },
-    {
-      "match_slug": "2026-12-27_sando_vs_qpcc",
-      "deporte": "Fútbol",
-      "liga": "TRINIDAD Y TOBAGO: TT Premier League",
-      "fecha_local": "2026-12-27",
-      "hora_local": "20:00",
-      "estado": "Programado",
-      "equipo_local": "Sando",
-      "equipo_visitante": "QPCC",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "v7Wgljxf",
-      "url": "http://m.flashscore.com.ve/partido/v7Wgljxf/?d=1"
     },
     {
       "match_slug": "2026-12-27_africain_vs_hammam-lif",
