@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-26",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-25T14:20:18-04:00",
-  "total_partidos": 326,
+  "capturado_en": "2026-12-25T20:55:31-04:00",
+  "total_partidos": 327,
   "partidos": [
     {
       "match_slug": "2026-12-26_aston-villa_vs_leeds",
@@ -1241,7 +1241,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 4,
-        "posicion_visitante": 2,
+        "posicion_visitante": 3,
         "tabla_local": {
           "jugados": 10,
           "ganados": 6,
@@ -9882,7 +9882,7 @@
       "deporte": "Fútbol",
       "liga": "SIRIA: Premier League",
       "fecha_local": "2026-12-26",
-      "hora_local": "08:00",
+      "hora_local": "07:00",
       "estado": "Programado",
       "equipo_local": "Al Jaish",
       "equipo_visitante": "Homs Al Fidaa",
@@ -9910,7 +9910,7 @@
       "deporte": "Fútbol",
       "liga": "SIRIA: Premier League",
       "fecha_local": "2026-12-26",
-      "hora_local": "08:00",
+      "hora_local": "07:00",
       "estado": "Programado",
       "equipo_local": "Qamishli",
       "equipo_visitante": "Tishreen",
@@ -9932,6 +9932,34 @@
       },
       "mid": "0nfR4cbD",
       "url": "http://m.flashscore.com.ve/partido/0nfR4cbD/?d=1"
+    },
+    {
+      "match_slug": "2026-12-26_al-saham-ad-damer_vs_al-rabita-alsaleem",
+      "deporte": "Fútbol",
+      "liga": "SUDÁN: Premier League",
+      "fecha_local": "2026-12-26",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Al Saham Ad Damer",
+      "equipo_visitante": "Al Rabita Alsaleem",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "Sna6gJZG",
+      "url": "http://m.flashscore.com.ve/partido/Sna6gJZG/?d=1"
     },
     {
       "match_slug": "2026-12-26_alamal-atbara_vs_al-ahly-merowe",
