@@ -6,7 +6,7 @@
   "fecha_local": "2026-12-28",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-27T08:41:47-04:00",
+  "capturado_en": "2026-12-27T15:27:26-04:00",
   "total_partidos": 108,
   "partidos": [
     {
@@ -344,8 +344,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 10,
-        "posicion_visitante": 4,
+        "posicion_local": 11,
+        "posicion_visitante": 6,
         "tabla_local": {
           "jugados": 2,
           "ganados": 1,
@@ -408,8 +408,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 15,
-        "posicion_visitante": 13,
+        "posicion_local": 16,
+        "posicion_visitante": 14,
         "tabla_local": {
           "jugados": 3,
           "ganados": 0,
@@ -472,7 +472,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 11,
+        "posicion_local": 12,
         "posicion_visitante": 18,
         "tabla_local": {
           "jugados": 2,
@@ -536,8 +536,8 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 3,
-        "posicion_visitante": 6,
+        "posicion_local": 4,
+        "posicion_visitante": 7,
         "tabla_local": {
           "jugados": 10,
           "ganados": 4,
@@ -600,7 +600,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 1,
+        "posicion_local": 2,
         "posicion_visitante": 13,
         "tabla_local": {
           "jugados": 10,
@@ -1049,7 +1049,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 15,
-        "posicion_visitante": 8,
+        "posicion_visitante": 9,
         "tabla_local": {
           "jugados": 1,
           "ganados": 0,
@@ -1113,7 +1113,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 11,
-        "posicion_visitante": 4,
+        "posicion_visitante": 5,
         "tabla_local": {
           "jugados": 1,
           "ganados": 0,
@@ -1175,7 +1175,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 10,
-        "posicion_visitante": 1,
+        "posicion_visitante": 2,
         "tabla_local": {
           "jugados": 1,
           "ganados": 0,
@@ -1239,7 +1239,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 16,
-        "posicion_visitante": 3,
+        "posicion_visitante": 4,
         "tabla_local": {
           "jugados": 1,
           "ganados": 0,
@@ -1284,70 +1284,6 @@
       },
       "mid": "EFk1c2XO",
       "url": "http://m.flashscore.com.ve/partido/EFk1c2XO/?d=1"
-    },
-    {
-      "match_slug": "2026-12-28_ports-authority_vs_tmt",
-      "deporte": "Fútbol",
-      "liga": "GAMBIA: GFA League",
-      "fecha_local": "2026-12-28",
-      "hora_local": "12:00",
-      "estado": "Programado",
-      "equipo_local": "Ports Authority",
-      "equipo_visitante": "TMT",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": 12,
-        "posicion_visitante": 9,
-        "tabla_local": {
-          "jugados": 1,
-          "ganados": 0,
-          "empates": 0,
-          "perdidos": 1,
-          "goles_favor": 0,
-          "goles_contra": 1,
-          "puntos": 0
-        },
-        "tabla_visitante": {
-          "jugados": 1,
-          "ganados": 0,
-          "empates": 1,
-          "perdidos": 0,
-          "goles_favor": 0,
-          "goles_contra": 0,
-          "puntos": 1
-        },
-        "racha_local_ultimos_5": [
-          "D",
-          "D",
-          "V",
-          "E",
-          "V"
-        ],
-        "racha_visitante_ultimos_5": [
-          "E",
-          "V",
-          "E",
-          "V",
-          "D"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 5,
-          "contra": 2,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 7,
-          "contra": 6,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 2 H2H: TMT 1-1 Ports Authority; Ports Authority 1-1 TMT"
-      },
-      "mid": "t2igaO2C",
-      "url": "http://m.flashscore.com.ve/partido/t2igaO2C/?d=1"
     },
     {
       "match_slug": "2026-12-28_future-stars_vs_skyy",
@@ -1428,7 +1364,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 4,
+        "posicion_local": 3,
         "posicion_visitante": 5,
         "tabla_local": {
           "jugados": 12,
@@ -2580,15 +2516,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
+        "posicion_local": 19,
+        "posicion_visitante": 15,
+        "tabla_local": {
+          "jugados": 23,
+          "ganados": 5,
+          "empates": 9,
+          "perdidos": 9,
+          "goles_favor": 28,
+          "goles_contra": 40,
+          "puntos": 24
+        },
+        "tabla_visitante": {
+          "jugados": 23,
+          "ganados": 8,
+          "empates": 6,
+          "perdidos": 9,
+          "goles_favor": 30,
+          "goles_contra": 39,
+          "puntos": 30
+        },
+        "racha_local_ultimos_5": [
+          "D",
+          "E",
+          "V",
+          "D",
+          "E"
+        ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "V",
+          "D",
+          "D",
+          "E"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 7,
+          "contra": 12,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 6,
+          "contra": 9,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Merthyr Town 2-1 Brackley Town; Brackley Town 1-0 Merthyr Town; Brackley Town 2-2 Merthyr Town"
       },
       "mid": "dnNRDUU8",
       "url": "http://m.flashscore.com.ve/partido/dnNRDUU8/?d=1"
@@ -3882,6 +3854,34 @@
       "url": "http://m.flashscore.com.ve/partido/OQ03AFfJ/?d=1"
     },
     {
+      "match_slug": "2026-12-28_irak-sub-20_vs_iran-sub-20",
+      "deporte": "Fútbol",
+      "liga": "MUNDIAL: Amistosos Internacionales",
+      "fecha_local": "2026-12-28",
+      "hora_local": "08:00",
+      "estado": "Programado",
+      "equipo_local": "Irak Sub-20",
+      "equipo_visitante": "Irán Sub-20",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "UsIOlBSj",
+      "url": "http://m.flashscore.com.ve/partido/UsIOlBSj/?d=1"
+    },
+    {
       "match_slug": "2026-12-28_necaxa-mex_vs_atl-morelia-mex",
       "deporte": "Fútbol",
       "liga": "MUNDIAL: Amistosos de Clubs",
@@ -4334,7 +4334,7 @@
       "deporte": "Fútbol",
       "liga": "SUDÁN: Premier League",
       "fecha_local": "2026-12-28",
-      "hora_local": "10:00",
+      "hora_local": "09:00",
       "estado": "Programado",
       "equipo_local": "Al Mergheni",
       "equipo_visitante": "Al Gash Kassala",
