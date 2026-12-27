@@ -6,7 +6,7 @@
   "fecha_local": "2026-12-28",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-27T00:20:14-04:00",
+  "capturado_en": "2026-12-27T08:41:47-04:00",
   "total_partidos": 108,
   "partidos": [
     {
@@ -1038,7 +1038,7 @@
       "deporte": "Fútbol",
       "liga": "GAMBIA: GFA League",
       "fecha_local": "2026-12-28",
-      "hora_local": "12:30",
+      "hora_local": "12:00",
       "estado": "Programado",
       "equipo_local": "Bombada",
       "equipo_visitante": "Hawks",
@@ -1102,7 +1102,7 @@
       "deporte": "Fútbol",
       "liga": "GAMBIA: GFA League",
       "fecha_local": "2026-12-28",
-      "hora_local": "12:30",
+      "hora_local": "12:00",
       "estado": "Programado",
       "equipo_local": "Colley Stars",
       "equipo_visitante": "BST Galaxy",
@@ -1164,7 +1164,7 @@
       "deporte": "Fútbol",
       "liga": "GAMBIA: GFA League",
       "fecha_local": "2026-12-28",
-      "hora_local": "12:30",
+      "hora_local": "12:00",
       "estado": "Programado",
       "equipo_local": "Hart Academy",
       "equipo_visitante": "Dutch Lions",
@@ -1228,7 +1228,7 @@
       "deporte": "Fútbol",
       "liga": "GAMBIA: GFA League",
       "fecha_local": "2026-12-28",
-      "hora_local": "12:30",
+      "hora_local": "12:00",
       "estado": "Programado",
       "equipo_local": "Kanifing East",
       "equipo_visitante": "Brikama U.",
@@ -1290,7 +1290,7 @@
       "deporte": "Fútbol",
       "liga": "GAMBIA: GFA League",
       "fecha_local": "2026-12-28",
-      "hora_local": "12:30",
+      "hora_local": "12:00",
       "estado": "Programado",
       "equipo_local": "Ports Authority",
       "equipo_visitante": "TMT",
@@ -1492,7 +1492,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 7,
+        "posicion_local": 9,
         "posicion_visitante": 8,
         "tabla_local": {
           "jugados": 8,
@@ -1749,7 +1749,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 8,
-        "posicion_visitante": 6,
+        "posicion_visitante": 7,
         "tabla_local": {
           "jugados": 15,
           "ganados": 7,
