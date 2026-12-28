@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-27",
   "dia": "hoy",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-27T15:27:26-04:00",
-  "total_partidos": 151,
+  "capturado_en": "2026-12-27T20:35:57-04:00",
+  "total_partidos": 150,
   "partidos": [
     {
       "match_slug": "2026-12-27_coventry_vs_chelsea",
@@ -142,8 +142,8 @@
       "deporte": "Fútbol",
       "liga": "INGLATERRA: Premier League",
       "fecha_local": "2026-12-27",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Crystal Palace",
       "equipo_visitante": "Arsenal",
       "cuotas_1x2": {
@@ -152,43 +152,43 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 20,
+        "posicion_local": 19,
         "posicion_visitante": 1,
         "tabla_local": {
-          "jugados": 16,
+          "jugados": 17,
           "ganados": 3,
-          "empates": 3,
+          "empates": 4,
           "perdidos": 10,
-          "goles_favor": 22,
-          "goles_contra": 38,
-          "puntos": 12
+          "goles_favor": 23,
+          "goles_contra": 39,
+          "puntos": 13
         },
         "tabla_visitante": {
-          "jugados": 16,
+          "jugados": 17,
           "ganados": 11,
-          "empates": 4,
+          "empates": 5,
           "perdidos": 1,
-          "goles_favor": 28,
-          "goles_contra": 14,
-          "puntos": 37
+          "goles_favor": 29,
+          "goles_contra": 15,
+          "puntos": 38
         },
         "racha_local_ultimos_5": [
           "E",
-          "V",
-          "V",
           "E",
+          "V",
+          "V",
           "E"
         ],
         "racha_visitante_ultimos_5": [
+          "E",
           "V",
           "V",
           "D",
-          "E",
           "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 10,
-          "contra": 8,
+          "favor": 8,
+          "contra": 6,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
@@ -196,7 +196,7 @@
           "contra": 9,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Crystal Palace 1-2 Arsenal; Arsenal 1-1 Crystal Palace; Arsenal 1-0 Crystal Palace"
+        "h2h_resumen": "Últimos 3 H2H: Crystal Palace 1-1 Arsenal; Crystal Palace 1-2 Arsenal; Arsenal 1-1 Crystal Palace"
       },
       "mid": "GEQx986L",
       "url": "http://m.flashscore.com.ve/partido/GEQx986L/?d=0"
@@ -222,29 +222,29 @@
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
           "D",
-          "E",
           "D",
           "E",
-          "V"
+          "D",
+          "E"
         ],
         "racha_visitante_ultimos_5": [
           "V",
+          "V",
           "E",
           "D",
-          "V",
-          "E"
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 8,
-          "contra": 11,
+          "favor": 7,
+          "contra": 13,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 6,
-          "contra": 3,
+          "favor": 8,
+          "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Egnatia 1-1 Dinamo City; Dinamo City 2-1 Egnatia; Egnatia 2-0 Dinamo City"
+        "h2h_resumen": "Últimos 3 H2H: Egnatia 2-3 Dinamo City; Egnatia 1-1 Dinamo City; Dinamo City 2-1 Egnatia"
       },
       "mid": "d8IcCpdS",
       "url": "http://m.flashscore.com.ve/partido/d8IcCpdS/?d=0"
@@ -254,8 +254,8 @@
       "deporte": "Fútbol",
       "liga": "ANTIGUA Y BARBUDA: ABFA Premier League",
       "fecha_local": "2026-12-27",
-      "hora_local": "16:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Aston Villa",
       "equipo_visitante": "Green City",
       "cuotas_1x2": {
@@ -1114,7 +1114,7 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Jupiler Pro League",
       "fecha_local": "2026-12-27",
-      "hora_local": null,
+      "hora_local": "13:30",
       "estado": "Programado",
       "equipo_local": "Gent",
       "equipo_visitante": "Antwerp",
@@ -1178,8 +1178,8 @@
       "deporte": "Fútbol",
       "liga": "BÉLGICA: Jupiler Pro League",
       "fecha_local": "2026-12-27",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:15",
+      "estado": "Programado",
       "equipo_local": "KV Mechelen",
       "equipo_visitante": "Waregem",
       "cuotas_1x2": {
@@ -1191,48 +1191,48 @@
         "posicion_local": 16,
         "posicion_visitante": 10,
         "tabla_local": {
-          "jugados": 15,
-          "ganados": 3,
+          "jugados": 16,
+          "ganados": 4,
           "empates": 4,
           "perdidos": 8,
-          "goles_favor": 16,
-          "goles_contra": 33,
-          "puntos": 13
+          "goles_favor": 18,
+          "goles_contra": 34,
+          "puntos": 16
         },
         "tabla_visitante": {
-          "jugados": 15,
+          "jugados": 16,
           "ganados": 5,
           "empates": 4,
-          "perdidos": 6,
-          "goles_favor": 23,
-          "goles_contra": 27,
+          "perdidos": 7,
+          "goles_favor": 24,
+          "goles_contra": 29,
           "puntos": 19
         },
         "racha_local_ultimos_5": [
+          "V",
           "E",
-          "D",
           "D",
           "D",
           "D"
         ],
         "racha_visitante_ultimos_5": [
+          "D",
           "E",
           "V",
           "V",
-          "V",
-          "E"
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 3,
-          "contra": 14,
+          "favor": 4,
+          "contra": 10,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 13,
+          "favor": 12,
           "contra": 7,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: KV Mechelen 2-1 Waregem; Waregem 1-1 KV Mechelen; KV Mechelen 1-0 Waregem"
+        "h2h_resumen": "Últimos 3 H2H: KV Mechelen 2-1 Waregem; KV Mechelen 2-1 Waregem; Waregem 1-1 KV Mechelen"
       },
       "mid": "vFWG6VxJ",
       "url": "http://m.flashscore.com.ve/partido/vFWG6VxJ/?d=0"
@@ -1562,8 +1562,8 @@
       "deporte": "Fútbol",
       "liga": "BRASIL: Supercopa Maranhense",
       "fecha_local": "2026-12-27",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "15:00",
+      "estado": "Programado",
       "equipo_local": "Iape",
       "equipo_visitante": "Olimpia EC",
       "cuotas_1x2": {
@@ -1577,30 +1577,30 @@
         "tabla_local": null,
         "tabla_visitante": null,
         "racha_local_ultimos_5": [
+          "E",
           "D",
           "D",
           "E",
-          "E",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "E",
-          "V",
-          "V",
           "E"
         ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "V",
+          "E",
+          "V",
+          "V"
+        ],
         "goles_local_ultimos_5": {
-          "favor": 5,
+          "favor": 6,
           "contra": 10,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 7,
-          "contra": 3,
+          "favor": 8,
+          "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Iape 2-2 Olimpia EC"
       },
       "mid": "j9QPRdAT",
       "url": "http://m.flashscore.com.ve/partido/j9QPRdAT/?d=0"
@@ -1879,48 +1879,48 @@
         "posicion_local": 10,
         "posicion_visitante": 9,
         "tabla_local": {
-          "jugados": 11,
+          "jugados": 12,
           "ganados": 3,
-          "empates": 2,
+          "empates": 3,
           "perdidos": 6,
           "goles_favor": 14,
           "goles_contra": 22,
-          "puntos": 11
+          "puntos": 12
         },
         "tabla_visitante": {
-          "jugados": 10,
+          "jugados": 11,
           "ganados": 3,
-          "empates": 2,
+          "empates": 3,
           "perdidos": 5,
           "goles_favor": 17,
           "goles_contra": 20,
-          "puntos": 11
+          "puntos": 12
         },
         "racha_local_ultimos_5": [
+          "E",
           "D",
           "V",
           "V",
-          "D",
           "D"
         ],
         "racha_visitante_ultimos_5": [
+          "E",
           "D",
           "E",
           "V",
-          "D",
           "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 9,
-          "contra": 11,
+          "favor": 6,
+          "contra": 5,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 9,
-          "contra": 12,
+          "favor": 8,
+          "contra": 10,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 2 H2H: APEJES Academy 1-2 Gazelle; Gazelle 1-2 APEJES Academy"
+        "h2h_resumen": "Últimos 3 H2H: APEJES Academy 0-0 Gazelle; APEJES Academy 1-2 Gazelle; Gazelle 1-2 APEJES Academy"
       },
       "mid": "YNEb735j",
       "url": "http://m.flashscore.com.ve/partido/YNEb735j/?d=0"
@@ -2324,7 +2324,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 10,
+        "posicion_local": 9,
         "posicion_visitante": 1,
         "tabla_local": {
           "jugados": 6,
@@ -2674,8 +2674,8 @@
       "deporte": "Fútbol",
       "liga": "EGIPTO: Premier League",
       "fecha_local": "2026-12-27",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Pyramids",
       "equipo_visitante": "Zamalek",
       "cuotas_1x2": {
@@ -2808,34 +2808,6 @@
       },
       "mid": "dp6H64CE",
       "url": "http://m.flashscore.com.ve/partido/dp6H64CE/?d=0"
-    },
-    {
-      "match_slug": "2026-12-27_troon_vs_cumnock-juniors",
-      "deporte": "Fútbol",
-      "liga": "ESCOCIA: Lowland League",
-      "fecha_local": "2026-12-27",
-      "hora_local": null,
-      "estado": "En Vivo",
-      "equipo_local": "Troon FC",
-      "equipo_visitante": "Cumnock Juniors",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "z9lISVfD",
-      "url": "http://m.flashscore.com.ve/partido/z9lISVfD/?d=0"
     },
     {
       "match_slug": "2026-12-27_negele-arsi-ketema_vs_fasil-kenema",
@@ -3598,8 +3570,8 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: State Cup",
       "fecha_local": "2026-12-27",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "H. Tel-Aviv",
       "equipo_visitante": "Maccabi Tel Aviv",
       "cuotas_1x2": {
@@ -3850,8 +3822,8 @@
       "deporte": "Fútbol",
       "liga": "ITALIA: Serie B",
       "fecha_local": "2026-12-27",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:30",
+      "estado": "Programado",
       "equipo_local": "Sampdoria",
       "equipo_visitante": "Verona",
       "cuotas_1x2": {
@@ -3990,8 +3962,8 @@
       "deporte": "Fútbol",
       "liga": "JAMAICA: Premier League",
       "fecha_local": "2026-12-27",
-      "hora_local": "20:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Montego Bay",
       "equipo_visitante": "Racing United",
       "cuotas_1x2": {
@@ -4186,8 +4158,8 @@
       "deporte": "Fútbol",
       "liga": "MARRUECOS: Botola Pro",
       "fecha_local": "2026-12-27",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Widad Temara",
       "equipo_visitante": "IR Tanger",
       "cuotas_1x2": {
@@ -4214,8 +4186,8 @@
       "deporte": "Fútbol",
       "liga": "MARRUECOS: Botola Pro",
       "fecha_local": "2026-12-27",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Wydad AC",
       "equipo_visitante": "Agadir",
       "cuotas_1x2": {
@@ -4522,8 +4494,8 @@
       "deporte": "Fútbol",
       "liga": "PORTUGAL: Liga Portugal 2",
       "fecha_local": "2026-12-27",
-      "hora_local": null,
-      "estado": "En Vivo",
+      "hora_local": "14:00",
+      "estado": "Programado",
       "equipo_local": "Felgueiras",
       "equipo_visitante": "Académica",
       "cuotas_1x2": {
@@ -5418,8 +5390,8 @@
       "deporte": "Fútbol",
       "liga": "TRINIDAD Y TOBAGO: TT Premier League",
       "fecha_local": "2026-12-27",
-      "hora_local": "20:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Defence Force",
       "equipo_visitante": "Police",
       "cuotas_1x2": {

@@ -6,7 +6,7 @@
   "fecha_local": "2026-12-28",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-27T15:27:26-04:00",
+  "capturado_en": "2026-12-27T20:35:57-04:00",
   "total_partidos": 108,
   "partidos": [
     {
@@ -536,7 +536,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 4,
+        "posicion_local": 5,
         "posicion_visitante": 7,
         "tabla_local": {
           "jugados": 10,
@@ -600,7 +600,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 2,
+        "posicion_local": 3,
         "posicion_visitante": 13,
         "tabla_local": {
           "jugados": 10,
