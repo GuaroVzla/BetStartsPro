@@ -2,10 +2,24 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-12-27",
+  "fecha_extraccion": "2026-12-28",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
+    {
+      "articulo_id": "274118",
+      "titulo": "What Advantages (and Weaknesses) Can Be Found With the CFP Quarterfinalists?",
+      "url": "https://theanalyst.com/articles/cfp-quarterfinals-advantages-and-weaknesses-of-final-eight",
+      "fecha_publicacion": "2026-12-28T10:40:44.000Z",
+      "tipo": "otro",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "In FBS football , eight teams are alive for the national title. Using Opta’s advanced analytics, we look into strengths and weaknesses of the eight teams playing in the CFP quarterfinals. ",
+      "insight": null,
+      "capturado_en": "2026-12-28T10:52:15.124Z",
+      "notas": null
+    },
     {
       "articulo_id": "83282",
       "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
@@ -17,7 +31,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 17 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2026-12-28T00:36:01.778Z",
+      "capturado_en": "2026-12-28T10:52:15.124Z",
       "notas": null
     },
     {
@@ -58,7 +72,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T00:36:01.781Z",
+      "capturado_en": "2026-12-28T10:52:15.127Z",
       "notas": null
     },
     {
@@ -99,7 +113,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T00:36:01.782Z",
+      "capturado_en": "2026-12-28T10:52:15.127Z",
       "notas": null
     },
     {
@@ -138,7 +152,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T00:36:01.782Z",
+      "capturado_en": "2026-12-28T10:52:15.128Z",
       "notas": null
     },
     {
@@ -179,7 +193,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T00:36:01.783Z",
+      "capturado_en": "2026-12-28T10:52:15.128Z",
       "notas": null
     },
     {
@@ -218,7 +232,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T00:36:01.783Z",
+      "capturado_en": "2026-12-28T10:52:15.129Z",
       "notas": null
     },
     {
@@ -257,7 +271,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T00:36:01.784Z",
+      "capturado_en": "2026-12-28T10:52:15.129Z",
       "notas": null
     },
     {
@@ -271,7 +285,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 13 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2026-12-28T00:36:01.784Z",
+      "capturado_en": "2026-12-28T10:52:15.129Z",
       "notas": null
     },
     {
@@ -312,7 +326,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T00:36:01.784Z",
+      "capturado_en": "2026-12-28T10:52:15.130Z",
       "notas": null
     },
     {
@@ -353,7 +367,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T00:36:01.787Z",
+      "capturado_en": "2026-12-28T10:52:15.132Z",
       "notas": null
     },
     {
@@ -394,7 +408,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T00:36:01.788Z",
+      "capturado_en": "2026-12-28T10:52:15.133Z",
       "notas": null
     },
     {
@@ -435,7 +449,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T00:36:01.788Z",
+      "capturado_en": "2026-12-28T10:52:15.133Z",
       "notas": null
     },
     {
@@ -449,7 +463,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 15 games of the 2026 NFL season . ",
       "insight": null,
-      "capturado_en": "2026-12-28T00:36:01.788Z",
+      "capturado_en": "2026-12-28T10:52:15.134Z",
       "notas": null
     },
     {
@@ -463,7 +477,7 @@
       "equipo_visitante": null,
       "resumen": "With the 2027 FIFA Women’s World Cup draw complete, the Opta supercomputer reveals that Spain are its early favourites to be crowned world champions in Brazil next summer. ",
       "insight": null,
-      "capturado_en": "2026-12-28T00:36:01.789Z",
+      "capturado_en": "2026-12-28T10:52:15.134Z",
       "notas": null
     },
     {
@@ -502,7 +516,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-28T00:36:01.789Z",
+      "capturado_en": "2026-12-28T10:52:15.134Z",
       "notas": null
     },
     {
@@ -541,7 +555,7 @@
         "metodo": "articulo",
         "confianza": "baja"
       },
-      "capturado_en": "2026-12-28T00:36:01.789Z",
+      "capturado_en": "2026-12-28T10:52:15.134Z",
       "notas": null
     },
     {
@@ -555,7 +569,7 @@
       "equipo_visitante": "South Dakota State",
       "resumen": "One of the goals for South Dakota and South Dakota State each season is to beat each other in their rivalry. This time, it’s different: A spot in the FCS championship game is on the line. ",
       "insight": null,
-      "capturado_en": "2026-12-28T00:36:01.789Z",
+      "capturado_en": "2026-12-28T10:52:15.134Z",
       "notas": null
     },
     {
@@ -569,7 +583,7 @@
       "equipo_visitante": null,
       "resumen": "Who will make it through to the semi-finals of the 2026-27 League Cup, and which team does the Opta supercomputer fancy to go all the way? ",
       "insight": null,
-      "capturado_en": "2026-12-28T00:36:01.789Z",
+      "capturado_en": "2026-12-28T10:52:15.134Z",
       "notas": null
     },
     {
@@ -583,21 +597,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our UEFA Women’s Champions League match predictions for Matchday 6 of 2026-27. ",
       "insight": null,
-      "capturado_en": "2026-12-28T00:36:01.790Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "273071",
-      "titulo": "UEFA Women’s Champions League: What’s at Stake in the League Phase Finale?",
-      "url": "https://theanalyst.com/articles/uefa-womens-champions-league-whats-at-stake-in-the-league-phase-finale",
-      "fecha_publicacion": "2026-12-14T12:33:28.000Z",
-      "tipo": "otro",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "The UEFA Women’s Champions League returns for the final matchday of the league phase on Wednesday. What are the key stories you should be keeping an eye on? ",
-      "insight": null,
-      "capturado_en": "2026-12-28T00:36:01.790Z",
+      "capturado_en": "2026-12-28T10:52:15.135Z",
       "notas": null
     }
   ],
