@@ -7,6 +7,190 @@
   "total_registros": 20,
   "registros": [
     {
+      "articulo_id": "274414",
+      "titulo": "Aston Villa vs Liverpool Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/aston-villa-vs-liverpool-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-28T17:23:04.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Aston Villa",
+      "equipo_visitante": "Liverpool",
+      "resumen": "A place in the Premier League ‘s top four is up for grabs at Villa Park on Wednesday, and here, we look ahead to the game with our Aston Villa vs Liverpool prediction and preview. ",
+      "insight": {
+        "match_slug": "2026-12-28_aston-villa_vs_liverpool",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Aston Villa",
+        "equipo_visitante": "Liverpool",
+        "probabilidades": {
+          "home": 0.287,
+          "draw": 0.268,
+          "away": 0.435,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "Aston Villa are unbeaten in their last 13 Premier League games (W7 D6) – a win or draw here would equal their longest-ever run without defeat in the competition.",
+          "racha_visitante": "Villa previously enjoyed a 14-game unbeaten streak in the Premier League between May and November 1998, which was ended by a 4-2 home defeat to Liverpool.",
+          "h2h_resumen": "Liverpool (50.4%) and Aston Villa (28.7%) are among them, and they sit fourth and fifth ahead of their head-to-head clash at Villa Park on Wednesday, separated by two points. A defeat for the Reds would mark just the second time in the last"
+        },
+        "resumen": "A place in the Premier League ‘s top four is up for grabs at Villa Park on Wednesday, and here, we look ahead to the game with our Aston Villa vs Liverpool prediction and preview. ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-28T21:59:23.724Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "274391",
+      "titulo": "Manchester United vs Sunderland Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/man-utd-vs-sunderland-prediction-premier-league-preview-12-26",
+      "fecha_publicacion": "2026-12-28T15:56:30.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Manchester United",
+      "equipo_visitante": "Sunderland",
+      "resumen": "We look ahead to Wednesday’s Premier League game with our Manchester United vs Sunderland prediction and preview. Which relegation-threatened team can build momentum into the new year? ",
+      "insight": {
+        "match_slug": "2026-12-28_manchester-united_vs_sunderland",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Manchester United",
+        "equipo_visitante": "Sunderland",
+        "probabilidades": {
+          "home": 0.51,
+          "draw": 0.249,
+          "away": 0.247,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "Man Utd have won two of their last four Premier League games, more than in their first 13 games this season.",
+          "racha_visitante": "Meanwhile, Sunderland are unbeaten in four matches following their 2-0 victory away to Everton and have won each of their last two on the road.",
+          "h2h_resumen": "Manager Mauricio Pochettino has historically got the better of Sunderland, avoiding defeat in all nine league meetings with the Black Cats. Swansea are the only team he has faced more in the Premier League without defeat (11 games)."
+        },
+        "resumen": "We look ahead to Wednesday’s Premier League game with our Manchester United vs Sunderland prediction and preview. Which relegation-threatened team can build momentum into the new year? ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-28T21:59:23.725Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "274346",
+      "titulo": "Fulham vs Arsenal Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/fulham-vs-arsenal-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-28T15:37:13.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Fulham",
+      "equipo_visitante": "Arsenal",
+      "resumen": "Can Arsenal end the year with a third Premier League win in eight games? We reveal the Opta supercomputer’s prediction with our Fulham vs Arsenal prediction and preview. ",
+      "insight": {
+        "match_slug": "2026-12-28_fulham_vs_arsenal",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Fulham",
+        "equipo_visitante": "Arsenal",
+        "probabilidades": {
+          "home": 0.205,
+          "draw": 0.213,
+          "away": 0.582,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": "W24 D2 L1",
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": null,
+          "h2h_resumen": "Fulham vs Arsenal Head-to-Head The Gunners did the double over Fulham last season, winning 1-0 at Craven Cottage in October 2025 thanks to Leandro Trossard’s second-half goal."
+        },
+        "resumen": "Can Arsenal end the year with a third Premier League win in eight games? We reveal the Opta supercomputer’s prediction with our Fulham vs Arsenal prediction and preview. ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-28T21:59:23.725Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "274382",
+      "titulo": "Will Arsenal’s Form Give the Premier League a Title Race?",
+      "url": "https://theanalyst.com/articles/arsenal-form-premier-league-title-race-man-city-brighton-liverpool",
+      "fecha_publicacion": "2026-12-28T13:47:36.000Z",
+      "tipo": "otro",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "Entirely uncharacteristically, Arsenal have gone nine competitive games without a clean sheet. Despite that, they remain huge favourites to win the Premier League title. ",
+      "insight": null,
+      "capturado_en": "2026-12-28T21:59:23.725Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "83282",
+      "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
+      "url": "https://theanalyst.com/articles/premier-league-match-predictions",
+      "fecha_publicacion": "2026-12-28T12:35:22.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 18 of the 2026-27 season. ",
+      "insight": null,
+      "capturado_en": "2026-12-28T21:59:23.725Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "274310",
+      "titulo": "Tottenham vs Brighton Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/tottenham-vs-brighton-prediction-premier-league-preview-12-2026",
+      "fecha_publicacion": "2026-12-28T11:54:24.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Tottenham",
+      "equipo_visitante": "Brighton",
+      "resumen": "We look ahead to Tuesday’s Premier League clash with our Tottenham vs Brighton prediction and preview. Can Roberto De Zerbi get one over his former side? ",
+      "insight": {
+        "match_slug": "2026-12-28_tottenham_vs_brighton",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Tottenham",
+        "equipo_visitante": "Brighton",
+        "probabilidades": {
+          "home": 0.357,
+          "draw": 0.261,
+          "away": 0.382,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": "Jack Hinshelwood was twice on target last time out, along with goals for Charalampos Kostoulas and Yasin Ayari , as third-placed Brighton made it five league games unbeaten.",
+          "h2h_resumen": "Tottenham vs Brighton Head-to-Head The pair shared a 2-2 draw in this exact fixture last April after Georginio Rutter ’s 95th-minute equaliser cancelled out Simon’s second-half finish."
+        },
+        "resumen": "We look ahead to Tuesday’s Premier League clash with our Tottenham vs Brighton prediction and preview. Can Roberto De Zerbi get one over his former side? ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-28T21:59:23.726Z",
+      "notas": null
+    },
+    {
       "articulo_id": "274118",
       "titulo": "What Advantages (and Weaknesses) Can Be Found With the CFP Quarterfinalists?",
       "url": "https://theanalyst.com/articles/cfp-quarterfinals-advantages-and-weaknesses-of-final-eight",
@@ -17,21 +201,7 @@
       "equipo_visitante": null,
       "resumen": "In FBS football , eight teams are alive for the national title. Using Opta’s advanced analytics, we look into strengths and weaknesses of the eight teams playing in the CFP quarterfinals. ",
       "insight": null,
-      "capturado_en": "2026-12-28T10:52:15.124Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "83282",
-      "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
-      "url": "https://theanalyst.com/articles/premier-league-match-predictions",
-      "fecha_publicacion": "2026-12-23T15:14:35.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 17 of the 2026-27 season. ",
-      "insight": null,
-      "capturado_en": "2026-12-28T10:52:15.124Z",
+      "capturado_en": "2026-12-28T21:59:23.726Z",
       "notas": null
     },
     {
@@ -72,7 +242,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T10:52:15.127Z",
+      "capturado_en": "2026-12-28T21:59:23.726Z",
       "notas": null
     },
     {
@@ -113,7 +283,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T10:52:15.127Z",
+      "capturado_en": "2026-12-28T21:59:23.726Z",
       "notas": null
     },
     {
@@ -152,7 +322,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T10:52:15.128Z",
+      "capturado_en": "2026-12-28T21:59:23.727Z",
       "notas": null
     },
     {
@@ -193,7 +363,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T10:52:15.128Z",
+      "capturado_en": "2026-12-28T21:59:23.729Z",
       "notas": null
     },
     {
@@ -232,7 +402,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T10:52:15.129Z",
+      "capturado_en": "2026-12-28T21:59:23.729Z",
       "notas": null
     },
     {
@@ -271,7 +441,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T10:52:15.129Z",
+      "capturado_en": "2026-12-28T21:59:23.730Z",
       "notas": null
     },
     {
@@ -285,7 +455,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 13 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2026-12-28T10:52:15.129Z",
+      "capturado_en": "2026-12-28T21:59:23.730Z",
       "notas": null
     },
     {
@@ -326,7 +496,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T10:52:15.130Z",
+      "capturado_en": "2026-12-28T21:59:23.730Z",
       "notas": null
     },
     {
@@ -367,7 +537,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T10:52:15.132Z",
+      "capturado_en": "2026-12-28T21:59:23.730Z",
       "notas": null
     },
     {
@@ -408,7 +578,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T10:52:15.133Z",
+      "capturado_en": "2026-12-28T21:59:23.730Z",
       "notas": null
     },
     {
@@ -449,7 +619,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-28T10:52:15.133Z",
+      "capturado_en": "2026-12-28T21:59:23.731Z",
       "notas": null
     },
     {
@@ -463,7 +633,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 15 games of the 2026 NFL season . ",
       "insight": null,
-      "capturado_en": "2026-12-28T10:52:15.134Z",
+      "capturado_en": "2026-12-28T21:59:23.731Z",
       "notas": null
     },
     {
@@ -477,127 +647,7 @@
       "equipo_visitante": null,
       "resumen": "With the 2027 FIFA Women’s World Cup draw complete, the Opta supercomputer reveals that Spain are its early favourites to be crowned world champions in Brazil next summer. ",
       "insight": null,
-      "capturado_en": "2026-12-28T10:52:15.134Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "273135",
-      "titulo": "PSG vs Mamelodi Sundowns: Intercontinental Cup Final Preview",
-      "url": "https://theanalyst.com/articles/psg-vs-mamelodi-sundowns-prediction-intercontinental-cup-final-preview",
-      "fecha_publicacion": "2026-12-16T07:56:06.000Z",
-      "tipo": "stats",
-      "liga": "Intercontinental Cup Final",
-      "equipo_local": "PSG",
-      "equipo_visitante": "Mamelodi Sundowns: Intercontinental Cup Final",
-      "resumen": "We look ahead to this Intercontinental Cup final at Ahmad Bin Ali Stadium with our PSG vs Mamelodi Sundowns prediction and preview. ",
-      "insight": {
-        "match_slug": "2026-12-16_psg_vs_mamelodi-sundowns-intercontinental-cup-final",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Intercontinental Cup Final",
-        "equipo_local": "PSG",
-        "equipo_visitante": "Mamelodi Sundowns: Intercontinental Cup Final",
-        "probabilidades": {
-          "home": null,
-          "draw": 0.103,
-          "away": null,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": "But they come up against a PSG team who are unbeaten in their last 17 matches across all competitions (W15 D2), with their last defeat coming against Monaco in Ligue 1 in September",
-          "racha_visitante": null,
-          "h2h_resumen": "PSG vs Mamelodi Sundowns Head-to-Head This will, of course, be the first meeting between PSG and Mamelodi, but the South African giants have played a top team from Europe before."
-        },
-        "resumen": "We look ahead to this Intercontinental Cup final at Ahmad Bin Ali Stadium with our PSG vs Mamelodi Sundowns prediction and preview. ",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-28T10:52:15.134Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272957",
-      "titulo": "FCS Playoffs Semifinal: Stephen F. Austin vs Montana State Preview & Prediction",
-      "url": "https://theanalyst.com/articles/stephen-f-austin-vs-montana-state-fcs-football-playoffs-semifinal-preview-prediction",
-      "fecha_publicacion": "2026-12-15T19:19:52.000Z",
-      "tipo": "match_preview",
-      "liga": "Stephen F. Austin vs Montana State  &",
-      "equipo_local": "FCS Playoffs Semifinal: Stephen F. Austin",
-      "equipo_visitante": "Montana State",
-      "resumen": "For the second consecutive year, Montana State and Stephen F. Austin will meet in the FCS football playoffs. This time, the winner advances to the national championship game ",
-      "insight": {
-        "match_slug": "2026-12-15_fcs-playoffs-semifinal-stephen-f-austin_vs_montana-state",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Stephen F. Austin vs Montana State  &",
-        "equipo_local": "FCS Playoffs Semifinal: Stephen F. Austin",
-        "equipo_visitante": "Montana State",
-        "probabilidades": {
-          "home": null,
-          "draw": null,
-          "away": 0.716,
-          "inferidas": []
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": null
-        },
-        "resumen": "For the second consecutive year, Montana State and Stephen F. Austin will meet in the FCS football playoffs. This time, the winner advances to the national championship game ",
-        "metodo": "articulo",
-        "confianza": "baja"
-      },
-      "capturado_en": "2026-12-28T10:52:15.134Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "272928",
-      "titulo": "FCS Playoffs Semifinal: South Dakota vs South Dakota State Preview & Prediction",
-      "url": "https://theanalyst.com/articles/south-dakota-vs-south-dakota-state-fcs-football-playoffs-semifinal-preview-prediction",
-      "fecha_publicacion": "2026-12-15T19:13:36.000Z",
-      "tipo": "match_preview",
-      "liga": "South Dakota vs South Dakota State  &",
-      "equipo_local": "FCS Playoffs Semifinal: South Dakota",
-      "equipo_visitante": "South Dakota State",
-      "resumen": "One of the goals for South Dakota and South Dakota State each season is to beat each other in their rivalry. This time, it’s different: A spot in the FCS championship game is on the line. ",
-      "insight": null,
-      "capturado_en": "2026-12-28T10:52:15.134Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "273247",
-      "titulo": "League Cup Predictions: Opta Supercomputer Projections Ahead of 2026-27 Quarter-Finals",
-      "url": "https://theanalyst.com/articles/league-cup-predictions-2026-27-quarter-finals-opta-supercomputer",
-      "fecha_publicacion": "2026-12-15T15:11:30.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "Who will make it through to the semi-finals of the 2026-27 League Cup, and which team does the Opta supercomputer fancy to go all the way? ",
-      "insight": null,
-      "capturado_en": "2026-12-28T10:52:15.134Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "273082",
-      "titulo": "UEFA Women’s Champions League: Opta Supercomputer Matchday 6 Predictions",
-      "url": "https://theanalyst.com/articles/womens-champions-league-predictions-matchday-6",
-      "fecha_publicacion": "2026-12-15T14:56:43.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "With the help of the Opta supercomputer, we provide our UEFA Women’s Champions League match predictions for Matchday 6 of 2026-27. ",
-      "insight": null,
-      "capturado_en": "2026-12-28T10:52:15.135Z",
+      "capturado_en": "2026-12-28T21:59:23.731Z",
       "notas": null
     }
   ],

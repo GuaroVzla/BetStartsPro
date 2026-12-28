@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-29",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-28T06:52:11-04:00",
-  "total_partidos": 114,
+  "capturado_en": "2026-12-28T17:59:19-04:00",
+  "total_partidos": 115,
   "partidos": [
     {
       "match_slug": "2026-12-29_hull_vs_leeds",
@@ -344,7 +344,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 4,
+        "posicion_local": 5,
         "posicion_visitante": 15,
         "tabla_local": {
           "jugados": 16,
@@ -2201,7 +2201,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 6,
-        "posicion_visitante": 9,
+        "posicion_visitante": 10,
         "tabla_local": {
           "jugados": 12,
           "ganados": 6,
@@ -2264,7 +2264,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 8,
+        "posicion_local": 9,
         "posicion_visitante": 12,
         "tabla_local": {
           "jugados": 12,
@@ -2312,6 +2312,70 @@
       },
       "mid": "2VAh27AT",
       "url": "http://m.flashscore.com.ve/partido/2VAh27AT/?d=1"
+    },
+    {
+      "match_slug": "2026-12-29_we_vs_el-entag-el-harby",
+      "deporte": "Fútbol",
+      "liga": "EGIPTO: Division 2 A",
+      "fecha_local": "2026-12-29",
+      "hora_local": "08:30",
+      "estado": "Programado",
+      "equipo_local": "WE SC",
+      "equipo_visitante": "El Entag El Harby",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 8,
+        "posicion_visitante": 11,
+        "tabla_local": {
+          "jugados": 18,
+          "ganados": 8,
+          "empates": 4,
+          "perdidos": 6,
+          "goles_favor": 22,
+          "goles_contra": 19,
+          "puntos": 28
+        },
+        "tabla_visitante": {
+          "jugados": 18,
+          "ganados": 6,
+          "empates": 6,
+          "perdidos": 6,
+          "goles_favor": 25,
+          "goles_contra": 20,
+          "puntos": 24
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "E",
+          "E",
+          "D",
+          "D"
+        ],
+        "racha_visitante_ultimos_5": [
+          "V",
+          "V",
+          "V",
+          "D",
+          "E"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 4,
+          "contra": 7,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 5,
+          "contra": 2,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: El Entag El Harby 3-0 WE SC; WE SC 1-2 El Entag El Harby; El Entag El Harby 2-1 WE SC"
+      },
+      "mid": "Qg1lIRDl",
+      "url": "http://m.flashscore.com.ve/partido/Qg1lIRDl/?d=1"
     },
     {
       "match_slug": "2026-12-29_al-sharjah_vs_al-nasr",
@@ -2520,51 +2584,15 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 9,
-        "posicion_visitante": 16,
-        "tabla_local": {
-          "jugados": 14,
-          "ganados": 6,
-          "empates": 3,
-          "perdidos": 5,
-          "goles_favor": 25,
-          "goles_contra": 25,
-          "puntos": 21
-        },
-        "tabla_visitante": {
-          "jugados": 15,
-          "ganados": 2,
-          "empates": 1,
-          "perdidos": 12,
-          "goles_favor": 12,
-          "goles_contra": 40,
-          "puntos": 7
-        },
-        "racha_local_ultimos_5": [
-          "D",
-          "V",
-          "E",
-          "E",
-          "D"
-        ],
-        "racha_visitante_ultimos_5": [
-          "D",
-          "V",
-          "D",
-          "D",
-          "D"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 9,
-          "contra": 11,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 5,
-          "contra": 15,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 1 H2H: Dunipace 2-1 Civil Service Strollers"
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
       },
       "mid": "McbcEz3F",
       "url": "http://m.flashscore.com.ve/partido/McbcEz3F/?d=1"
