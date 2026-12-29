@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-30",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-29T01:55:57-04:00",
-  "total_partidos": 93,
+  "capturado_en": "2026-12-29T10:34:45-04:00",
+  "total_partidos": 100,
   "partidos": [
     {
       "match_slug": "2026-12-30_coventry_vs_brentford",
@@ -1038,7 +1038,7 @@
       "deporte": "Fútbol",
       "liga": "CAMERÚN: Elite One",
       "fecha_local": "2026-12-30",
-      "hora_local": "13:00",
+      "hora_local": "14:00",
       "estado": "Programado",
       "equipo_local": "Unisport Bafang",
       "equipo_visitante": "Colombe",
@@ -1800,7 +1800,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 7,
+        "posicion_local": 8,
         "posicion_visitante": 14,
         "tabla_local": {
           "jugados": 18,
@@ -2862,6 +2862,34 @@
       "url": "http://m.flashscore.com.ve/partido/EicJyNJj/?d=1"
     },
     {
+      "match_slug": "2026-12-30_dunbeholden_vs_montego-bay",
+      "deporte": "Fútbol",
+      "liga": "JAMAICA: Premier League",
+      "fecha_local": "2026-12-30",
+      "hora_local": "16:00",
+      "estado": "Programado",
+      "equipo_local": "Dunbeholden",
+      "equipo_visitante": "Montego Bay",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "SU9xsr7d",
+      "url": "http://m.flashscore.com.ve/partido/SU9xsr7d/?d=1"
+    },
+    {
       "match_slug": "2026-12-30_al-buqaa_vs_shabab-al-ordon",
       "deporte": "Fútbol",
       "liga": "JORDANIA: Premier League",
@@ -3142,6 +3170,34 @@
       "url": "http://m.flashscore.com.ve/partido/KAqSmvdt/?d=1"
     },
     {
+      "match_slug": "2026-12-30_juventude-bra_vs_hercilio-luz-bra",
+      "deporte": "Fútbol",
+      "liga": "MUNDIAL: Amistosos de Clubs",
+      "fecha_local": "2026-12-30",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Juventude (Bra)",
+      "equipo_visitante": "Hercilio Luz (Bra)",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "zB3KorMi",
+      "url": "http://m.flashscore.com.ve/partido/zB3KorMi/?d=1"
+    },
+    {
       "match_slug": "2026-12-30_ponte-preta-bra_vs_uniao-barbarense-bra",
       "deporte": "Fútbol",
       "liga": "MUNDIAL: Amistosos de Clubs",
@@ -3254,6 +3310,34 @@
       "url": "http://m.flashscore.com.ve/partido/v7MPpGCN/?d=1"
     },
     {
+      "match_slug": "2026-12-30_anapolis-bra_vs_ceilandia-bra",
+      "deporte": "Fútbol",
+      "liga": "MUNDIAL: Amistosos de Clubs",
+      "fecha_local": "2026-12-30",
+      "hora_local": "15:00",
+      "estado": "Programado",
+      "equipo_local": "Anapolis (Bra)",
+      "equipo_visitante": "Ceilandia (Bra)",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "rHGYNvUp",
+      "url": "http://m.flashscore.com.ve/partido/rHGYNvUp/?d=1"
+    },
+    {
       "match_slug": "2026-12-30_sampaio-correa-bra_vs_maranhao-bra",
       "deporte": "Fútbol",
       "liga": "MUNDIAL: Amistosos de Clubs",
@@ -3280,6 +3364,34 @@
       },
       "mid": "x4goVRnQ",
       "url": "http://m.flashscore.com.ve/partido/x4goVRnQ/?d=1"
+    },
+    {
+      "match_slug": "2026-12-30_uberlandia-bra_vs_crac-bra",
+      "deporte": "Fútbol",
+      "liga": "MUNDIAL: Amistosos de Clubs",
+      "fecha_local": "2026-12-30",
+      "hora_local": "15:00",
+      "estado": "Programado",
+      "equipo_local": "Uberlandia (Bra)",
+      "equipo_visitante": "CRAC (Bra)",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "E1Q2T06N",
+      "url": "http://m.flashscore.com.ve/partido/E1Q2T06N/?d=1"
     },
     {
       "match_slug": "2026-12-30_asa-bra_vs_guarany-se-bra",
@@ -3958,7 +4070,7 @@
       "deporte": "Fútbol",
       "liga": "UGANDA: Premier League",
       "fecha_local": "2026-12-30",
-      "hora_local": "13:00",
+      "hora_local": "11:00",
       "estado": "Programado",
       "equipo_local": "Entebbe UPPC",
       "equipo_visitante": "Villa",
@@ -3986,8 +4098,8 @@
       "deporte": "Fútbol",
       "liga": "ZAMBIA: Super League",
       "fecha_local": "2026-12-30",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Chirundu Utd",
       "equipo_visitante": "Mufulira",
       "cuotas_1x2": {
@@ -4008,6 +4120,90 @@
       },
       "mid": "tnLcUICO",
       "url": "http://m.flashscore.com.ve/partido/tnLcUICO/?d=1"
+    },
+    {
+      "match_slug": "2026-12-30_green-buffaloes_vs_kabwe",
+      "deporte": "Fútbol",
+      "liga": "ZAMBIA: Super League",
+      "fecha_local": "2026-12-30",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Green Buffaloes",
+      "equipo_visitante": "Kabwe",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "YLHkWvrC",
+      "url": "http://m.flashscore.com.ve/partido/YLHkWvrC/?d=1"
+    },
+    {
+      "match_slug": "2026-12-30_green-eagles_vs_nkwazi",
+      "deporte": "Fútbol",
+      "liga": "ZAMBIA: Super League",
+      "fecha_local": "2026-12-30",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Green Eagles",
+      "equipo_visitante": "Nkwazi",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "St6zzNrm",
+      "url": "http://m.flashscore.com.ve/partido/St6zzNrm/?d=1"
+    },
+    {
+      "match_slug": "2026-12-30_makeni-all-stars_vs_trident",
+      "deporte": "Fútbol",
+      "liga": "ZAMBIA: Super League",
+      "fecha_local": "2026-12-30",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Makeni All Stars",
+      "equipo_visitante": "Trident",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "x05zhRTi",
+      "url": "http://m.flashscore.com.ve/partido/x05zhRTi/?d=1"
     },
     {
       "match_slug": "2026-12-30_mufulira_vs_red-arrows",

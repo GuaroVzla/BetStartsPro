@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-29",
   "dia": "hoy",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-29T01:55:57-04:00",
-  "total_partidos": 116,
+  "capturado_en": "2026-12-29T10:34:45-04:00",
+  "total_partidos": 115,
   "partidos": [
     {
       "match_slug": "2026-12-29_hull_vs_leeds",
@@ -219,48 +219,48 @@
         "posicion_local": 18,
         "posicion_visitante": 7,
         "tabla_local": {
-          "jugados": 16,
+          "jugados": 17,
           "ganados": 2,
           "empates": 3,
-          "perdidos": 11,
-          "goles_favor": 16,
-          "goles_contra": 32,
+          "perdidos": 12,
+          "goles_favor": 18,
+          "goles_contra": 35,
           "puntos": 9
         },
         "tabla_visitante": {
-          "jugados": 16,
-          "ganados": 6,
+          "jugados": 17,
+          "ganados": 7,
           "empates": 6,
           "perdidos": 4,
-          "goles_favor": 22,
-          "goles_contra": 21,
-          "puntos": 24
+          "goles_favor": 25,
+          "goles_contra": 23,
+          "puntos": 27
         },
         "racha_local_ultimos_5": [
           "D",
-          "V",
           "D",
+          "V",
           "D",
           "D"
         ],
         "racha_visitante_ultimos_5": [
+          "V",
           "D",
           "D",
           "V",
-          "E",
           "E"
         ],
         "goles_local_ultimos_5": {
           "favor": 8,
-          "contra": 10,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 4,
           "contra": 9,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Al Najma 1-2 Al Bukiryah; Al Bukiryah 2-0 Al Najma; Al Najma 3-1 Al Bukiryah"
+        "goles_visitante_ultimos_5": {
+          "favor": 7,
+          "contra": 11,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Al Bukiryah 2-3 Al Najma; Al Najma 1-2 Al Bukiryah; Al Bukiryah 2-0 Al Najma"
       },
       "mid": "nPetORvp",
       "url": "http://m.flashscore.com.ve/partido/nPetORvp/?d=0"
@@ -270,8 +270,8 @@
       "deporte": "Fútbol",
       "liga": "ARABIA SAUDÍ: Primera División",
       "fecha_local": "2026-12-29",
-      "hora_local": "08:45",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Al Okhdood",
       "equipo_visitante": "Al Orubah",
       "cuotas_1x2": {
@@ -408,51 +408,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 5,
-        "posicion_visitante": 6,
+        "posicion_local": 6,
+        "posicion_visitante": 4,
         "tabla_local": {
-          "jugados": 13,
+          "jugados": 14,
           "ganados": 6,
           "empates": 3,
-          "perdidos": 4,
-          "goles_favor": 22,
-          "goles_contra": 20,
+          "perdidos": 5,
+          "goles_favor": 23,
+          "goles_contra": 22,
           "puntos": 21
         },
         "tabla_visitante": {
-          "jugados": 11,
-          "ganados": 5,
+          "jugados": 12,
+          "ganados": 6,
           "empates": 3,
           "perdidos": 3,
-          "goles_favor": 17,
-          "goles_contra": 10,
-          "puntos": 18
+          "goles_favor": 19,
+          "goles_contra": 11,
+          "puntos": 21
         },
         "racha_local_ultimos_5": [
+          "D",
           "E",
           "V",
           "D",
-          "D",
-          "V"
+          "D"
         ],
         "racha_visitante_ultimos_5": [
           "V",
           "V",
           "V",
-          "E",
+          "V",
           "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 7,
-          "contra": 9,
+          "favor": 6,
+          "contra": 10,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 9,
+          "favor": 10,
           "contra": 3,
           "partidos": 5
         },
-        "h2h_resumen": null
+        "h2h_resumen": "Últimos 1 H2H: Al Kawkab 1-2 Jerash"
       },
       "mid": "dEPtDJ2K",
       "url": "http://m.flashscore.com.ve/partido/dEPtDJ2K/?d=0"
@@ -472,51 +472,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 14,
+        "posicion_local": 12,
         "posicion_visitante": 11,
         "tabla_local": {
-          "jugados": 10,
-          "ganados": 3,
+          "jugados": 11,
+          "ganados": 4,
           "empates": 3,
           "perdidos": 4,
-          "goles_favor": 11,
+          "goles_favor": 12,
           "goles_contra": 16,
-          "puntos": 12
+          "puntos": 15
         },
         "tabla_visitante": {
-          "jugados": 11,
+          "jugados": 12,
           "ganados": 3,
           "empates": 6,
-          "perdidos": 2,
+          "perdidos": 3,
           "goles_favor": 18,
-          "goles_contra": 15,
+          "goles_contra": 16,
           "puntos": 15
         },
         "racha_local_ultimos_5": [
           "V",
           "V",
           "V",
-          "D",
-          "E"
+          "V",
+          "D"
         ],
         "racha_visitante_ultimos_5": [
+          "D",
           "E",
           "E",
           "V",
-          "V",
-          "E"
+          "V"
         ],
         "goles_local_ultimos_5": {
           "favor": 7,
-          "contra": 7,
+          "contra": 6,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 9,
-          "contra": 5,
+          "favor": 7,
+          "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 2 H2H: Hottain 2-0 Mudhar Club; Mudhar Club 3-0 Hottain"
+        "h2h_resumen": "Últimos 3 H2H: Hottain 1-0 Mudhar Club; Hottain 2-0 Mudhar Club; Mudhar Club 3-0 Hottain"
       },
       "mid": "WUO2z8Hr",
       "url": "http://m.flashscore.com.ve/partido/WUO2z8Hr/?d=0"
@@ -654,8 +654,8 @@
       "deporte": "Fútbol",
       "liga": "ARGELIA: Ligue 2",
       "fecha_local": "2026-12-29",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Arba",
       "equipo_visitante": "Sidi Benali",
       "cuotas_1x2": {
@@ -718,8 +718,8 @@
       "deporte": "Fútbol",
       "liga": "ARGELIA: Ligue 2",
       "fecha_local": "2026-12-29",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "ASM Oran",
       "equipo_visitante": "Tlemcen",
       "cuotas_1x2": {
@@ -910,8 +910,8 @@
       "deporte": "Fútbol",
       "liga": "ARGELIA: Ligue 2",
       "fecha_local": "2026-12-29",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "CR Beni Thour",
       "equipo_visitante": "Skikda",
       "cuotas_1x2": {
@@ -974,8 +974,8 @@
       "deporte": "Fútbol",
       "liga": "ARGELIA: Ligue 2",
       "fecha_local": "2026-12-29",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "El Bayadh",
       "equipo_visitante": "Mostaganem",
       "cuotas_1x2": {
@@ -1038,8 +1038,8 @@
       "deporte": "Fútbol",
       "liga": "ARGELIA: Ligue 2",
       "fecha_local": "2026-12-29",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "JSM Tiaret",
       "equipo_visitante": "Hussein Dey",
       "cuotas_1x2": {
@@ -1102,8 +1102,8 @@
       "deporte": "Fútbol",
       "liga": "ARGELIA: Ligue 2",
       "fecha_local": "2026-12-29",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Magra",
       "equipo_visitante": "Khroub",
       "cuotas_1x2": {
@@ -1294,8 +1294,8 @@
       "deporte": "Fútbol",
       "liga": "ARGELIA: Ligue 2",
       "fecha_local": "2026-12-29",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "MSP Batna",
       "equipo_visitante": "US Chaouia",
       "cuotas_1x2": {
@@ -1422,8 +1422,8 @@
       "deporte": "Fútbol",
       "liga": "ARGELIA: Ligue 2",
       "fecha_local": "2026-12-29",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "RC Kouba",
       "equipo_visitante": "GC Mascara",
       "cuotas_1x2": {
@@ -1689,50 +1689,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 8,
-        "posicion_visitante": 2,
+        "posicion_visitante": 1,
         "tabla_local": {
-          "jugados": 8,
+          "jugados": 9,
           "ganados": 1,
           "empates": 6,
-          "perdidos": 1,
-          "goles_favor": 10,
-          "goles_contra": 10,
+          "perdidos": 2,
+          "goles_favor": 11,
+          "goles_contra": 12,
           "puntos": 9
         },
         "tabla_visitante": {
-          "jugados": 8,
-          "ganados": 5,
+          "jugados": 9,
+          "ganados": 6,
           "empates": 1,
           "perdidos": 2,
-          "goles_favor": 17,
-          "goles_contra": 8,
-          "puntos": 16
+          "goles_favor": 19,
+          "goles_contra": 9,
+          "puntos": 19
         },
         "racha_local_ultimos_5": [
+          "D",
           "E",
           "V",
-          "E",
           "E",
           "E"
         ],
         "racha_visitante_ultimos_5": [
+          "V",
           "D",
           "V",
           "V",
-          "D",
-          "E"
+          "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 6,
-          "contra": 5,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 10,
+          "favor": 7,
           "contra": 7,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Wellington Phoenix 2-1 Melbourne Victory; Melbourne Victory 0-1 Wellington Phoenix; Wellington Phoenix 2-3 Melbourne Victory"
+        "goles_visitante_ultimos_5": {
+          "favor": 12,
+          "contra": 8,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Melbourne Victory 1-2 Wellington Phoenix; Wellington Phoenix 2-1 Melbourne Victory; Melbourne Victory 0-1 Wellington Phoenix"
       },
       "mid": "8U2ZiCUO",
       "url": "http://m.flashscore.com.ve/partido/8U2ZiCUO/?d=0"
@@ -1816,51 +1816,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 4,
-        "posicion_visitante": 3,
+        "posicion_local": 3,
+        "posicion_visitante": 4,
         "tabla_local": {
-          "jugados": 3,
-          "ganados": 1,
+          "jugados": 4,
+          "ganados": 2,
           "empates": 1,
           "perdidos": 1,
-          "goles_favor": 9,
-          "goles_contra": 5,
-          "puntos": 4
+          "goles_favor": 12,
+          "goles_contra": 7,
+          "puntos": 7
         },
         "tabla_visitante": {
-          "jugados": 4,
+          "jugados": 5,
           "ganados": 1,
           "empates": 2,
-          "perdidos": 1,
-          "goles_favor": 6,
-          "goles_contra": 6,
+          "perdidos": 2,
+          "goles_favor": 8,
+          "goles_contra": 9,
           "puntos": 5
         },
         "racha_local_ultimos_5": [
           "V",
           "V",
           "V",
-          "E",
-          "D"
+          "V",
+          "E"
         ],
         "racha_visitante_ultimos_5": [
+          "D",
           "E",
           "V",
           "D",
-          "D",
-          "E"
+          "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 16,
-          "contra": 4,
+          "favor": 17,
+          "contra": 2,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 4,
-          "contra": 10,
+          "favor": 6,
+          "contra": 13,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Bangladesh Police 1-1 Arambagh; Bangladesh Police 2-0 Arambagh; Arambagh 0-3 Bangladesh Police"
+        "h2h_resumen": "Últimos 3 H2H: Bangladesh Police 3-2 Arambagh; Bangladesh Police 1-1 Arambagh; Bangladesh Police 2-0 Arambagh"
       },
       "mid": "S4l5ZWxJ",
       "url": "http://m.flashscore.com.ve/partido/S4l5ZWxJ/?d=0"
@@ -1880,24 +1880,24 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 2,
-        "posicion_visitante": 5,
+        "posicion_local": 1,
+        "posicion_visitante": 6,
         "tabla_local": {
-          "jugados": 3,
-          "ganados": 2,
+          "jugados": 4,
+          "ganados": 3,
           "empates": 1,
           "perdidos": 0,
-          "goles_favor": 7,
+          "goles_favor": 11,
           "goles_contra": 0,
-          "puntos": 7
+          "puntos": 10
         },
         "tabla_visitante": {
-          "jugados": 3,
+          "jugados": 4,
           "ganados": 0,
           "empates": 2,
-          "perdidos": 1,
+          "perdidos": 2,
           "goles_favor": 4,
-          "goles_contra": 6,
+          "goles_contra": 10,
           "puntos": 2
         },
         "racha_local_ultimos_5": [
@@ -1905,26 +1905,26 @@
           "V",
           "V",
           "V",
-          "E"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
           "D",
           "D",
           "D",
-          "E",
+          "D",
           "E"
         ],
         "goles_local_ultimos_5": {
-          "favor": 14,
+          "favor": 18,
           "contra": 1,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 3,
-          "contra": 8,
+          "favor": 1,
+          "contra": 10,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: PWD Sports Club 0-1 Bashundara Kings; Bashundara Kings 2-0 PWD Sports Club; PWD Sports Club 2-2 Bashundara Kings"
+        "h2h_resumen": "Últimos 3 H2H: Bashundara Kings 4-0 PWD Sports Club; PWD Sports Club 0-1 Bashundara Kings; Bashundara Kings 2-0 PWD Sports Club"
       },
       "mid": "Kvocyg86",
       "url": "http://m.flashscore.com.ve/partido/Kvocyg86/?d=0"
@@ -1944,30 +1944,30 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 7,
-        "posicion_visitante": 6,
+        "posicion_local": 5,
+        "posicion_visitante": 7,
         "tabla_local": {
-          "jugados": 3,
-          "ganados": 0,
+          "jugados": 4,
+          "ganados": 1,
           "empates": 1,
           "perdidos": 2,
-          "goles_favor": 2,
+          "goles_favor": 5,
           "goles_contra": 6,
-          "puntos": 1
+          "puntos": 4
         },
         "tabla_visitante": {
-          "jugados": 4,
+          "jugados": 5,
           "ganados": 0,
           "empates": 2,
-          "perdidos": 2,
+          "perdidos": 3,
           "goles_favor": 4,
-          "goles_contra": 15,
+          "goles_contra": 18,
           "puntos": 2
         },
         "racha_local_ultimos_5": [
           "V",
           "V",
-          "D",
+          "V",
           "D",
           "D"
         ],
@@ -1979,16 +1979,16 @@
           "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 8,
-          "contra": 10,
+          "favor": 10,
+          "contra": 7,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 3,
-          "contra": 23,
+          "favor": 2,
+          "contra": 22,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 1 H2H: City Club 3-1 Dhaka Wanderers"
+        "h2h_resumen": "Últimos 2 H2H: City Club 3-0 Dhaka Wanderers; City Club 3-1 Dhaka Wanderers"
       },
       "mid": "hp5Gtlpn",
       "url": "http://m.flashscore.com.ve/partido/hp5Gtlpn/?d=0"
@@ -2318,8 +2318,8 @@
       "deporte": "Fútbol",
       "liga": "EGIPTO: Division 2 A",
       "fecha_local": "2026-12-29",
-      "hora_local": "08:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "WE SC",
       "equipo_visitante": "El Entag El Harby",
       "cuotas_1x2": {
@@ -2328,51 +2328,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 8,
+        "posicion_local": 7,
         "posicion_visitante": 11,
         "tabla_local": {
-          "jugados": 18,
-          "ganados": 8,
+          "jugados": 19,
+          "ganados": 9,
           "empates": 4,
           "perdidos": 6,
-          "goles_favor": 22,
+          "goles_favor": 23,
           "goles_contra": 19,
-          "puntos": 28
+          "puntos": 31
         },
         "tabla_visitante": {
-          "jugados": 18,
+          "jugados": 19,
           "ganados": 6,
           "empates": 6,
-          "perdidos": 6,
+          "perdidos": 7,
           "goles_favor": 25,
-          "goles_contra": 20,
+          "goles_contra": 21,
           "puntos": 24
         },
         "racha_local_ultimos_5": [
+          "V",
           "E",
           "E",
           "E",
-          "D",
           "D"
         ],
         "racha_visitante_ultimos_5": [
-          "V",
-          "V",
-          "V",
           "D",
-          "E"
+          "V",
+          "V",
+          "V",
+          "D"
         ],
         "goles_local_ultimos_5": {
           "favor": 4,
-          "contra": 7,
+          "contra": 5,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 5,
+          "favor": 4,
           "contra": 2,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: El Entag El Harby 3-0 WE SC; WE SC 1-2 El Entag El Harby; El Entag El Harby 2-1 WE SC"
+        "h2h_resumen": "Últimos 3 H2H: WE SC 1-0 El Entag El Harby; El Entag El Harby 3-0 WE SC; WE SC 1-2 El Entag El Harby"
       },
       "mid": "Qg1lIRDl",
       "url": "http://m.flashscore.com.ve/partido/Qg1lIRDl/?d=0"
@@ -2382,8 +2382,8 @@
       "deporte": "Fútbol",
       "liga": "EMIRATOS ÁRABES UNIDOS: UAE League",
       "fecha_local": "2026-12-29",
-      "hora_local": "08:55",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Al Sharjah",
       "equipo_visitante": "Al Nasr",
       "cuotas_1x2": {
@@ -2446,8 +2446,8 @@
       "deporte": "Fútbol",
       "liga": "EMIRATOS ÁRABES UNIDOS: UAE League",
       "fecha_local": "2026-12-29",
-      "hora_local": "08:55",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "United FC",
       "equipo_visitante": "Khorfakkan",
       "cuotas_1x2": {
@@ -2686,8 +2686,8 @@
       "deporte": "Fútbol",
       "liga": "INDIA: IWL Femenina",
       "fecha_local": "2026-12-29",
-      "hora_local": "09:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Garhwal United F",
       "equipo_visitante": "Gokulam Kerala F",
       "cuotas_1x2": {
@@ -3918,8 +3918,8 @@
       "deporte": "Fútbol",
       "liga": "IRÁN: Persian Gulf Pro League",
       "fecha_local": "2026-12-29",
-      "hora_local": "08:45",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Mes Shahr Babak",
       "equipo_visitante": "Tractor",
       "cuotas_1x2": {
@@ -4198,8 +4198,8 @@
       "deporte": "Fútbol",
       "liga": "JORDANIA: Premier League",
       "fecha_local": "2026-12-29",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Al Arabi Irbid",
       "equipo_visitante": "Al Hussein",
       "cuotas_1x2": {
@@ -4248,34 +4248,6 @@
       },
       "mid": "W0qoAqLq",
       "url": "http://m.flashscore.com.ve/partido/W0qoAqLq/?d=0"
-    },
-    {
-      "match_slug": "2026-12-29_tijuana-mex_vs_puebla-mex",
-      "deporte": "Fútbol",
-      "liga": "MUNDIAL: Amistosos de Clubs",
-      "fecha_local": "2026-12-29",
-      "hora_local": "17:00",
-      "estado": "Programado",
-      "equipo_local": "Tijuana (Mex)",
-      "equipo_visitante": "Puebla (Mex)",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "GjxnOCml",
-      "url": "http://m.flashscore.com.ve/partido/GjxnOCml/?d=0"
     },
     {
       "match_slug": "2026-12-29_londrina-bra_vs_operario-ms-bra",
@@ -4366,8 +4338,8 @@
       "deporte": "Fútbol",
       "liga": "OMÁN: Professional League",
       "fecha_local": "2026-12-29",
-      "hora_local": "09:15",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Al Nasr",
       "equipo_visitante": "Al Samail",
       "cuotas_1x2": {
@@ -4562,8 +4534,8 @@
       "deporte": "Fútbol",
       "liga": "TANZANIA: Ligi Kuu Bara",
       "fecha_local": "2026-12-29",
-      "hora_local": "11:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Kagera Sugar",
       "equipo_visitante": "Pamba",
       "cuotas_1x2": {
@@ -4674,8 +4646,8 @@
       "deporte": "Fútbol",
       "liga": "UGANDA: Premier League",
       "fecha_local": "2026-12-29",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Kampala City",
       "equipo_visitante": "Kitara",
       "cuotas_1x2": {
