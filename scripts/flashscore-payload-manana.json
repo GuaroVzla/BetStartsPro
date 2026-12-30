@@ -6,8 +6,8 @@
   "fecha_local": "2026-12-31",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-30T09:41:36-04:00",
-  "total_partidos": 55,
+  "capturado_en": "2026-12-30T17:03:34-04:00",
+  "total_partidos": 57,
   "partidos": [
     {
       "match_slug": "2026-12-31_al-ettifaq_vs_al-fayha",
@@ -202,6 +202,70 @@
       "url": "http://m.flashscore.com.ve/partido/SWOA2lFE/?d=1"
     },
     {
+      "match_slug": "2026-12-31_damac_vs_al-jabalain",
+      "deporte": "Fútbol",
+      "liga": "ARABIA SAUDÍ: Primera División",
+      "fecha_local": "2026-12-31",
+      "hora_local": "08:40",
+      "estado": "Programado",
+      "equipo_local": "Damac",
+      "equipo_visitante": "Al Jabalain",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 6,
+        "posicion_visitante": 2,
+        "tabla_local": {
+          "jugados": 16,
+          "ganados": 7,
+          "empates": 6,
+          "perdidos": 3,
+          "goles_favor": 26,
+          "goles_contra": 19,
+          "puntos": 27
+        },
+        "tabla_visitante": {
+          "jugados": 16,
+          "ganados": 10,
+          "empates": 4,
+          "perdidos": 2,
+          "goles_favor": 22,
+          "goles_contra": 12,
+          "puntos": 34
+        },
+        "racha_local_ultimos_5": [
+          "V",
+          "E",
+          "D",
+          "E",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "E",
+          "D",
+          "V",
+          "V",
+          "V"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 8,
+          "contra": 5,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 9,
+          "contra": 7,
+          "partidos": 5
+        },
+        "h2h_resumen": "Últimos 3 H2H: Damac 0-0 Al Jabalain; Al Jabalain 2-1 Damac; Damac 1-0 Al Jabalain"
+      },
+      "mid": "Sz3ktR0S",
+      "url": "http://m.flashscore.com.ve/partido/Sz3ktR0S/?d=1"
+    },
+    {
       "match_slug": "2026-12-31_central-coast-mariners_vs_melbourne",
       "deporte": "Fútbol",
       "liga": "AUSTRALIA: A-League",
@@ -392,6 +456,70 @@
       },
       "mid": "8pHd4fZ8",
       "url": "http://m.flashscore.com.ve/partido/8pHd4fZ8/?d=1"
+    },
+    {
+      "match_slug": "2026-12-31_team_vs_dayrout",
+      "deporte": "Fútbol",
+      "liga": "EGIPTO: Division 2 A",
+      "fecha_local": "2026-12-31",
+      "hora_local": "08:30",
+      "estado": "Programado",
+      "equipo_local": "Team FC",
+      "equipo_visitante": "Dayrout",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": 17,
+        "posicion_visitante": 20,
+        "tabla_local": {
+          "jugados": 18,
+          "ganados": 4,
+          "empates": 4,
+          "perdidos": 10,
+          "goles_favor": 14,
+          "goles_contra": 24,
+          "puntos": 16
+        },
+        "tabla_visitante": {
+          "jugados": 18,
+          "ganados": 1,
+          "empates": 5,
+          "perdidos": 12,
+          "goles_favor": 8,
+          "goles_contra": 35,
+          "puntos": 8
+        },
+        "racha_local_ultimos_5": [
+          "E",
+          "D",
+          "D",
+          "D",
+          "V"
+        ],
+        "racha_visitante_ultimos_5": [
+          "D",
+          "D",
+          "E",
+          "D",
+          "D"
+        ],
+        "goles_local_ultimos_5": {
+          "favor": 3,
+          "contra": 5,
+          "partidos": 5
+        },
+        "goles_visitante_ultimos_5": {
+          "favor": 3,
+          "contra": 10,
+          "partidos": 5
+        },
+        "h2h_resumen": null
+      },
+      "mid": "dKKO16T7",
+      "url": "http://m.flashscore.com.ve/partido/dKKO16T7/?d=1"
     },
     {
       "match_slug": "2026-12-31_pyramids_vs_national-bank-egypt",
@@ -889,7 +1017,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 17,
-        "posicion_visitante": 1,
+        "posicion_visitante": 2,
         "tabla_local": {
           "jugados": 18,
           "ganados": 3,
@@ -2396,31 +2524,11 @@
         "posicion_visitante": null,
         "tabla_local": null,
         "tabla_visitante": null,
-        "racha_local_ultimos_5": [
-          "D",
-          "V",
-          "V",
-          "D",
-          "E"
-        ],
-        "racha_visitante_ultimos_5": [
-          "V",
-          "V",
-          "D",
-          "V",
-          "E"
-        ],
-        "goles_local_ultimos_5": {
-          "favor": 7,
-          "contra": 6,
-          "partidos": 5
-        },
-        "goles_visitante_ultimos_5": {
-          "favor": 8,
-          "contra": 5,
-          "partidos": 5
-        },
-        "h2h_resumen": "Últimos 3 H2H: Irak Sub-20 1-2 Irán Sub-20; Irán Sub-20 0-0 Irak Sub-20; Irán Sub-20 0-1 Irak Sub-20"
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
       },
       "mid": "My5ACEKc",
       "url": "http://m.flashscore.com.ve/partido/My5ACEKc/?d=1"
@@ -2448,7 +2556,7 @@
         "racha_visitante_ultimos_5": null,
         "goles_local_ultimos_5": null,
         "goles_visitante_ultimos_5": null,
-        "h2h_resumen": "Últimos 3 H2H: Slavia Prague 45+ 4-3 Sparta Prague 45+; Slavia Prague 45+ 2-2 Sparta Prague 45+; Slavia Prague 45+ 2-5 Sparta Prague 45+"
+        "h2h_resumen": null
       },
       "mid": "WpXJdt5s",
       "url": "http://m.flashscore.com.ve/partido/WpXJdt5s/?d=1"
