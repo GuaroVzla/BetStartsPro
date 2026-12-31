@@ -6,16 +6,16 @@
   "fecha_local": "2026-12-31",
   "dia": "hoy",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-31T01:00:08-04:00",
-  "total_partidos": 59,
+  "capturado_en": "2026-12-31T09:54:40-04:00",
+  "total_partidos": 56,
   "partidos": [
     {
       "match_slug": "2026-12-31_al-ettifaq_vs_al-fayha",
       "deporte": "Fútbol",
       "liga": "ARABIA SAUDÍ: Saudi Professional League",
       "fecha_local": "2026-12-31",
-      "hora_local": "09:10",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Al Ettifaq",
       "equipo_visitante": "Al Fayha",
       "cuotas_1x2": {
@@ -206,8 +206,8 @@
       "deporte": "Fútbol",
       "liga": "ARABIA SAUDÍ: Primera División",
       "fecha_local": "2026-12-31",
-      "hora_local": "08:40",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Damac",
       "equipo_visitante": "Al Jabalain",
       "cuotas_1x2": {
@@ -281,50 +281,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 10,
-        "posicion_visitante": 5,
+        "posicion_visitante": 3,
         "tabla_local": {
-          "jugados": 9,
+          "jugados": 10,
           "ganados": 1,
           "empates": 3,
-          "perdidos": 5,
-          "goles_favor": 9,
-          "goles_contra": 18,
+          "perdidos": 6,
+          "goles_favor": 11,
+          "goles_contra": 23,
           "puntos": 6
         },
         "tabla_visitante": {
-          "jugados": 8,
-          "ganados": 4,
+          "jugados": 9,
+          "ganados": 5,
           "empates": 2,
           "perdidos": 2,
-          "goles_favor": 10,
-          "goles_contra": 8,
-          "puntos": 14
+          "goles_favor": 15,
+          "goles_contra": 10,
+          "puntos": 17
         },
         "racha_local_ultimos_5": [
           "D",
+          "D",
           "V",
           "D",
-          "D",
-          "E"
+          "D"
         ],
         "racha_visitante_ultimos_5": [
           "V",
+          "V",
           "E",
           "V",
-          "D",
-          "V"
+          "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 5,
-          "contra": 9,
+          "favor": 7,
+          "contra": 14,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 6,
-          "contra": 3,
+          "favor": 9,
+          "contra": 4,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Melbourne City 2-1 Central Coast Mariners; Central Coast Mariners 0-0 Melbourne City; Melbourne City 1-0 Central Coast Mariners"
+        "h2h_resumen": "Últimos 3 H2H: Central Coast Mariners 2-5 Melbourne City; Melbourne City 2-1 Central Coast Mariners; Central Coast Mariners 0-0 Melbourne City"
       },
       "mid": "d8jjAgpg",
       "url": "http://m.flashscore.com.ve/partido/d8jjAgpg/?d=0"
@@ -408,51 +408,51 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 3,
-        "posicion_visitante": 6,
+        "posicion_local": 5,
+        "posicion_visitante": 3,
         "tabla_local": {
-          "jugados": 8,
+          "jugados": 9,
           "ganados": 4,
           "empates": 1,
-          "perdidos": 3,
+          "perdidos": 4,
           "goles_favor": 16,
-          "goles_contra": 10,
+          "goles_contra": 11,
           "puntos": 13
         },
         "tabla_visitante": {
-          "jugados": 7,
-          "ganados": 3,
+          "jugados": 8,
+          "ganados": 4,
           "empates": 2,
           "perdidos": 2,
-          "goles_favor": 13,
+          "goles_favor": 14,
           "goles_contra": 4,
-          "puntos": 11
+          "puntos": 14
         },
         "racha_local_ultimos_5": [
           "D",
+          "D",
           "V",
           "D",
-          "D",
-          "E"
+          "D"
         ],
         "racha_visitante_ultimos_5": [
           "V",
+          "V",
           "D",
           "E",
-          "D",
-          "E"
+          "D"
         ],
         "goles_local_ultimos_5": {
-          "favor": 5,
+          "favor": 4,
           "contra": 7,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
           "favor": 6,
-          "contra": 3,
+          "contra": 2,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Central Coast Mariners F 1-3 Melbourne City F; Melbourne City F 4-0 Central Coast Mariners F; Melbourne City F 0-1 Central Coast Mariners F"
+        "h2h_resumen": "Últimos 3 H2H: Central Coast Mariners F 0-1 Melbourne City F; Central Coast Mariners F 1-3 Melbourne City F; Melbourne City F 4-0 Central Coast Mariners F"
       },
       "mid": "8pHd4fZ8",
       "url": "http://m.flashscore.com.ve/partido/8pHd4fZ8/?d=0"
@@ -462,8 +462,8 @@
       "deporte": "Fútbol",
       "liga": "EGIPTO: Division 2 A",
       "fecha_local": "2026-12-31",
-      "hora_local": "08:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Team FC",
       "equipo_visitante": "Dayrout",
       "cuotas_1x2": {
@@ -526,8 +526,8 @@
       "deporte": "Fútbol",
       "liga": "EGIPTO: Egypt Cup",
       "fecha_local": "2026-12-31",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Pyramids",
       "equipo_visitante": "National Bank Egypt",
       "cuotas_1x2": {
@@ -574,8 +574,8 @@
       "deporte": "Fútbol",
       "liga": "EGIPTO: Egypt Cup",
       "fecha_local": "2026-12-31",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Zamalek",
       "equipo_visitante": "Enppi",
       "cuotas_1x2": {
@@ -622,8 +622,8 @@
       "deporte": "Fútbol",
       "liga": "GALES: Cymru Premier",
       "fecha_local": "2026-12-31",
-      "hora_local": "08:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Airbus",
       "equipo_visitante": "Connah's Q.",
       "cuotas_1x2": {
@@ -686,8 +686,8 @@
       "deporte": "Fútbol",
       "liga": "GALES: Cymru Premier",
       "fecha_local": "2026-12-31",
-      "hora_local": "08:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Cardiff Metropolitan",
       "equipo_visitante": "Barry",
       "cuotas_1x2": {
@@ -750,8 +750,8 @@
       "deporte": "Fútbol",
       "liga": "GALES: Cymru Premier",
       "fecha_local": "2026-12-31",
-      "hora_local": "08:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "TNS",
       "equipo_visitante": "Holywell",
       "cuotas_1x2": {
@@ -889,50 +889,50 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 18,
-        "posicion_visitante": 14,
+        "posicion_visitante": 12,
         "tabla_local": {
-          "jugados": 18,
+          "jugados": 19,
           "ganados": 3,
           "empates": 5,
-          "perdidos": 10,
-          "goles_favor": 18,
-          "goles_contra": 27,
+          "perdidos": 11,
+          "goles_favor": 19,
+          "goles_contra": 29,
           "puntos": 14
         },
         "tabla_visitante": {
-          "jugados": 18,
-          "ganados": 4,
+          "jugados": 19,
+          "ganados": 5,
           "empates": 8,
           "perdidos": 6,
-          "goles_favor": 16,
-          "goles_contra": 20,
-          "puntos": 20
+          "goles_favor": 18,
+          "goles_contra": 21,
+          "puntos": 23
         },
         "racha_local_ultimos_5": [
-          "E",
           "D",
           "E",
           "D",
+          "E",
           "D"
         ],
         "racha_visitante_ultimos_5": [
-          "E",
-          "E",
-          "E",
           "V",
-          "E"
+          "E",
+          "E",
+          "E",
+          "V"
         ],
         "goles_local_ultimos_5": {
-          "favor": 2,
-          "contra": 6,
+          "favor": 3,
+          "contra": 7,
           "partidos": 5
         },
         "goles_visitante_ultimos_5": {
-          "favor": 6,
+          "favor": 7,
           "contra": 3,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Al Karkh 3-1 Zakho; Zakho 1-1 Al Karkh; Al Karkh 1-1 Zakho"
+        "h2h_resumen": "Últimos 3 H2H: Al Karkh 1-2 Zakho; Al Karkh 3-1 Zakho; Zakho 1-1 Al Karkh"
       },
       "mid": "QiA2smBj",
       "url": "http://m.flashscore.com.ve/partido/QiA2smBj/?d=0"
@@ -952,37 +952,37 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 7,
+        "posicion_local": 6,
         "posicion_visitante": 15,
         "tabla_local": {
-          "jugados": 18,
+          "jugados": 19,
           "ganados": 6,
-          "empates": 9,
+          "empates": 10,
           "perdidos": 3,
-          "goles_favor": 28,
-          "goles_contra": 20,
-          "puntos": 27
+          "goles_favor": 29,
+          "goles_contra": 21,
+          "puntos": 28
         },
         "tabla_visitante": {
-          "jugados": 18,
+          "jugados": 19,
           "ganados": 4,
-          "empates": 8,
+          "empates": 9,
           "perdidos": 6,
-          "goles_favor": 14,
-          "goles_contra": 18,
-          "puntos": 20
+          "goles_favor": 15,
+          "goles_contra": 19,
+          "puntos": 21
         },
         "racha_local_ultimos_5": [
           "E",
           "E",
+          "E",
           "V",
-          "V",
-          "E"
+          "V"
         ],
         "racha_visitante_ultimos_5": [
-          "V",
-          "V",
           "E",
+          "V",
+          "V",
           "E",
           "E"
         ],
@@ -996,7 +996,7 @@
           "contra": 3,
           "partidos": 5
         },
-        "h2h_resumen": "Últimos 3 H2H: Duhok 1-2 Al Kahraba; Al Kahraba 1-1 Duhok; Al Kahraba 1-0 Duhok"
+        "h2h_resumen": "Últimos 3 H2H: Duhok 1-1 Al Kahraba; Duhok 1-2 Al Kahraba; Al Kahraba 1-1 Duhok"
       },
       "mid": "SEJ8hDJi",
       "url": "http://m.flashscore.com.ve/partido/SEJ8hDJi/?d=0"
@@ -1006,8 +1006,8 @@
       "deporte": "Fútbol",
       "liga": "IRAK: Stars League",
       "fecha_local": "2026-12-31",
-      "hora_local": "09:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Al Gharraf",
       "equipo_visitante": "Al Karma",
       "cuotas_1x2": {
@@ -2009,24 +2009,24 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 10,
-        "posicion_visitante": 2,
+        "posicion_visitante": 1,
         "tabla_local": {
-          "jugados": 12,
+          "jugados": 13,
           "ganados": 2,
           "empates": 2,
-          "perdidos": 8,
-          "goles_favor": 9,
-          "goles_contra": 20,
+          "perdidos": 9,
+          "goles_favor": 10,
+          "goles_contra": 22,
           "puntos": 8
         },
         "tabla_visitante": {
-          "jugados": 12,
-          "ganados": 6,
+          "jugados": 13,
+          "ganados": 7,
           "empates": 4,
           "perdidos": 2,
-          "goles_favor": 15,
-          "goles_contra": 13,
-          "puntos": 22
+          "goles_favor": 17,
+          "goles_contra": 14,
+          "puntos": 25
         },
         "racha_local_ultimos_5": [
           "D",
@@ -2534,62 +2534,6 @@
       "url": "http://m.flashscore.com.ve/partido/My5ACEKc/?d=0"
     },
     {
-      "match_slug": "2026-12-31_america-mg-bra_vs_democrata-sl-bra",
-      "deporte": "Fútbol",
-      "liga": "MUNDIAL: Amistosos de Clubs",
-      "fecha_local": "2026-12-31",
-      "hora_local": "14:00",
-      "estado": "Programado",
-      "equipo_local": "América-MG (Bra)",
-      "equipo_visitante": "Democrata SL (Bra)",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "2L5Wv9LG",
-      "url": "http://m.flashscore.com.ve/partido/2L5Wv9LG/?d=0"
-    },
-    {
-      "match_slug": "2026-12-31_anapolis-bra_vs_ceilandia-bra",
-      "deporte": "Fútbol",
-      "liga": "MUNDIAL: Amistosos de Clubs",
-      "fecha_local": "2026-12-31",
-      "hora_local": "15:00",
-      "estado": "Programado",
-      "equipo_local": "Anapolis (Bra)",
-      "equipo_visitante": "Ceilandia (Bra)",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "rHGYNvUp",
-      "url": "http://m.flashscore.com.ve/partido/rHGYNvUp/?d=0"
-    },
-    {
       "match_slug": "2026-12-31_slavia-prague-45-cze_vs_sparta-prague-45-cze",
       "deporte": "Fútbol",
       "liga": "MUNDIAL: Amistosos de Clubs",
@@ -2734,8 +2678,8 @@
       "deporte": "Fútbol",
       "liga": "OMÁN: Professional League",
       "fecha_local": "2026-12-31",
-      "hora_local": "08:45",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Sur Club",
       "equipo_visitante": "Dhofar",
       "cuotas_1x2": {
@@ -2846,8 +2790,8 @@
       "deporte": "Fútbol",
       "liga": "RUANDA: Premier League",
       "fecha_local": "2026-12-31",
-      "hora_local": "09:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Bugesera",
       "equipo_visitante": "APR",
       "cuotas_1x2": {
@@ -2954,40 +2898,12 @@
       "url": "http://m.flashscore.com.ve/partido/0GgsZyNq/?d=0"
     },
     {
-      "match_slug": "2026-12-31_coastal-union_vs_mbeya",
-      "deporte": "Fútbol",
-      "liga": "TANZANIA: Ligi Kuu Bara",
-      "fecha_local": "2026-12-31",
-      "hora_local": "09:00",
-      "estado": "Programado",
-      "equipo_local": "Coastal Union",
-      "equipo_visitante": "Mbeya City",
-      "cuotas_1x2": {
-        "local_1": null,
-        "empate_x": null,
-        "visitante_2": null
-      },
-      "estadisticas_complementarias": {
-        "posicion_local": null,
-        "posicion_visitante": null,
-        "tabla_local": null,
-        "tabla_visitante": null,
-        "racha_local_ultimos_5": null,
-        "racha_visitante_ultimos_5": null,
-        "goles_local_ultimos_5": null,
-        "goles_visitante_ultimos_5": null,
-        "h2h_resumen": null
-      },
-      "mid": "4Q3xqHSs",
-      "url": "http://m.flashscore.com.ve/partido/4Q3xqHSs/?d=0"
-    },
-    {
       "match_slug": "2026-12-31_polisi-tanzania_vs_simba",
       "deporte": "Fútbol",
       "liga": "TANZANIA: Ligi Kuu Bara",
       "fecha_local": "2026-12-31",
-      "hora_local": "09:15",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Polisi Tanzania",
       "equipo_visitante": "Simba",
       "cuotas_1x2": {
@@ -3014,7 +2930,7 @@
       "deporte": "Fútbol",
       "liga": "TANZANIA: Ligi Kuu Bara",
       "fecha_local": "2026-12-31",
-      "hora_local": "12:00",
+      "hora_local": "13:15",
       "estado": "Programado",
       "equipo_local": "JKT Tanzania",
       "equipo_visitante": "Mashujaa",

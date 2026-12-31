@@ -6,8 +6,8 @@
   "fecha_local": "2027-01-01",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2026-12-31T01:00:08-04:00",
-  "total_partidos": 97,
+  "capturado_en": "2026-12-31T09:54:40-04:00",
+  "total_partidos": 99,
   "partidos": [
     {
       "match_slug": "2027-01-01_leeds_vs_everton",
@@ -921,7 +921,7 @@
       },
       "estadisticas_complementarias": {
         "posicion_local": 2,
-        "posicion_visitante": 4,
+        "posicion_visitante": 5,
         "tabla_local": {
           "jugados": 9,
           "ganados": 5,
@@ -3614,6 +3614,34 @@
       "url": "http://m.flashscore.com.ve/partido/bRogZj0f/?d=1"
     },
     {
+      "match_slug": "2027-01-01_ironi-baka_vs_hapoel-bnei-musmus",
+      "deporte": "Fútbol",
+      "liga": "ISRAEL: Liga Alef Norte",
+      "fecha_local": "2027-01-01",
+      "hora_local": "07:00",
+      "estado": "Programado",
+      "equipo_local": "Ironi Baka",
+      "equipo_visitante": "Hapoel Bnei Musmus",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "6BLDgLo9",
+      "url": "http://m.flashscore.com.ve/partido/6BLDgLo9/?d=1"
+    },
+    {
       "match_slug": "2027-01-01_tzeirey-tamra_vs_maccabi-neve-shaanan-eldad",
       "deporte": "Fútbol",
       "liga": "ISRAEL: Liga Alef Norte",
@@ -4116,6 +4144,34 @@
       },
       "mid": "rm5XK9lB",
       "url": "http://m.flashscore.com.ve/partido/rm5XK9lB/?d=1"
+    },
+    {
+      "match_slug": "2027-01-01_coastal-union_vs_mbeya",
+      "deporte": "Fútbol",
+      "liga": "TANZANIA: Ligi Kuu Bara",
+      "fecha_local": "2027-01-01",
+      "hora_local": "09:00",
+      "estado": "Programado",
+      "equipo_local": "Coastal Union",
+      "equipo_visitante": "Mbeya City",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "4Q3xqHSs",
+      "url": "http://m.flashscore.com.ve/partido/4Q3xqHSs/?d=1"
     }
   ]
 }
