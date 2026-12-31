@@ -7,6 +7,98 @@
   "total_registros": 20,
   "registros": [
     {
+      "articulo_id": "274884",
+      "titulo": "Brighton vs Man Utd Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/brighton-vs-man-utd-prediction-premier-league-preview-12-26",
+      "fecha_publicacion": "2026-12-31T16:39:55.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Brighton",
+      "equipo_visitante": "Man Utd",
+      "resumen": "We look ahead to Saturday’s Premier League game at the Amex Stadium with our Brighton vs Man Utd prediction and preview. Can Mauricio Pochettino guide his side to a first away win of the season? ",
+      "insight": {
+        "match_slug": "2026-12-31_brighton_vs_man-utd",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Brighton",
+        "equipo_visitante": "Man Utd",
+        "probabilidades": {
+          "home": 0.516,
+          "draw": 0.225,
+          "away": 0.259,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "Brighton are unbeaten in their last six Premier League games (W3 D3).",
+          "racha_visitante": null,
+          "h2h_resumen": "Brighton vs Man Utd Head-to-Head Brighton have won eight of their 18 Premier League games against United (L10), the highest win rate any side has against the Red Devils in the competition (44%)."
+        },
+        "resumen": "We look ahead to Saturday’s Premier League game at the Amex Stadium with our Brighton vs Man Utd prediction and preview. Can Mauricio Pochettino guide his side to a first away win of the season? ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-31T21:13:43.333Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "83282",
+      "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
+      "url": "https://theanalyst.com/articles/premier-league-match-predictions",
+      "fecha_publicacion": "2026-12-31T16:13:51.000Z",
+      "tipo": "match_preview",
+      "liga": null,
+      "equipo_local": null,
+      "equipo_visitante": null,
+      "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 19 of the 2026-27 season. ",
+      "insight": null,
+      "capturado_en": "2026-12-31T21:13:43.333Z",
+      "notas": null
+    },
+    {
+      "articulo_id": "274744",
+      "titulo": "Bournemouth vs Aston Villa Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/bournemouth-vs-aston-villa-prediction-premier-league-preview-01-2027",
+      "fecha_publicacion": "2026-12-31T15:17:48.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Bournemouth",
+      "equipo_visitante": "Aston Villa",
+      "resumen": "We look ahead to Saturday’s Premier League clash with our Bournemouth vs Aston Villa prediction and preview. Can the Cherries make it back-to-back wins? ",
+      "insight": {
+        "match_slug": "2026-12-31_bournemouth_vs_aston-villa",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Bournemouth",
+        "equipo_visitante": "Aston Villa",
+        "probabilidades": {
+          "home": 0.432,
+          "draw": 0.267,
+          "away": 0.301,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": null,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": "Villa are unbeaten in their last seven Premier League games against Bournemouth.",
+          "racha_visitante": null,
+          "h2h_resumen": "Bournemouth vs Aston Villa Head-to-Head Rayan cancelled out an early opener from Morgan Rogers – now at Chelsea – as this pair shared a 1-1 league draw at the Vitality in February, though Bournemouth did beat Villa 3-0 in the EFL Cup back i"
+        },
+        "resumen": "We look ahead to Saturday’s Premier League clash with our Bournemouth vs Aston Villa prediction and preview. Can the Cherries make it back-to-back wins? ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2026-12-31T21:13:43.334Z",
+      "notas": null
+    },
+    {
       "articulo_id": "274322",
       "titulo": "2026 Week 17 NFL Predictions",
       "url": "https://theanalyst.com/articles/2026-week-17-nfl-predictions",
@@ -17,21 +109,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 17 games of the 2026 NFL season . ",
       "insight": null,
-      "capturado_en": "2026-12-31T13:54:45.336Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "83282",
-      "titulo": "Premier League Match Predictions: The Opta Supercomputer’s Picks for This Week",
-      "url": "https://theanalyst.com/articles/premier-league-match-predictions",
-      "fecha_publicacion": "2026-12-29T09:02:44.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 18 of the 2026-27 season. ",
-      "insight": null,
-      "capturado_en": "2026-12-31T13:54:45.336Z",
+      "capturado_en": "2026-12-31T21:13:43.334Z",
       "notas": null
     },
     {
@@ -70,7 +148,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T13:54:45.340Z",
+      "capturado_en": "2026-12-31T21:13:43.335Z",
       "notas": null
     },
     {
@@ -109,7 +187,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T13:54:45.340Z",
+      "capturado_en": "2026-12-31T21:13:43.335Z",
       "notas": null
     },
     {
@@ -148,7 +226,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T13:54:45.341Z",
+      "capturado_en": "2026-12-31T21:13:43.335Z",
       "notas": null
     },
     {
@@ -187,7 +265,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T13:54:45.341Z",
+      "capturado_en": "2026-12-31T21:13:43.336Z",
       "notas": null
     },
     {
@@ -201,7 +279,7 @@
       "equipo_visitante": null,
       "resumen": "Entirely uncharacteristically, Arsenal have gone nine competitive games without a clean sheet. Despite that, they remain huge favourites to win the Premier League title. ",
       "insight": null,
-      "capturado_en": "2026-12-31T13:54:45.342Z",
+      "capturado_en": "2026-12-31T21:13:43.336Z",
       "notas": null
     },
     {
@@ -215,7 +293,7 @@
       "equipo_visitante": null,
       "resumen": "In FBS football , eight teams are alive for the national title. Using Opta’s advanced analytics, we look into strengths and weaknesses of the eight teams playing in the CFP quarterfinals. ",
       "insight": null,
-      "capturado_en": "2026-12-31T13:54:45.342Z",
+      "capturado_en": "2026-12-31T21:13:43.338Z",
       "notas": null
     },
     {
@@ -256,7 +334,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T13:54:45.343Z",
+      "capturado_en": "2026-12-31T21:13:43.339Z",
       "notas": null
     },
     {
@@ -297,7 +375,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T13:54:45.346Z",
+      "capturado_en": "2026-12-31T21:13:43.339Z",
       "notas": null
     },
     {
@@ -336,7 +414,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T13:54:45.346Z",
+      "capturado_en": "2026-12-31T21:13:43.339Z",
       "notas": null
     },
     {
@@ -377,7 +455,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T13:54:45.347Z",
+      "capturado_en": "2026-12-31T21:13:43.340Z",
       "notas": null
     },
     {
@@ -416,7 +494,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T13:54:45.347Z",
+      "capturado_en": "2026-12-31T21:13:43.340Z",
       "notas": null
     },
     {
@@ -455,7 +533,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T13:54:45.348Z",
+      "capturado_en": "2026-12-31T21:13:43.340Z",
       "notas": null
     },
     {
@@ -469,7 +547,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 13 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2026-12-31T13:54:45.348Z",
+      "capturado_en": "2026-12-31T21:13:43.340Z",
       "notas": null
     },
     {
@@ -510,7 +588,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T13:54:45.348Z",
+      "capturado_en": "2026-12-31T21:13:43.341Z",
       "notas": null
     },
     {
@@ -551,7 +629,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T13:54:45.349Z",
+      "capturado_en": "2026-12-31T21:13:43.341Z",
       "notas": null
     },
     {
@@ -592,62 +670,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T13:54:45.349Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "273490",
-      "titulo": "Liverpool vs Tottenham Prediction: Premier League Preview",
-      "url": "https://theanalyst.com/articles/liverpool-vs-tottenham-hotspur-prediction-premier-league-preview-12-26",
-      "fecha_publicacion": "2026-12-17T15:38:35.000Z",
-      "tipo": "match_preview",
-      "liga": "Premier League",
-      "equipo_local": "Liverpool",
-      "equipo_visitante": "Tottenham",
-      "resumen": "We look ahead to Saturday’s Premier League game at Anfield with our Liverpool vs Tottenham Hotspur prediction and preview. ",
-      "insight": {
-        "match_slug": "2026-12-17_liverpool_vs_tottenham",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Premier League",
-        "equipo_local": "Liverpool",
-        "equipo_visitante": "Tottenham",
-        "probabilidades": {
-          "home": 0.531,
-          "draw": 0.24,
-          "away": 0.229,
-          "inferidas": [
-            "away"
-          ]
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "Liverpool vs Tottenham Head-to-Head Liverpool have lost just two of their last 27 Premier League games against Spurs (W18 D7) and have failed to score in just one of their last 28, a 0-0 draw in Jürgen Klopp’s first game in October 2015."
-        },
-        "resumen": "We look ahead to Saturday’s Premier League game at Anfield with our Liverpool vs Tottenham Hotspur prediction and preview. ",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2026-12-31T13:54:45.350Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "273277",
-      "titulo": "2026 Week 15 NFL Predictions",
-      "url": "https://theanalyst.com/articles/2026-week-15-nfl-predictions",
-      "fecha_publicacion": "2026-12-16T17:45:14.000Z",
-      "tipo": "match_preview",
-      "liga": null,
-      "equipo_local": null,
-      "equipo_visitante": null,
-      "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 15 games of the 2026 NFL season . ",
-      "insight": null,
-      "capturado_en": "2026-12-31T13:54:45.350Z",
+      "capturado_en": "2026-12-31T21:13:43.341Z",
       "notas": null
     }
   ],
