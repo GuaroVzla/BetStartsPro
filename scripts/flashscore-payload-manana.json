@@ -6,8 +6,8 @@
   "fecha_local": "2027-01-02",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2027-01-01T01:23:09-04:00",
-  "total_partidos": 327,
+  "capturado_en": "2027-01-01T10:31:28-04:00",
+  "total_partidos": 338,
   "partidos": [
     {
       "match_slug": "2027-01-02_rayo-vallecano_vs_madrid",
@@ -1752,7 +1752,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 1,
+        "posicion_local": 2,
         "posicion_visitante": 3,
         "tabla_local": {
           "jugados": 14,
@@ -2184,7 +2184,7 @@
         "visitante_2": null
       },
       "estadisticas_complementarias": {
-        "posicion_local": 1,
+        "posicion_local": 2,
         "posicion_visitante": 12,
         "tabla_local": {
           "jugados": 9,
@@ -2862,6 +2862,34 @@
       "url": "http://m.flashscore.com.ve/partido/Ys5hTpS9/?d=1"
     },
     {
+      "match_slug": "2027-01-02_unisport-bafang_vs_stade-renard",
+      "deporte": "Fútbol",
+      "liga": "CAMERÚN: Elite One",
+      "fecha_local": "2027-01-02",
+      "hora_local": "14:00",
+      "estado": "Programado",
+      "equipo_local": "Unisport Bafang",
+      "equipo_visitante": "Stade Renard",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "A57wKtkd",
+      "url": "http://m.flashscore.com.ve/partido/A57wKtkd/?d=1"
+    },
+    {
       "match_slug": "2027-01-02_lusail_vs_al-bidda",
       "deporte": "Fútbol",
       "liga": "CATAR: Emir Cup",
@@ -3392,6 +3420,34 @@
       },
       "mid": "faO6d6V0",
       "url": "http://m.flashscore.com.ve/partido/faO6d6V0/?d=1"
+    },
+    {
+      "match_slug": "2027-01-02_mouna_vs_isca",
+      "deporte": "Fútbol",
+      "liga": "COSTA DE MARFIL: Ligue 1",
+      "fecha_local": "2027-01-02",
+      "hora_local": "11:30",
+      "estado": "Programado",
+      "equipo_local": "Mouna",
+      "equipo_visitante": "ISCA",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "YDRTWI3n",
+      "url": "http://m.flashscore.com.ve/partido/YDRTWI3n/?d=1"
     },
     {
       "match_slug": "2027-01-02_al-dhafra_vs_ajman",
@@ -9890,6 +9946,146 @@
       "url": "http://m.flashscore.com.ve/partido/IwRpAi4L/?d=1"
     },
     {
+      "match_slug": "2027-01-02_generation-f_vs_us-goree",
+      "deporte": "Fútbol",
+      "liga": "SENEGAL: Ligue 1",
+      "fecha_local": "2027-01-02",
+      "hora_local": "12:00",
+      "estado": "Programado",
+      "equipo_local": "Generation F.",
+      "equipo_visitante": "US Goree",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "rcfFqmU8",
+      "url": "http://m.flashscore.com.ve/partido/rcfFqmU8/?d=1"
+    },
+    {
+      "match_slug": "2027-01-02_dakar_vs_mbour",
+      "deporte": "Fútbol",
+      "liga": "SENEGAL: Ligue 1",
+      "fecha_local": "2027-01-02",
+      "hora_local": "12:30",
+      "estado": "Programado",
+      "equipo_local": "Dakar SC",
+      "equipo_visitante": "Mbour",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "jNcNsRbL",
+      "url": "http://m.flashscore.com.ve/partido/jNcNsRbL/?d=1"
+    },
+    {
+      "match_slug": "2027-01-02_essamaye_vs_jaraaf",
+      "deporte": "Fútbol",
+      "liga": "SENEGAL: Ligue 1",
+      "fecha_local": "2027-01-02",
+      "hora_local": "12:30",
+      "estado": "Programado",
+      "equipo_local": "Essamaye",
+      "equipo_visitante": "Jaraaf",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "6m3hx5Mr",
+      "url": "http://m.flashscore.com.ve/partido/6m3hx5Mr/?d=1"
+    },
+    {
+      "match_slug": "2027-01-02_pikine_vs_diambars",
+      "deporte": "Fútbol",
+      "liga": "SENEGAL: Ligue 1",
+      "fecha_local": "2027-01-02",
+      "hora_local": "12:30",
+      "estado": "Programado",
+      "equipo_local": "Pikine",
+      "equipo_visitante": "Diambars",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "v110zqie",
+      "url": "http://m.flashscore.com.ve/partido/v110zqie/?d=1"
+    },
+    {
+      "match_slug": "2027-01-02_teungueth_vs_casa",
+      "deporte": "Fútbol",
+      "liga": "SENEGAL: Ligue 1",
+      "fecha_local": "2027-01-02",
+      "hora_local": "12:30",
+      "estado": "Programado",
+      "equipo_local": "Teungueth",
+      "equipo_visitante": "Casa",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "nR48YML7",
+      "url": "http://m.flashscore.com.ve/partido/nR48YML7/?d=1"
+    },
+    {
       "match_slug": "2027-01-02_kamboi-eagles_vs_east-end-lions",
       "deporte": "Fútbol",
       "liga": "SIERRA LEONA: Premier League",
@@ -10112,6 +10308,118 @@
       },
       "mid": "rqyYydQp",
       "url": "http://m.flashscore.com.ve/partido/rqyYydQp/?d=1"
+    },
+    {
+      "match_slug": "2027-01-02_qpcc_vs_morvant-caledonia",
+      "deporte": "Fútbol",
+      "liga": "TRINIDAD Y TOBAGO: TT Premier League",
+      "fecha_local": "2027-01-02",
+      "hora_local": "17:00",
+      "estado": "Programado",
+      "equipo_local": "QPCC",
+      "equipo_visitante": "Morvant Caledonia Utd",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "pUKnS9z8",
+      "url": "http://m.flashscore.com.ve/partido/pUKnS9z8/?d=1"
+    },
+    {
+      "match_slug": "2027-01-02_san-juan-jabloteh_vs_la-horquetta",
+      "deporte": "Fútbol",
+      "liga": "TRINIDAD Y TOBAGO: TT Premier League",
+      "fecha_local": "2027-01-02",
+      "hora_local": "18:00",
+      "estado": "Programado",
+      "equipo_local": "San Juan Jabloteh",
+      "equipo_visitante": "La Horquetta",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "McQiMSkR",
+      "url": "http://m.flashscore.com.ve/partido/McQiMSkR/?d=1"
+    },
+    {
+      "match_slug": "2027-01-02_central_vs_point-fortin",
+      "deporte": "Fútbol",
+      "liga": "TRINIDAD Y TOBAGO: TT Premier League",
+      "fecha_local": "2027-01-02",
+      "hora_local": "19:00",
+      "estado": "Programado",
+      "equipo_local": "Central FC",
+      "equipo_visitante": "Point Fortin",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "WjndDYiS",
+      "url": "http://m.flashscore.com.ve/partido/WjndDYiS/?d=1"
+    },
+    {
+      "match_slug": "2027-01-02_eagles_vs_police",
+      "deporte": "Fútbol",
+      "liga": "TRINIDAD Y TOBAGO: TT Premier League",
+      "fecha_local": "2027-01-02",
+      "hora_local": "20:00",
+      "estado": "Programado",
+      "equipo_local": "Eagles FC",
+      "equipo_visitante": "Police",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "OQrlFfNF",
+      "url": "http://m.flashscore.com.ve/partido/OQrlFfNF/?d=1"
     },
     {
       "match_slug": "2027-01-02_esperance-tunis_vs_ca-bizertin",
