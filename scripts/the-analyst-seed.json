@@ -2,7 +2,7 @@
   "target_app": "BetStats Pro",
   "source": "the_analyst_agent",
   "sync_mode": "enrich_or_create",
-  "fecha_extraccion": "2026-12-31",
+  "fecha_extraccion": "2027-01-01",
   "zona_horaria": "America/Caracas",
   "total_registros": 20,
   "registros": [
@@ -42,7 +42,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.333Z",
+      "capturado_en": "2027-01-01T05:23:13.510Z",
       "notas": null
     },
     {
@@ -56,7 +56,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 19 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2026-12-31T21:13:43.333Z",
+      "capturado_en": "2027-01-01T05:23:13.510Z",
       "notas": null
     },
     {
@@ -95,7 +95,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.334Z",
+      "capturado_en": "2027-01-01T05:23:13.511Z",
       "notas": null
     },
     {
@@ -109,7 +109,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 17 games of the 2026 NFL season . ",
       "insight": null,
-      "capturado_en": "2026-12-31T21:13:43.334Z",
+      "capturado_en": "2027-01-01T05:23:13.511Z",
       "notas": null
     },
     {
@@ -148,7 +148,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.335Z",
+      "capturado_en": "2027-01-01T05:23:13.512Z",
       "notas": null
     },
     {
@@ -187,7 +187,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.335Z",
+      "capturado_en": "2027-01-01T05:23:13.512Z",
       "notas": null
     },
     {
@@ -226,7 +226,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.335Z",
+      "capturado_en": "2027-01-01T05:23:13.513Z",
       "notas": null
     },
     {
@@ -265,7 +265,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.336Z",
+      "capturado_en": "2027-01-01T05:23:13.513Z",
       "notas": null
     },
     {
@@ -279,7 +279,7 @@
       "equipo_visitante": null,
       "resumen": "Entirely uncharacteristically, Arsenal have gone nine competitive games without a clean sheet. Despite that, they remain huge favourites to win the Premier League title. ",
       "insight": null,
-      "capturado_en": "2026-12-31T21:13:43.336Z",
+      "capturado_en": "2027-01-01T05:23:13.514Z",
       "notas": null
     },
     {
@@ -293,7 +293,7 @@
       "equipo_visitante": null,
       "resumen": "In FBS football , eight teams are alive for the national title. Using Opta’s advanced analytics, we look into strengths and weaknesses of the eight teams playing in the CFP quarterfinals. ",
       "insight": null,
-      "capturado_en": "2026-12-31T21:13:43.338Z",
+      "capturado_en": "2027-01-01T05:23:13.516Z",
       "notas": null
     },
     {
@@ -334,7 +334,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.339Z",
+      "capturado_en": "2027-01-01T05:23:13.517Z",
       "notas": null
     },
     {
@@ -375,7 +375,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.339Z",
+      "capturado_en": "2027-01-01T05:23:13.517Z",
       "notas": null
     },
     {
@@ -414,7 +414,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.339Z",
+      "capturado_en": "2027-01-01T05:23:13.518Z",
       "notas": null
     },
     {
@@ -455,7 +455,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.340Z",
+      "capturado_en": "2027-01-01T05:23:13.518Z",
       "notas": null
     },
     {
@@ -494,7 +494,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.340Z",
+      "capturado_en": "2027-01-01T05:23:13.519Z",
       "notas": null
     },
     {
@@ -533,7 +533,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.340Z",
+      "capturado_en": "2027-01-01T05:23:13.519Z",
       "notas": null
     },
     {
@@ -547,7 +547,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 13 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2026-12-31T21:13:43.340Z",
+      "capturado_en": "2027-01-01T05:23:13.519Z",
       "notas": null
     },
     {
@@ -588,7 +588,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.341Z",
+      "capturado_en": "2027-01-01T05:23:13.520Z",
       "notas": null
     },
     {
@@ -629,7 +629,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.341Z",
+      "capturado_en": "2027-01-01T05:23:13.520Z",
       "notas": null
     },
     {
@@ -670,7 +670,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2026-12-31T21:13:43.341Z",
+      "capturado_en": "2027-01-01T05:23:13.520Z",
       "notas": null
     }
   ],
