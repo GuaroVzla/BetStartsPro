@@ -7,6 +7,45 @@
   "total_registros": 20,
   "registros": [
     {
+      "articulo_id": "274923",
+      "titulo": "Man City vs Tottenham Prediction: Premier League Preview",
+      "url": "https://theanalyst.com/articles/man-city-vs-tottenham-prediction-premier-league-preview-01-27",
+      "fecha_publicacion": "2027-01-01T16:23:55.000Z",
+      "tipo": "match_preview",
+      "liga": "Premier League",
+      "equipo_local": "Man City",
+      "equipo_visitante": "Tottenham",
+      "resumen": "We look ahead to Sunday’s Premier League clash with our Man City vs Tottenham prediction and preview. Can Spurs slay City again? ",
+      "insight": {
+        "match_slug": "2027-01-01_man-city_vs_tottenham",
+        "fecha_partido": null,
+        "deporte": "Fútbol",
+        "liga": "Premier League",
+        "equipo_local": "Man City",
+        "equipo_visitante": "Tottenham",
+        "probabilidades": {
+          "home": 0.586,
+          "draw": 0.216,
+          "away": 0.199,
+          "inferidas": []
+        },
+        "metricas": {
+          "xg_local": 0.52,
+          "xg_visitante": null,
+          "forma_local": null,
+          "forma_visitante": null,
+          "racha_local": null,
+          "racha_visitante": "Meanwhile, Tottenham have just a 19.9% chance of a third straight win at the Etihad Stadium, following 4-0 and 2-0 wins there in the last two campaigns.",
+          "h2h_resumen": "Manchester City vs Tottenham Head-to-Head Tottenham have won their last two away games against Manchester City."
+        },
+        "resumen": "We look ahead to Sunday’s Premier League clash with our Man City vs Tottenham prediction and preview. Can Spurs slay City again? ",
+        "metodo": "articulo",
+        "confianza": "media"
+      },
+      "capturado_en": "2027-01-01T21:36:06.284Z",
+      "notas": null
+    },
+    {
       "articulo_id": "274819",
       "titulo": "Chelsea vs Newcastle United Prediction: Premier League Preview",
       "url": "https://theanalyst.com/articles/chelsea-vs-newcastle-united-prediction-premier-league-preview-01-27",
@@ -44,7 +83,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.017Z",
+      "capturado_en": "2027-01-01T21:36:06.285Z",
       "notas": null
     },
     {
@@ -83,7 +122,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.018Z",
+      "capturado_en": "2027-01-01T21:36:06.285Z",
       "notas": null
     },
     {
@@ -97,7 +136,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our Premier League match predictions for Matchday 19 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2027-01-01T14:31:33.018Z",
+      "capturado_en": "2027-01-01T21:36:06.285Z",
       "notas": null
     },
     {
@@ -136,7 +175,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.018Z",
+      "capturado_en": "2027-01-01T21:36:06.286Z",
       "notas": null
     },
     {
@@ -150,7 +189,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we’re revealing the predictions for the Week 17 games of the 2026 NFL season . ",
       "insight": null,
-      "capturado_en": "2027-01-01T14:31:33.019Z",
+      "capturado_en": "2027-01-01T21:36:06.286Z",
       "notas": null
     },
     {
@@ -189,7 +228,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.019Z",
+      "capturado_en": "2027-01-01T21:36:06.287Z",
       "notas": null
     },
     {
@@ -228,7 +267,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.019Z",
+      "capturado_en": "2027-01-01T21:36:06.287Z",
       "notas": null
     },
     {
@@ -267,7 +306,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.020Z",
+      "capturado_en": "2027-01-01T21:36:06.288Z",
       "notas": null
     },
     {
@@ -306,7 +345,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.020Z",
+      "capturado_en": "2027-01-01T21:36:06.291Z",
       "notas": null
     },
     {
@@ -320,7 +359,7 @@
       "equipo_visitante": null,
       "resumen": "Entirely uncharacteristically, Arsenal have gone nine competitive games without a clean sheet. Despite that, they remain huge favourites to win the Premier League title. ",
       "insight": null,
-      "capturado_en": "2027-01-01T14:31:33.022Z",
+      "capturado_en": "2027-01-01T21:36:06.291Z",
       "notas": null
     },
     {
@@ -334,7 +373,7 @@
       "equipo_visitante": null,
       "resumen": "In FBS football , eight teams are alive for the national title. Using Opta’s advanced analytics, we look into strengths and weaknesses of the eight teams playing in the CFP quarterfinals. ",
       "insight": null,
-      "capturado_en": "2027-01-01T14:31:33.022Z",
+      "capturado_en": "2027-01-01T21:36:06.291Z",
       "notas": null
     },
     {
@@ -375,7 +414,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.023Z",
+      "capturado_en": "2027-01-01T21:36:06.292Z",
       "notas": null
     },
     {
@@ -416,7 +455,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.023Z",
+      "capturado_en": "2027-01-01T21:36:06.292Z",
       "notas": null
     },
     {
@@ -455,7 +494,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.024Z",
+      "capturado_en": "2027-01-01T21:36:06.293Z",
       "notas": null
     },
     {
@@ -496,7 +535,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.024Z",
+      "capturado_en": "2027-01-01T21:36:06.293Z",
       "notas": null
     },
     {
@@ -535,7 +574,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.024Z",
+      "capturado_en": "2027-01-01T21:36:06.293Z",
       "notas": null
     },
     {
@@ -574,7 +613,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.024Z",
+      "capturado_en": "2027-01-01T21:36:06.294Z",
       "notas": null
     },
     {
@@ -588,7 +627,7 @@
       "equipo_visitante": null,
       "resumen": "With the help of the Opta supercomputer, we provide our WSL match predictions for Matchday 13 of the 2026-27 season. ",
       "insight": null,
-      "capturado_en": "2027-01-01T14:31:33.025Z",
+      "capturado_en": "2027-01-01T21:36:06.294Z",
       "notas": null
     },
     {
@@ -629,48 +668,7 @@
         "metodo": "articulo",
         "confianza": "media"
       },
-      "capturado_en": "2027-01-01T14:31:33.025Z",
-      "notas": null
-    },
-    {
-      "articulo_id": "273525",
-      "titulo": "Arsenal vs Man Utd Prediction: Premier League Preview",
-      "url": "https://theanalyst.com/articles/arsenal-vs-man-utd-prediction-premier-league-preview-12-2026",
-      "fecha_publicacion": "2026-12-18T11:32:31.000Z",
-      "tipo": "match_preview",
-      "liga": "Premier League",
-      "equipo_local": "Arsenal",
-      "equipo_visitante": "Man Utd",
-      "resumen": "We look ahead to Sunday’s Premier League game at the Emirates Stadium with our Arsenal vs Man Utd prediction and preview. Will the leaders add to Mauricio Pochettino’s relegation worries? ",
-      "insight": {
-        "match_slug": "2026-12-18_arsenal_vs_man-utd",
-        "fecha_partido": null,
-        "deporte": "Fútbol",
-        "liga": "Premier League",
-        "equipo_local": "Arsenal",
-        "equipo_visitante": "Man Utd",
-        "probabilidades": {
-          "home": 0.781,
-          "draw": 0.167,
-          "away": 0.052,
-          "inferidas": [
-            "away"
-          ]
-        },
-        "metricas": {
-          "xg_local": null,
-          "xg_visitante": null,
-          "forma_local": null,
-          "forma_visitante": null,
-          "racha_local": null,
-          "racha_visitante": null,
-          "h2h_resumen": "Arsenal vs Man Utd Head-to-Head No team has won more Premier League games against United than Arsenal (22), while their 16 home wins are the most any side has against the Red Devils in the competition."
-        },
-        "resumen": "We look ahead to Sunday’s Premier League game at the Emirates Stadium with our Arsenal vs Man Utd prediction and preview. Will the leaders add to Mauricio Pochettino’s relegation worries? ",
-        "metodo": "articulo",
-        "confianza": "media"
-      },
-      "capturado_en": "2027-01-01T14:31:33.025Z",
+      "capturado_en": "2027-01-01T21:36:06.294Z",
       "notas": null
     }
   ],
