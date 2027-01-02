@@ -6,8 +6,8 @@
   "fecha_local": "2027-01-03",
   "dia": "manana",
   "zona_horaria": "America/Caracas",
-  "capturado_en": "2027-01-02T00:52:44-04:00",
-  "total_partidos": 257,
+  "capturado_en": "2027-01-02T09:01:07-04:00",
+  "total_partidos": 264,
   "partidos": [
     {
       "match_slug": "2027-01-03_villarreal_vs_sevilla",
@@ -1486,8 +1486,8 @@
       "deporte": "Fútbol",
       "liga": "BERMUDAS: Premier League",
       "fecha_local": "2027-01-03",
-      "hora_local": "15:00",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "X-Roads Warriors",
       "equipo_visitante": "Dandy Town Hornets",
       "cuotas_1x2": {
@@ -3261,6 +3261,34 @@
       },
       "mid": "MT4Kt9k1",
       "url": "http://m.flashscore.com.ve/partido/MT4Kt9k1/?d=1"
+    },
+    {
+      "match_slug": "2027-01-03_san-pedro_vs_stade-d-abidjan",
+      "deporte": "Fútbol",
+      "liga": "COSTA DE MARFIL: Ligue 1",
+      "fecha_local": "2027-01-03",
+      "hora_local": "11:30",
+      "estado": "Programado",
+      "equipo_local": "San Pedro",
+      "equipo_visitante": "Stade d'Abidjan",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "YDNfSAVa",
+      "url": "http://m.flashscore.com.ve/partido/YDNfSAVa/?d=1"
     },
     {
       "match_slug": "2027-01-03_tchologo_vs_so-armee",
@@ -5955,7 +5983,7 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: Ligat ha'Al",
       "fecha_local": "2027-01-03",
-      "hora_local": "14:15",
+      "hora_local": null,
       "estado": "Programado",
       "equipo_local": "H. Beer Sheva",
       "equipo_visitante": "H. Petah Tikva",
@@ -5983,8 +6011,8 @@
       "deporte": "Fútbol",
       "liga": "ISRAEL: Liga Alef Sur",
       "fecha_local": "2027-01-03",
-      "hora_local": "12:30",
-      "estado": "Programado",
+      "hora_local": null,
+      "estado": "En Vivo",
       "equipo_local": "Hapoel Sderot",
       "equipo_visitante": "Maccabi Yavne",
       "cuotas_1x2": {
@@ -6565,6 +6593,146 @@
       },
       "mid": "4rqzrBgo",
       "url": "http://m.flashscore.com.ve/partido/4rqzrBgo/?d=1"
+    },
+    {
+      "match_slug": "2027-01-03_chapelton_vs_humble-lions",
+      "deporte": "Fútbol",
+      "liga": "JAMAICA: Premier League",
+      "fecha_local": "2027-01-03",
+      "hora_local": "16:00",
+      "estado": "Programado",
+      "equipo_local": "Chapelton",
+      "equipo_visitante": "Humble Lions",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "zB7GYNGa",
+      "url": "http://m.flashscore.com.ve/partido/zB7GYNGa/?d=1"
+    },
+    {
+      "match_slug": "2027-01-03_molynes_vs_dunbeholden",
+      "deporte": "Fútbol",
+      "liga": "JAMAICA: Premier League",
+      "fecha_local": "2027-01-03",
+      "hora_local": "16:00",
+      "estado": "Programado",
+      "equipo_local": "Molynes",
+      "equipo_visitante": "Dunbeholden",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "hESeEgVp",
+      "url": "http://m.flashscore.com.ve/partido/hESeEgVp/?d=1"
+    },
+    {
+      "match_slug": "2027-01-03_mount-pleasant_vs_arnett-gardens",
+      "deporte": "Fútbol",
+      "liga": "JAMAICA: Premier League",
+      "fecha_local": "2027-01-03",
+      "hora_local": "16:00",
+      "estado": "Programado",
+      "equipo_local": "Mount Pleasant",
+      "equipo_visitante": "Arnett Gardens",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "8O5OW1oC",
+      "url": "http://m.flashscore.com.ve/partido/8O5OW1oC/?d=1"
+    },
+    {
+      "match_slug": "2027-01-03_racing_vs_tivoli",
+      "deporte": "Fútbol",
+      "liga": "JAMAICA: Premier League",
+      "fecha_local": "2027-01-03",
+      "hora_local": "16:00",
+      "estado": "Programado",
+      "equipo_local": "Racing United",
+      "equipo_visitante": "Tivoli",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "Sp48zpnm",
+      "url": "http://m.flashscore.com.ve/partido/Sp48zpnm/?d=1"
+    },
+    {
+      "match_slug": "2027-01-03_tru-juice_vs_waterhouse",
+      "deporte": "Fútbol",
+      "liga": "JAMAICA: Premier League",
+      "fecha_local": "2027-01-03",
+      "hora_local": "16:00",
+      "estado": "Programado",
+      "equipo_local": "Tru-Juice",
+      "equipo_visitante": "Waterhouse",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "d2Dxt6OP",
+      "url": "http://m.flashscore.com.ve/partido/d2Dxt6OP/?d=1"
     },
     {
       "match_slug": "2027-01-03_al-jazira_vs_burgan",
@@ -7741,6 +7909,34 @@
       },
       "mid": "EXIUcpKr",
       "url": "http://m.flashscore.com.ve/partido/EXIUcpKr/?d=1"
+    },
+    {
+      "match_slug": "2027-01-03_maniema_vs_novakin",
+      "deporte": "Fútbol",
+      "liga": "RD CONGO: Ligue 1",
+      "fecha_local": "2027-01-03",
+      "hora_local": "03:30",
+      "estado": "Programado",
+      "equipo_local": "Maniema",
+      "equipo_visitante": "Novakin",
+      "cuotas_1x2": {
+        "local_1": null,
+        "empate_x": null,
+        "visitante_2": null
+      },
+      "estadisticas_complementarias": {
+        "posicion_local": null,
+        "posicion_visitante": null,
+        "tabla_local": null,
+        "tabla_visitante": null,
+        "racha_local_ultimos_5": null,
+        "racha_visitante_ultimos_5": null,
+        "goles_local_ultimos_5": null,
+        "goles_visitante_ultimos_5": null,
+        "h2h_resumen": null
+      },
+      "mid": "ATkvKkQ6",
+      "url": "http://m.flashscore.com.ve/partido/ATkvKkQ6/?d=1"
     },
     {
       "match_slug": "2027-01-03_mk-etancheite_vs_as-vita",
